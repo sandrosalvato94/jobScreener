@@ -1,0 +1,31 @@
+# Decisions
+
+Each decision has a unique, progressive ID. A decision stays valid until a later entry
+explicitly replaces it.
+
+## Project
+
+| ID    | Date       | Decision |
+|-------|------------|----------|
+| D-001 | 2026-12-25 | The project has two purposes: selecting the postings that match a personal profile, and analyzing the job market. |
+| D-002 | 2026-12-25 | The project restarts from scratch in the same repository, with a new history: `main` and `develop` start from a new initial commit. |
+| D-003 | 2026-12-25 | The files of 2022 are kept in the `archive` branch, in a single commit without the browser driver log, which held personal data. The previous history is no longer in any branch. |
+
+## Sources
+
+| ID    | Date       | Decision |
+|-------|------------|----------|
+| D-004 | 2026-12-25 | Postings come only from the public job boards of the companies, on Greenhouse and Lever. The Adzuna API is not used, because it requires a registration. |
+
+As a consequence of D-004, the market analysis describes only the companies that are
+followed, not the whole Italian market. The results must say so.
+
+## Open
+
+- Companies to follow.
+- Personal profile and selection criteria.
+- Metrics of the market analysis.
+- Architecture and package structure.
+- Where the downloaded postings and the results are stored.
+- Form of the results and user interface.
+- License.
