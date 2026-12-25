@@ -10,6 +10,7 @@ explicitly replaces it.
 | D-001 | 2026-12-25 | The project has two purposes: selecting the postings that match a personal profile, and analyzing the job market. |
 | D-002 | 2026-12-25 | The project restarts from scratch in the same repository, with a new history: `main` and `develop` start from a new initial commit. |
 | D-003 | 2026-12-25 | The files of 2022 are kept in the `archive` branch, in a single commit without the browser driver log, which held personal data. The previous history is no longer in any branch. |
+| D-008 | 2026-12-25 | The code is released under the MIT license. |
 
 ## Sources
 
@@ -35,4 +36,3 @@ followed, not the whole Italian market. The results must say so.
 - Metrics of the market analysis.
 - Architecture of the package.
 - Where the downloaded postings and the results are stored.
-- License.

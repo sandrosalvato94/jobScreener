@@ -47,3 +47,7 @@ Open the notebooks of `notebooks/` with JupyterLab:
 
 The terminals of JupyterLab are disabled because they start a new executable, which is
 avoided on the development machine.
+
+## License
+
+jobScreener is released under the [MIT license](LICENSE).
