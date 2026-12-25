@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jobscreener"
+version = "0.1.0.dev0"
+description = "Select job postings that match a personal profile and analyze the job market."
+readme = "README.md"
+requires-python = ">=3.11"
+
+[project.urls]
+Repository = "https://github.com/sandrosalvato94/jobScreener"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = ["--cov", "--cov-report=term-missing"]
+
+[tool.coverage.run]
+source_pkgs = ["jobscreener"]
+branch = true
+
+[tool.ruff]
+line-length = 100
