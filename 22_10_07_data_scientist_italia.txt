@@ -1,0 +1,6168 @@
+Senior Data Analyst / Data Scientist
+Caleffi S.P.A3,0
+Parma, Emilia-Romagna
++3 luoghi
+Tempo indeterminato
++1
+Dal lunedì al venerdì
+Candidati facilmente
+Assunzione urgente
+Siamo alla ricerca di un Senior Data Analyst / Data Scientist di talento a supporto del nostro importante piano di sviluppo.
+Employer
+Ultimo accesso 25 giorni fa
+Data Scientist
+Modelway SRL
+Torino, Piemonte
+Tempo pieno
+Candidati facilmente Assunzione di più candidati
+Ability to develop experimental and analytic plans for data modelling processes;
+Data processing, data labeling and augmentation, dataset creation; ·.
+Posted
+9 giorni fa
+Junior Data Scientist
+Volocom Srl
+20151 Milano
+1.200 € al mese
+Tempo indeterminato
++2
+Turno diurno
++1
+Candidati facilmente Assunzione di più candidati
+(www.volocom.it) è una società leader nel settore del Media Monitoring e della Media Analysis, che propone ai propri clienti servizi innovativi per l’analisi e…
+Employer
+Ultimo accesso 1 giorno fa
+Data Job Opportunities
+Michael Page3,6
+Milano, Lombardia
+Aziende specializzate in ambito Data Analytics & Visualization|Si valutano candidature spontanee Il nostro cliente Gestiamo opportunità presso start-up,…
+Posted
+13 giorni fa
+DATA SCIENTIST
+Michael Page3,6
+Da remoto in Roma, Lazio
+Il nostro cliente è una multinazionale in forte espansione operante nel settore E - Commerce per clienti nazionali e internazionali.
+Posted
+22 giorni fa
+DATA SCIENTIST
+Umana spa3,4
+Da remoto in Milano, Lombardia
++2 luoghi
+Tempo indeterminato
+Il candidato dovrà occuparsi dell’ analisi di dati per il training dei modelli utilizzati con lo scopo di automatizzare i processi, identificando la soluzione e…
+Posted
+20 giorni fa
+data scientist
+DACOMAT SRL
+Da remoto in Milano, Lombardia
+Tempo pieno
+# Data Scientist Remoto • Python • Machine Learning models - English >= 1…
+Posted
+22 giorni fa
+Data Scientist Junior
+Sferanet
+Da remoto in Roma, Lazio
+Implementazione di modelli di machine learning o deep learning quali classification, regression, clustering.
+Programmazione in Jupyter Notebook o Google Colab,…
+Posted
+17 giorni fa·altro...
+
+Data Scientist
+nuovo annuncio
+Thermo Fisher Scientific3,5
+Monza, Lombardia
+Tempo pieno
+Experience of 2+ years in data science.
+The data scientist collaborates with business partners to define the technical problem statement and hypothesis to test;…
+Posted
+Oggi·altro...
+
+Data Science Intern EMEA (Milan based)
+nuovo annuncio
+Boston Scientific Corporation3,9
+Da remoto in Milano, Lombardia
+Tirocinio formativo/stage
+Perform primary data analysis of our data.
+Work with the team to improve data quality and data governance.
+Technical expertise such as data models, data mining…
+Posted
+2 giorni fa·altro...
+
+DATA SCIENTIST/PYTHON (Remoto)
+nuovo annuncio
+Omicron Srl
+Milano, Lombardia
+Tempo determinato
+Dal lunedì al venerdì
+Candidati facilmente
+Azienda reattiva
+Esperienza pregressa per analisi dati con python (pandas) su progetti svolti per un cliente (es: non progetti interni in ambito pre-processing, data modeling,…
+Employer
+Ultimo accesso 3 giorni fa·altro...
+
+Data Scientist
+Blutec Srl
+Trento, Trentino-Alto Adige
++3 luoghi
+Tempo indeterminato
++2
+Dal lunedì al venerdì
+Candidati facilmente
+Progettazione data warehouse per analisi dati.
+Progettiamo soluzioni ad hoc per i nostri clienti in tutta Italia e abbiamo sede a Rimini, Bologna, Milano e…
+Posted
+30+ giorni fa·altro...
+
+DATA SCIENTIST | AI | COMPUTER VISION
+nuovo annuncio
+Techyon4,6
+Parma, Emilia-Romagna
+Progettare e fornire analisi e report di dati da fonti di diversi paesi;
+Laurea in Ingegneria Informatica o indirizzo equivalente;
+Posted
+3 giorni fa·altro...
+
+Data Scientist
+nuovo annuncio
+Gruppo MutuiOnline
+Faenza, Emilia-Romagna
++1 luogo
+Candidati facilmente
+Consulenza per approcci data driven;
+Gestione dell'infrastruttura e le data pipelines necessarie per portare i progetti in produzione;
+Posted
+Oggi·altro...
+
+Data Scientist
+nuovo annuncio
+Npo Sistemi S.r.l.4,5
+Vimodrone, Lombardia
+Candidati facilmente
+Ti occuperai di data mining, analisi dati, creazione di modelli statistici e di Machine Learning/Deep Learning, coprendo tutti gli ambiti cognitivi ad ampio…
+Posted
+1 giorno fa·altro...
+
+//a[@data-testid='pagination-page-2']
+Remote Sensing Scientist Passive Microwave Imaging (Based in...
+
+nuovo annuncio
+EUMETSAT
+Da remoto in Italia
+Fino a 7.500 € al mese
+Tempo pieno
+Support the prototyping and operational implementation of advanced algorithms for retrieval of ocean and atmospheric product families from CIMR data and other…
+Posted
+Oggi
+Data Scientist -Milano
+ISCS SRL
+Da remoto in Milano, Lombardia
++2 luoghi
+Tempo pieno
+Come Data Scientist ti occuperai di ricercare e ideare modelli statistici innovativi per l'analisi dei dati, collaborando alla progettazione, sviluppo e…
+Posted
+30+ giorni fa
+DATA SCIENTIST
+UMANA S.p.A.3,4
+Da remoto in Milano, Lombardia
+Tempo indeterminato
++1
+Il candidato dovrà occuparsi dell’ analisi di dati per il training dei modelli utilizzati con lo scopo di automatizzare i processi, identificando la soluzione e…
+Posted
+20 giorni fa
+Data Scientist Junior M/F
+Gruppo Bancario Crédit Agricole Italia3,8
+Parma, Emilia-Romagna
+Tempo indeterminato
+Identificazione di nuove fonti informative, anche esterne all’azienda (dati di 3° parti) guidandone l’integrazione con i sistemi aiziendali.
+Posted
+30+ giorni fa·altro...
+
+DATA SCIENTIST
+TMC
+Milano, Lombardia
+Experience with processing large data sets (> 1 TB) is considered a plus.
+Proven experience in modeling physical-technical problems, risk modeling, algorithm…
+Posted
+30+ giorni fa·altro...
+
+2023 Data Science Internship
+Amazon EU SARL (Italy Branch)3,5
+Da remoto in Torino, Piemonte
+Part-time
++2
+Experience with big data: processing, filtering, and presenting large quantities (100K to Millions of rows) of data.
+Experience with MySQL/PostgreSQL/Redshift.
+Posted
+28 giorni fa·altro...
+
+DATA SCIENTIST | MACHINE LEARNING | DATA VISUALIZATION
+Techyon4,6
+Da remoto in 50142 Firenze
+Conoscenze in statistica e matematica, dei linguaggi di programmazione (SQL, Python, R, VBA ...
+), dei DBMS (DataBase Management Systems) e di data visualization…
+Posted
+30+ giorni fa·altro...
+
+Molecular R&D Scientist
+DiaSorin3,3
+Bresso, Lombardia
+Tempo pieno
+Produces & analyzes data for publication & presentation at scientific meetings.
+Responsible for initiating & executing scientific research and/or development…
+Posted
+10 giorni fa·altro...
+
+Junior Data Scientist
+Digital360
+Da remoto in Milano, Lombardia
+Raccolta e/o estrazione dati da diverse fonti (open data, social media, database aziendali, ecc.).
+Partecipazione ad incontri di analisi e raccolta requisiti…
+Posted
+30+ giorni fa·altro...
+
+Data Scientist
+nuovo annuncio
+MA Computer
+Torino, Piemonte
+Il candidato deve possedere competenze specifiche nell’utilizzo di vari strumenti: data mining, tecniche statistiche, algoritmi e principi di machine learning…
+Posted
+8 giorni fa·altro...
+
+R&D Data Scientist
+Hyntelo srl
+Pisa, Toscana
+Tempo pieno
+Our international team develops cutting-edge software to store, process, analyze and visualize data to automatically generate insights.
+Posted
+8 giorni fa·altro...
+
+Data Scientist/ Data Analyst
+GeekandJob
+Da remoto in Milano, Lombardia
+35.000 € - 40.000 € all''anno
+Tempo indeterminato
+Dal lunedì al venerdì
+Candidati facilmente
+Assunzione urgente
+Experience leveraging and analyzing unstructured data, i.e., social media data;
+Ability to transform data to create a story with actionable insights.
+Employer
+Ultimo accesso 24 giorni fa·altro...
+
+Junior Data Scientist
+Spectus
+Da remoto in Milano, Lombardia
+Conducting advanced data analyses and highly complex algorithms.
+You will get the chance to work closely with our senior Data Scientists and interface day by…
+Posted
+30+ giorni fa·altro...
+
+Junior Data Scientist - Internship
+Kirey Group
+Da remoto in Torino, Piemonte
+Apprendistato
++1
+Candidati facilmente
+Contiamo su solide partnership con i migliori vendor del mercato.
+Entrerai a far parte di un team di lavoro interdisciplinare che realizza progetti di sviluppo…
+Posted
+15 giorni fa·altro...
+
+DATA SCIENTIST
+Autotorino spa3,8
+Da remoto in Cosio Valtellino, Lombardia
+Tempo pieno
+Dal lunedì al venerdì
+Candidati facilmente
+Conoscenza delle principali librerie di data science (Pandas, Scikit-learn, Tensorflow, Keras, etc.);
+Analizzare dati provenienti da differenti sistemi, real…
+Posted
+30+ giorni fa·altro...
+
+//a[@data-testid='pagination-page-3']
+Junior Data Scientist
+Piemme spa4,0
+Roma, Lazio
+Candidati facilmente
+Sviluppo di modelli di Machine Learning e Deep Learning.
+Hai conseguito il titolo di laurea magistrale in Data Science o in Ingegneria/Statistica/Matematica…
+Posted
+10 giorni fa·altro...
+
+Junior Data Scientist - Milano [CNS]
+PwC4,0
+Milano, Lombardia
+Tempo pieno
+Hai conseguito o stai conseguendo una laurea magistrale in Data Science , Statistica , Ingegneria Matematica , Fisica , Matematica o altre discipline…
+Posted
+30+ giorni fa·altro...
+
+Junior & Senior Data Scientist
+nuovo annuncio
+Jakala2,5
+Milano, Lombardia
+Conoscenza in ambito data management e governance (data preparation, data lineage, data quality, data clenasing, data masking, ecc.).
+Posted
+1 giorno fa·altro...
+
+Data Scientist
+ERRE Technology4,0
+Moncalieri, Piemonte
+Sfruttare metodologie statistiche per la validazione degli algoritmi di Machine Learning e data analysis.
+Le attività vengono proposte al Cliente attraverso…
+Posted
+30+ giorni fa·altro...
+
+Jr. Research Scientist
+IRBM
+Pomezia, Lazio
+Generate accurate and reliable set of data working hard at bench;
+Accurately record, analyse, summarize, and present data when required;
+Posted
+14 giorni fa·altro...
+
+Data scientist
+lol.travel
+Rimini, Emilia-Romagna
+Candidati facilmente
+Experience with data visualisation tools, such as D3.js, GGplot, etc.
+Experience with common data science toolkits, such as R, Weka, NumPy, MatLab, etc.
+Posted
+30+ giorni fa·altro...
+
+Molecular Biology Scientist
+AXXAM SPA
+27010 Bresso
+Candidati facilmente
+Sanger and NGS technologies, bioinformatics data analysis.
+Practice with set up and data output of TaqMan based RNA analysis.
+Posted
+30+ giorni fa·altro...
+
+Associate Scientist
+nuovo annuncio
+GSK4,1
+53100 Siena
+Tirocinio formativo/stage
+Prepares and presents scientific data in internal meeting within own Technical R&D area.
+Works closely under the direction of scientific staff to, implement,…
+Posted
+6 giorni fa·altro...
+
+Data Scientist
+i-EM
+57121 Livorno
+Tempo pieno
+In-depth knowledge of data science, machine learning and deep learning approaches.
+The CV sent must contain the authorization to process personal data pursuant…
+Posted
+30+ giorni fa·altro...
+
+Borsa Italiana - Associate, Junior Data Scientist
+Euronext
+Milano, Lombardia
+Tempo pieno
+Recommends underlying data systems, including big data solutions, and data analytic tool sets.
+Extracts meaning from large scale, structured, unstructured and…
+Posted
+30+ giorni fa·altro...
+
+Associate Scientist
+Evotec
+Verona, Veneto
+Tempo pieno
+Provide data checking, tabulated data and reports for accuracy.
+For our site in Verona, Italy, we are looking for a highly motivated Associate Scientist with…
+Posted
+30+ giorni fa·altro...
+
+Scientist Signal Processing
+NATO - OTAN4,5
+La Spezia, Liguria
+4.194 € al mese
+Tempo pieno
+Experience in developing signal- and data processing algorithms, and testing and validating them on data collected during scientific experimentation,…
+Posted
+30+ giorni fa·altro...
+
+DATA SCIENTIST | MACHINE LEARNING | BIG DATA
+nuovo annuncio
+Techyon4,6
+35121 Padova
+Adottare adeguate tecniche di data visualisation, effettuare l’elaborazione di dati strutturati e non strutturati per individuare trend e modelli;
+Posted
+3 giorni fa·altro...
+
+JUNIOR DATA SCIENTIST
+A2A S.p.A.3,4
+Milano, Lombardia
+Raccolta ed organizzazione dei dati storici dei livelli degli invasi e delle produzioni degli impianti idroelettrici.
+Posted
+10 giorni fa·altro...
+
+Data Scientist/Machine Learning
+Luna Labs Srl
+Milano, Lombardia
+Candidati facilmente
+Per ampliamento del nostro team interno ramo assicurativo, stiamo ricercando una figura con competenze in ambito Machine Learning e Intelligenza Artificiale.…
+Posted
+30+ giorni fa·altro...
+
+//a[@data-testid='pagination-page-4']
+Junior Data Scientist
+TEIA Technologies S.r.l
+Da remoto in Milano, Lombardia
+Siamo alla ricerca di un Junior Data Scientist con 2 anni di esperienza circa nel ruolo.
+Posted
+30+ giorni fa·altro...
+
+Data Scientist
+Electra Vehicles
+Da remoto in Torino, Piemonte
+Tempo pieno
+Candidati facilmente
+Support in the collection & cleaning of data for model training.
+Anticipated power demand throughout an active driving cycle using route planning data.
+Employer
+Ultimo accesso 24 giorni fa·altro...
+
+J&J Consumer - RMC Scientist (permanent contract)
+nuovo annuncio
+Johnson & Johnson4,2
+Santa Palomba, Lazio
+Tempo indeterminato
+Lab data statistical analysis and reporting (Minitab) for raw materials.
+Technical lead to evaluate and execute projects to secure Business, ensure compliance,…
+Posted
+3 giorni fa·altro...
+
+Data Scientist
+Freudenberg Sealing Technologies S.a.s. di Externa...
+3,6
+Pinerolo, Piemonte
+Knowledge of data modelling logic and creation of data marts for data analysis.
+Create and implement necessary data model, data set, definition logic of data…
+Posted
+30+ giorni fa·altro...
+
+Data Scientist
+FARMAÈ GROUP
+Da remoto in 55049 Viareggio
+Tempo pieno
+Candidati facilmente
+FARMAE' SPA azienda leader nel settore della Salute & Benessere, è alla ricerca per inserimento in organico di una figura di Data Scientist da inserire all…
+Posted
+30+ giorni fa·altro...
+
+Data Engineer / Data Scientist
+Sorint4,0
+24050 Grassobbio
+Participate in the entire development lifecycle, from definition to design, implementation and testing.
+Collaborate with the team to move from proof-of-concept…
+Posted
+30+ giorni fa·altro...
+
+Data Scientist - stage
+nuovo annuncio
+Dune
+Da remoto in Milano, Lombardia
+1.000 € al mese
+Tempo indeterminato
++1
+Dal lunedì al venerdì
+Candidati facilmente
+Ti affiancherà un team di data scientists & data modelers, che ti trasmetterà le competenze necessarie per permetterti di mettere le mani in pasta appena…
+Posted
+2 giorni fa·altro...
+
+DATA SCIENTIST - MARKETING
+Iper La grande i3,6
+20149 Milano
+Candidati facilmente
+Analisi dati di vendita relativi alle performance economiche e di comportamento del cliente (dati carte fedeltà) con una logica orientata alla omnicanalità.
+Posted
+14 giorni fa·altro...
+
+Junior Data Scientist
+Rationence SRL
+Milano, Lombardia
+Tempo indeterminato
++1
+Dal lunedì al venerdì
+Candidati facilmente Assunzione di più candidati
+Ottime doti di problem solving.
+Buona conoscenza della lingua inglese.
+Conoscenza di almeno un linguaggio di programmazione, in particolare SAS.
+Employer
+Ultimo accesso 24 giorni fa·altro...
+
+Scientist / Cell Biology
+AXXAM SPA
+27010 Bresso
+Candidati facilmente
+Knowledge of data analysis software such as Microsoft Excel and GraphPad Prism.
+Axxam is also engaged in developing novel innovative therapies for diseases with…
+Posted
+30+ giorni fa·altro...
+
+Data Scientist
+Fendi3,9
+Roma, Lazio
+Evidence of successful delivery of data driven projects.
+Demonstrated interest in keeping up with emerging technologies and the data trends.
+Posted
+30+ giorni fa·altro...
+
+Data Scientist
+A-Tono
+Catania, Sicilia
+Sono rilevanti le conoscenze degli algoritmi di machine learning e deep learning, la conoscenza di linguaggi di programmazione come R e Python, l'uso di…
+Posted
+30+ giorni fa·altro...
+
+Formulation Development and Analytical Development Scientist
+Thermo Fisher Scientific3,5
+Ferentino, Lazio
+Tempo pieno
+The scientist works with a multidisciplinary project team for the success of the project and customer satisfaction.
+Guide Laboratory visits from Customers.
+Posted
+15 giorni fa·altro...
+
+Data Scientist - Machine Learning, Data Processing and Visua...
+
+Serco Europe3,4
+Da remoto in Ispra, Lombardia
+Candidati facilmente
+Experience in data processing, data visualisation, analytical problem solving.
+Design and implementation of data visualization dashboards with optimal usability…
+Posted
+30+ giorni fa·altro...
+
+Data Scientist - Process Science
+Johnson & Johnson4,2
+Latina, Lazio
+Tempo indeterminato
+Provide model lifecycle support activities for multivariate modeling efforts through statistical analysis of manufacturing data and model predictions.
+Posted
+30+ giorni fa·altro...
+
+//a[@data-testid='pagination-page-5']
+Senior Data Scientist
+IQVIA3,8
+Da remoto
+Tempo pieno
+Knowledge of pharmaceutical market and experience with pharmaceutical data (medical, hospital, pharmacy, claims data) would be a plus, but not a must.
+Posted
+30+ giorni fa·altro...
+
+Data Scientist
+ION
+Da remoto in Pisa, Toscana
+Tempo indeterminato
++1
+You’ll be able to put at work the recent advances in technology for big data (data processing / visualization and machine learning) to imagine, customize, and…
+Posted
+30+ giorni fa·altro...
+
+Stage Data Scientist
+T4V Srl5,0
+Da remoto in 20123 Milano
+800 € al mese
+Tirocinio formativo/stage
+Turno diurno
++2
+Candidati facilmente Assunzione di più candidati
+Laureato o laureando, preferibilmente in Scienze Statistiche, Data Science, Matematica applicata o affini;
+Conoscenza di almeno uno dei seguenti linguaggi: SAS,…
+Employer
+Ultimo accesso 6 giorni fa·altro...
+
+Junior Data & AI Engineer
+Accenture4,0
+Da remoto in Roma, Lazio
++3 luoghi
+Tempo pieno
+Implementare procedure statistiche di qualità dei dati sulle sorgenti dati e applicare rigorose analisi iterative per supportare i data scientist nell…
+Posted
+30+ giorni fa·altro...
+
+BI Expert / Data Scientist
+Energee3 srl
+Reggio Emilia, Emilia-Romagna
+Tempo pieno
+Candidati facilmente
+Energee3 S.r.l., azienda di consulenza, progettazione e realizzazione di sistemi informativi, attiva nel settore dell'Information & Communication Technology …
+Posted
+30+ giorni fa·altro...
+
+Senior Data Scientist
+Vector Synergy
+19126 La Spezia
+Candidati facilmente
+Experience with geo-spatial data.
+At least 5 years of experience with data visualization.
+At least 3 years of experience with data modelling and database…
+Posted
+30+ giorni fa·altro...
+
+Data Scientist (International)
+Prima.it3,3
+Da remoto in Milano, Lombardia
+Milano - Italia (Possibilità Full Remote).
+Siamo alla ricerca di nuovi talenti da inserire come Data Scientist (International), che potranno essere basati…
+Posted
+30+ giorni fa·altro...
+
+Senior Data Scientist
+CRIF3,4
+Bologna, Emilia-Romagna
+Under the supervision of the Managers of the team, the data scientist will be involved in the following activities:
+Posted
+30+ giorni fa·altro...
+
+Digital Marketing Strategist
+H-FARM S.p.A
+Da remoto in 20143 Milano
+Tempo pieno
+Candidati facilmente
+In H-FARM abbiamo una business unit chiamata Digital Marketing (HDM), dove uniamo dati e creatività per generare risultati concreti con i nostri clienti.
+Posted
+30+ giorni fa·altro...
+
+Data Scientist Business Analytics
+nuovo annuncio
+Dentsu Aegis Network3,6
+Milano, Lombardia
+Tempo pieno
+Leading data collection from internal business units and client.
+Managing and running complex analysis using different tools and data analysis techniques.
+Posted
+7 giorni fa·altro...
+
+Data Scientist
+Piksel SRL
+Ispra, Lombardia
+Tempo pieno
+Candidati facilmente
+Expertise in the field of data analysis and data science (i.e. outlier identification and treatment, panel data, network analysis, etc..).
+Posted
+30+ giorni fa·altro...
+
+Data scientist - INTERNSHIP
+EasyMarket spa
+Rimini, Emilia-Romagna
+Tempo pieno
++1
+Dal lunedì al venerdì
+Candidati facilmente
+Lavora a supporto del reparto Marketing identificando e integrando nuovi set di dati e modelli che possono essere sfruttati per le ottimizzazioni del business.
+Posted
+10 giorni fa·altro...
+
+Analytics and Insights Intern
+Prada3,9
+Milano, Lombardia
+Tirocinio formativo/stage
+Integrate and analyze internal and external data coming from different data sources.
+Managing and proactively monitoring data integrity.
+Posted
+23 giorni fa·altro...
+
+Stage Data Science
+Exacon
+Da remoto in Milano, Lombardia
+Tirocinio formativo/stage
+Acquisirai competenze in ambito DB relazionali, NoSQL, Big Data, Data Science, Business Intelligence e Data Warehouse.
+Posted
+30+ giorni fa·altro...
+
+Process Development Scientist
+Evotec
+Modena, Emilia-Romagna
+Tempo pieno
+Examine data and preparing technical reports, summaries, protocols, and quantitative analysis and ensuring experiments are well documented.
+Posted
+30+ giorni fa·altro...
+
+//a[@data-testid='pagination-page-6']
+Big Data Scientist- Torino
+ISCS SRL
+Torino, Piemonte
+Tempo pieno
+Come Data Scientist ti occuperai di ricercare e ideare modelli statistici innovativi per l'analisi dei dati, collaborando alla progettazione, sviluppo e…
+Posted
+28 giorni fa
+Stage - Junior Data Scientist
+Keda Srl
+Da remoto in Milano, Lombardia
+500 € - 800 € al mese
+Part-time
++2
+Orario flessibile
++2
+Candidati facilmente
+Keda Srl è una start-up innovativa nata nel 2017, con l’obiettivo di sviluppare competenze e capabilities nell’ambito della Digital Transformation, sia nel…
+Posted
+13 giorni fa·altro...
+
+Junior Data Scientist
+SI2001 S.p.A.
+Milano, Lombardia
+Tempo indeterminato
++1
+No weekend
++1
+Candidati facilmente
+Assunzione urgente
+Assunzione di più candidati
+SI2001 è specializzata nella realizzazione di progetti in ambito Microsoft su tecnologia Microsoft SharePoint e sul framework .
+Posted
+30+ giorni fa·altro...
+
+Data Scientist
+Contents.com
+20136 Milano
+Tempo indeterminato
++1
+Dal lunedì al venerdì
+Candidati facilmente
+Azienda reattiva
+Experience in data science and data analysis, including statistical analysis, A/B testing, including conducting experiments in large-scale environments.
+Employer
+Ultimo accesso 7 giorni fa·altro...
+
+Data Scientist
+nuovo annuncio
+Vodafone3,9
+Milano, Lombardia
+As a data scientist, you will be In charge to follow the entire technical pipeline starting from the customer-operator conversation up to the extraction of…
+Posted
+1 giorno fa·altro...
+
+Senior Data Scientist
+EY4,0
+20123 Milano
+Conoscenza in ambito data management (data preparation, data quality, data cleaning, ecc.).
+Laurea preferibilmente in Data Science, Scienze Statistiche, Big…
+Posted
+20 giorni fa·altro...
+
+Junior Data Scientist- Costumer Analytics
+EY4,0
+Bari, Puglia
+Laureato o laureando, preferibilmente in Data Science, Scienze Statistiche, Big data Analytics, Matematica, Ingegneria matematica, Fisica o affini con…
+Posted
+30+ giorni fa·altro...
+
+Data Scientist - Curricular internship
+Fater SpA3,9
+65010 Spoltore
+Apprendistato
++1
+Candidati facilmente
+Linguaggi di programmazione data science Python e R.
+Il tirocinio ha una durata di 6 mesi, è previsto un rimborso spese e la data di inizio è prevista ad…
+Posted
+30+ giorni fa·altro...
+
+DATA SCIENTIST
+Moxoff S.p.A.
+20158 Milano
+Candidati facilmente
+Hai maturato esperienze accademiche e lavorative nello sviluppo di modelli di data science e sei motivat* a metterle in pratica per offrire valore aggiunto al…
+Posted
+30+ giorni fa·altro...
+
+Earth Observation Ocean Scientist
+nuovo annuncio
+EUROPEAN SPACE AGENCY4,7
+Frascati, Lazio
+Tirocinio formativo/stage
+Knowledge of data-intensive science, digital technology and platforms applied to EO and Earth system sciences.
+Your main tasks will include:
+Posted
+2 giorni fa·altro...
+
+Data Scientist
+BNP Paribas3,9
+Milano, Lombardia
+Tempo indeterminato
++1
+La risorsa verrà inserita nella direzione Business Trasformation all’interno della struttura Data Office & Reporting, con l’obiettivo di sviluppare iniziative…
+Posted
+30+ giorni fa·altro...
+
+Stage Digital Data Scientist
+Wellnet
+Milano, Lombardia
+Tempo pieno
++1
+Familiarità con tools di data visualization.
+Data integration e data ingestion: processing e verifica dell’integrità dei dati.
+Posted
+30+ giorni fa·altro...
+
+Data Scientist, Machine Learning & AI
+Musixmatch
+Bologna, Emilia-Romagna
+Tempo indeterminato
++1
+Natural Language Processing and Query Understanding.
+Image Processing and Computer Vision.
+Recommendation systems and Content Personalization.
+Posted
+30+ giorni fa·altro...
+
+Small-Molecule Artificial Intelligence/Machine Learning Data...
+
+nuovo annuncio
+Angelini Pharma
+Roma, Lazio
+Knowledge in large scale data handling.
+Experience with relevant research applying modern machine learning and artificial intelligence techniques to preclinical…
+Posted
+3 giorni fa·altro...
+
+Junior Data Scientist
+BVA Doxa
+20144 Milano
+Gestione e analisi database e creazione di datawarehouse.
+Posted
+30+ giorni fa·altro...
+
+//a[@data-testid='pagination-page-7']
+Data Scientist
+Snam4,0
+20097 San Donato Milanese
+Support the Manager of the "Data Science & Machine Learning" team in identifying how to leverage business data to generate business value.
+Posted
+30+ giorni fa·altro...
+
+Data Scientist
+Value Partners
+Da remoto in Milano, Lombardia
+Tempo indeterminato
+Laurea preferibilmente in Data Science, Data Analytics, Matematica, Ingegneria Informatica, Fisica o affini.
+Buona conoscenza delle principiali strategie di pre…
+Posted
+30+ giorni fa·altro...
+
+Data scientist
+GEO MARKETING SRL
+Roma, Lazio
+Tempo pieno
++1
+Aggiornamento di data base statistico territoriali fino al livello di sezione di censimento.
+Un contratto di lavoro a tempo determinato di sei mesi.
+Posted
+24 giorni fa
+Data Scientist_Sede di Osimo
+Lega del Filo d'Oro4,8
+Osimo, Marche
+Data Scientist_ La Risorsa, rispondendo al Responsabile IT, si occuperà principalmente dell’integrazione dei Sistemi Informativi.
+Posted
+30+ giorni fa·altro...
+
+Data Scientist
+3Brain AG
+16145 Genova
+Tempo pieno
+Candidati facilmente
+The candidate will have a critical role in establishing the foundations of the 3Brain’s future software products.
+This position also requires hands-on coding.
+Posted
+17 giorni fa·altro...
+
+Data scientist
+Marchesini Group S.p.a.4,5
+40065 Pianoro
+Candidati facilmente
+Neolaureato in Data science / Fisica / Matematica / Statistica;
+Esperienza nel campo dell’Analisi dati e Machine learning;
+Posted
+30+ giorni fa·altro...
+
+JUNIOR DATA SCIENTIST | ARTIFICIAL INTELLIGENCE ENTRY LEVEL
+JP Mawel
+Nola, Campania
+Stiamo cercando un "Junior Data Scientist" appassionato e di grande talento da inserire nel nostro team di Consulenti di Business Intelligence, Big data e…
+Posted
+30+ giorni fa·altro...
+
+Data Scientist – Artificial Intelligence - IBM CIC
+IBM3,9
+Napoli, Campania
+Tempo pieno
+Hands-on ML model development, Data refinement (data gathering will be done by on-site teams), ML training, ML Engineering, ML model lifecycle management and ML…
+Posted
+30+ giorni fa·altro...
+
+Data Scientist - Italy
+Cogniflare
+Da remoto in 20121 Milano
+Work with large, complex data sets.
+Develop comprehensive knowledge of Google data structures and metrics, advocating for changes where needed for product…
+Posted
+30+ giorni fa·altro...
+
+DATA SCIENTIST -MILANO
+ISCS Srls3,3
+Da remoto in Milano, Lombardia
++2 luoghi
+Tempo pieno
+Come Data Scientist ti occuperai di ricercare e ideare modelli statistici innovativi per l'analisi dei dati, collaborando alla progettazione, sviluppo e…
+Posted
+30+ giorni fa·altro...
+
+Senior Scientist - Analytical Sciences
+Evotec
+Verona, Veneto
+Tempo pieno
+Correctly and timely report the generated data, according to the data integrity principles.
+Office suite / chromatographic data systems (CDS – e.g. Empower).
+Posted
+30+ giorni fa·altro...
+
+Data Scientist
+LimaCorporate
+San Daniele del Friuli, Friuli-Venezia Giulia
+Supportare gli esperti interni ed esterni nella progettazione e nell’implementazione delle necessarie strutture dati, degli strumenti analitici e delle…
+Posted
+30+ giorni fa·altro...
+
+JUNIOR POWER BUSINESS ANALYST /DATA SCIENTIST
+ENI3,8
+San Donato Milanese, Lombardia
+Apprendistato
+Locale | Junior | Residential.
+In Eni siamo alla ricerca di una/un Junior Power Business Analyst/Data Scientist che, all’interno dell’Unità Organizzativa di…
+Posted
+22 giorni fa·altro...
+
+Junior Data Analyst
+ADR Aeroporti di Roma3,6
+Roma, Lazio
+Tempo indeterminato
+Candidati facilmente
+La struttura si occupa principalmente delle analisi di performance e della raccolta dati, in modo trasversale, per tutte le linee di business della Business…
+Posted
+17 giorni fa·altro...
+
+Data Scientist
+Empatica
+Da remoto in Milano, Lombardia
+Tirocinio formativo/stage
+Candidati facilmente
+Have worked a minimum of 3 years with medical or healthcare data.
+Analyze and visualize physiological and behavioral data to extract meaningful knowledge…
+Posted
+30+ giorni fa·altro...
+
+//a[@data-testid='pagination-page-8']
+Data Scientist
+CGM Consulting
+Milano, Lombardia
+Tempo indeterminato
++1
+Laurea o laureando, preferibilmente in Data Science, Scienze Statistiche, Business Informatics, Big data Analytics, Matematica applicata, Ingegneria matematica…
+Posted
+30+ giorni fa·altro...
+
+Junior Data Scientist
+A. Agrati S.p.A3,4
+Veduggio con Colzano, Lombardia
+Conoscenza ed esperienza nell’utilizzo di tecniche di machine e deep learning, big data analytics, data modelling ed advanced simulation;
+Posted
+30+ giorni fa·altro...
+
+Data Scientist
+AKKA TECHNOLOGIES3,1
+Milano, Lombardia
+Tempo indeterminato
+Il candidato lavorerà in qualità di Data Scientist e si occuperà dell’analisi dei dati per il controllo attivo delle reti di telecomunicazioni.
+Posted
+30+ giorni fa·altro...
+
+R&D Testing Scientist (m/f/d)
+Enapter
+Pisa, Toscana
+Tempo pieno
+Candidati facilmente
+Utilise Python to analyse data in order to generate reports, graphs and create basic models.
+Set up experimental tests and studies in the R&D department, create…
+Posted
+30+ giorni fa·altro...
+
+Senior Data Scientist Market Potential
+LUXOTTICA3,5
+Milano, Lombardia
+B - Assess the effectiveness and accuracy of new/external data sources and data gathering techniques.
+C - Develop custom data models and algorithms to apply to…
+Posted
+30+ giorni fa·altro...
+
+Cell Biology Scientist
+AXXAM SPA
+27010 Bresso
+Candidati facilmente
+Axxam is also engaged in developing strategic partnerships aimed at generating novel innovative therapies for diseases with high unmet medical need.
+Posted
+30+ giorni fa·altro...
+
+JR DATA SCIENTIST
+Connexia Società Benefit srl
+Milano, Lombardia
+Candidati facilmente
+Build data tools and data viz to give insights.
+We are looking for a Jr. Data Scientist who will assist our project team and our customers to design and define…
+Posted
+30+ giorni fa·altro...
+
+Senior Clinical Data Scientist- EMEA wide
+Syneos Health Clinical
+Da remoto
+Coordinates cross functional data cleaning activities to ensure quality standards and timelines are met for clinical data deliverables Ensures the required data…
+Posted
+29 giorni fa·altro...
+
+Cell Biology Scientist experienced in iPSC
+AXXAM SPA
+27010 Bresso
+Candidati facilmente
+Evaluate, analyse and interpret research data.
+Axxam is also engaged in developing novel innovative therapies for diseases with a high unmet medical need.
+Posted
+13 giorni fa·altro...
+
+Data Scientist
+Kirey Group
+Da remoto in 10134 Torino
+Candidati facilmente
+Contiamo su solide partnership con i migliori vendor del mercato.
+Per la nostra divisione Information Management, a diretto riposto del Senior Manager, stiamo…
+Posted
+15 giorni fa·altro...
+
+Data Engineer / Python Developer
+CGM Consulting
+Milano, Lombardia
+Tempo indeterminato
++1
+Siamo alla ricerca di profili con esperienza come Data Engineer e conoscenza di linguaggio Python da impiegare presso un nostro cliente.
+Posted
+30+ giorni fa·altro...
+
+Junior Data & Analytics Consultant [CNS]
+PwC4,0
+Milano, Lombardia
+Tempo pieno
+Sarai coinvolto in progetti di consulenza e maturerai esperienza su tematiche di Data Warehouse, Data Governance, Big Data, Business Intelligence e Data Science…
+Posted
+30+ giorni fa·altro...
+
+Data Scientist
+MAW - Men At Work Spa - Filiale di Firenze4,2
+Firenze, Toscana
+Tempo pieno
+Dal lunedì al venerdì
+Candidati facilmente
+La risorsa si occuperà di condurre sperimentazioni su algoritmi di machine learning e analizzare i dati a supporto delle decisioni aziendali.
+Posted
+30+ giorni fa·altro...
+
+Senior Data Scientist
+Sysdig
+Milano, Lombardia
+Candidati facilmente
+Lead data science solutions from beginning to end.
+Streams of high-resolution time-series data and events coming from customers' infrastructure give us the…
+Posted
+29 giorni fa·altro...
+
+Data Scientist -Milano
+ISCS
+Da remoto in 20121 Milano
++2 luoghi
+Tempo pieno
+Candidati facilmente
+Come Data Scientist ti occuperai di ricercare e ideare modelli statistici innovativi per l'analisi dei dati, collaborando alla progettazione, sviluppo e…
+Posted
+30+ giorni fa·altro...
+
+//a[@data-testid='pagination-page-9']
+Data scientist
+Experis3,5
+San Giuliano Milanese, Lombardia
+Tempo pieno
+2+ years of working experience in a research science, machine learning, or data scientist role with a strong track record leveraging both structured and…
+Posted
+30+ giorni fa
+Research Scientist
+IRBM
+Pomezia, Lazio
+Active participation with the program teams and the ability to design the bioanalytical methods and interpret the data within the program context, using both…
+Posted
+30 giorni fa·altro...
+
+Senior Data Scientist
+Cortilia4,0
+Da remoto in Milano, Lombardia
+For data querying and processing: AWS Athena, Spark;
+For data storage: AWS S3, Snowflake, Deltalake;
+At least 2 years of experience in managing small/medium…
+Posted
+30+ giorni fa·altro...
+
+DATA SCIENTIST - PYTHON/SPARK
+Proxima Network
+Da remoto in Roma, Lazio
+Tempo indeterminato
++1
+Dal lunedì al venerdì
+Candidati facilmente
+Azienda reattiva
+Assunzione di più candidati
+FACTORY, un centro di competenze dove sviluppiamo progetti, principalmente Web application in ambito Risk Management e Cripto Currency, Big data e Sentiment…
+Employer
+Ultimo accesso 2 giorni fa·altro...
+
+DATA ENGINEER
+LUBEA
+Da remoto
+3+ anni di esperienza nel campo dell’ingegneria dei dati, data scientist, business intelligence o settori paralleli;
+Ottimo utilizzo di SQL scripting;
+Posted
+30+ giorni fa·altro...
+
+AI Developer Junior/Senior
+Sferanet
+Da remoto in Roma, Lazio
+Capacità di ingegnerizzazione di codice ereditato dal team di data scientist che si occupa di implementare ed addestrare i modelli di ML e DL.
+Posted
+15 giorni fa·altro...
+
+Data Scientist
+Falconi
+Da remoto
+Transformar dados em resultados nas demandas de clientes externos juntamente com o time de consultoria;
+Exercer a supervisão técnica do time, entre outras…
+Posted
+30+ giorni fa·altro...
+
+Principal Biologist
+Corteva Agriscience
+Da remoto in 26100 Cremona
+Tempo pieno
+Accountable for exact planting, applications and evaluations as well reliable upload of data to pertinent data bases.
+MSc or PhD is preferred.
+Posted
+9 giorni fa·altro...
+
+SENIOR FULLSTACK DATA SCIENTIST | DEEP LEARNING | ECOMMERCE
+Techyon4,6
+Da remoto in 20060 Cassina de' Pecchi
+Design and co-develop end-to-end solutions: data ingestion, data storage, query & processing, data transformation and analysis / consumption of outputs.
+Posted
+30+ giorni fa·altro...
+
+Product Designer
+nuovo annuncio
+Everli3,0
+Da remoto in Milano, Lombardia
+Tempo pieno
+Candidati facilmente
+You will be obsessed with research and experiments to identify areas of improvement and new opportunities before defining the best solution to design in the…
+Posted
+1 giorno fa·altro...
+
+Data Engineer
+TechnoAlpin
+Bolzano - Bozen, Trentino-Alto Adige
+Tempo pieno
+As a Data Scientist, you will work to unlock the value of this data as comprehensively as possible.
+You will develop data-driven services (e.g. production…
+Posted
+30+ giorni fa·altro...
+
+Data Science Specialist
+Thermo Fisher Scientific3,5
+Da remoto
+Tempo pieno
+This role will play a critical role in driving the evolution and updates of data science to enable the commercial team to make data-driven decisions.
+Posted
+16 giorni fa·altro...
+
+Data Scientist
+Exacon
+Milano, Lombardia
+Selezionare caratteristiche, costruire e ottimizzare i classificatori mediante tecniche di apprendimento automatico, usando metodologie di data mining all…
+Posted
+30+ giorni fa·altro...
+
+DATA SCIENTIST
+Akronos Technologies
+Torino, Piemonte
+Laurea magistrale o PhD in discipline scientifiche;
+Esperienza nel trattamento di dati e nel reporting;
+Buona conoscenza della lingua inglese.
+Posted
+30+ giorni fa·altro...
+
+Junior Data Scientist – Maternity leave replacement
+ING Direct3,9
+Milano, Lombardia
+Demonstrated solid data handling skills.
+The candidate will support the team in applying advanced analytics and quantitative algorithms, statistical modelling…
+Posted
+30+ giorni fa·altro...
+
+//a[@data-testid='pagination-page-10']
+Data Science Consultant
+nuovo annuncio
+Jakala2,5
+00187 Roma
+Candidati facilmente
+Conoscenza in ambito data management e governance (data preparation, data quality, ecc.).
+Conoscenza in ambito data integration e streaming, con relativi…
+Posted
+2 giorni fa·altro...
+
+Internship - Process Virtualization and Intelligence
+Pirelli4,3
+Milano, Lombardia
+Tirocinio formativo/stage
+To manage vast amounts of inter-functional data, and help R&D dept.
+Enhancing data collection procedures to include information that is relevant for building…
+Posted
+30+ giorni fa·altro...
+
+Clinical Research Scientist
+AIMS
+Da remoto in Nerviano, Lombardia
+Work closely with Medical Monitor and Data Management to support medical review and data query resolution.
+Experience in clinical protocol development, medical…
+Posted
+30+ giorni fa·altro...
+
+DATA SCIENTIST
+R1 S.p.A.
+Roma, Lazio
+Tempo pieno
+La risorsa dovrà possedere i seguenti requisiti e competenze: Ottima conoscenza dei linguaggi di programmazione R, Python e/o Java; Ottima conoscenza dei…
+Posted
+10 giorni fa·altro...
+
+Principal Scientist - Bioanalysis
+Evotec
+Verona, Veneto
+Tempo pieno
+Sign and date the final report of the study (phase report for delegated phase of GLP study) to indicate acceptance of responsibility for the validity of the…
+Posted
+30+ giorni fa·altro...
+
+Data Scientist
+Open Search Network Ltd
+Milano, Lombardia
++1 luogo
+Management, manipulation, standardisation and storage of data, in line with the main recognized standards in the field of data security and privacy;
+Posted
+30+ giorni fa·altro...
+
+Data scientist and optimization expert
+EnginSoft SpA4,7
+Giambellino, Lombardia
+Tempo pieno
+Data scientist and optimization expert.
+Work with data preparation, processing and analysis using state of the art data analytics tools (e.g. Python, R) in…
+Posted
+30+ giorni fa·altro...
+
+AI Developer Junior/Senior
+SFERANET SRL
+Da remoto in 00156 Roma
+Tempo pieno
+Dal lunedì al venerdì
+Candidati facilmente Assunzione di più candidati
+Capacità di ingegnerizzazione di codice ereditato dal team di data scientist che si occupa di implementare ed addestrare i modelli di ML e DL.
+Employer
+Ultimo accesso 7 giorni fa·altro...
+
+DATA SCIENTIST - ALLIANZ SPA
+Allianz Italy3,9
+Da remoto in 20145 Milano
+Tempo pieno
+Storytelling and data visualization skills;
+Good knowledge of programming languages for data analysis (Python, PySpark);
+Posted
+30+ giorni fa·altro...
+
+Senior Data Scientist - Active TS/SCI
+Logistics Management Institute
+Vicenza, Veneto
+Tempo pieno
+Must have an enterprise perspective to data and how the data drives business value.
+Demonstrate the ability to frame and scale data problems to analyze,…
+Posted
+30+ giorni fa·altro...
+
+Data Scientist
+Opyn
+20156 Milano
+Efficientamento e innovazione nelle attività di data management e data mining.
+Disegno, sviluppo e delivery di progetti di Business Intelligence e data analysis…
+Posted
+30+ giorni fa·altro...
+
+Data Scientist
+IQUII2,5
+Da remoto in Roma, Lazio
+Le analisi dei dati serviranno a guidare la progettazione di nuovi prodotti /servizi per il cliente, business model o strategie commerciali, (Pricing…
+Posted
+30+ giorni fa·altro...
+
+JR MACHINE LEARNING PYTHON ENGINEER
+ELSE Corp
+Milano, Lombardia
+Tirocinio formativo/stage
+Candidati facilmente
+This Data Scientist internship role is ideal for someone who is inquisitive, likes to solve problems and who thrives in a start-up environment.
+Posted
+30+ giorni fa·altro...
+
+Data Scientist - Center of Excellence (Innovation HUB)
+Avanade3,7
+Bologna, Emilia-Romagna
+5+ years of experience using statistics and data science.
+Support project teams in developing client solutions that are passionate about exploratory data…
+Posted
+30+ giorni fa·altro...
+
+Data Engineer M/F
+Max Mara3,8
+Reggio Emilia, Emilia-Romagna
+Tempo indeterminato
++1
+Esperienza pregressa in ambito data management.
+Sarai responsabile di operare su Data Platform Big Data o ibride, on-premises o Cloud, implementando pipeline di…
+Posted
+30+ giorni fa·altro...
+
+//a[@data-testid='pagination-page-11']
+Data Scientist
+Reale Mutua Assicurazioni4,2
+10122 Torino
+Indagare nuove tecniche all'interno delle discipline di sua competenza (Advanced Analytics e Artificial Intelligence) e suggerire e promuovere cambiamenti data…
+Posted
+30+ giorni fa·altro...
+
+Medical Affairs Scientist (MAS) - Emilia Romagna e Toscana
+Pfizer4,2
+Da remoto in Roma, Lazio
+Tempo pieno
+Actively identifying data gaps for pipelines assets and actively collaborating with Medical Affairs Data Expert and Health & Value colleagues in generation of…
+Posted
+9 giorni fa·altro...
+
+Data Scientist
+Artemest
+40126 Bologna
+Candidati facilmente
+Artemest is looking for a clear thinking, organized and enthusiastic self-starter to work as the first data scientist in the team.
+Posted
+30+ giorni fa·altro...
+
+Senior Scientist - PL&Stability
+Evotec
+Verona, Veneto
+Tempo pieno
+Accurately review analytical data, as required.
+Write and/or review scientific and technical documentation, with the full accountability for the data presented…
+Posted
+30+ giorni fa·altro...
+
+Junior Data Scientist & Data Engineer
+Wind Tre S.p.A. con Socio Unico
+Rho, Lombardia
+800 € al mese
+Tirocinio formativo/stage
+Candidati facilmente
+You will create and manage automated data pipelines from data ingestion to information extraction.
+You will work together with data scientists and engineers,…
+Posted
+30+ giorni fa·altro...
+
+DATA ANALYST | DATA SCIENTIST | BI DATA ANALYST
+Techyon4,6
+20125 Milano
+Lavorerai principalmente con uno strumento di estrazione SQL e/o visualizzazione/analisi (come Tableau, Excel, Power Point) per elaborare le analisi e…
+Posted
+30+ giorni fa·altro...
+
+Addetta/o Data Scientist
+nuovo annuncio
+Fondaco SGR S.p.A.
+Torino, Piemonte
+Candidati facilmente
+Laurea in data science, ingegneria, matematica o fisica.
+Esperienza di minimo due anni su progetti in ambito data science.
+Posted
+7 giorni fa·altro...
+
+Internship Analyst
+CRIF3,4
+Bologna, Emilia-Romagna
+Tirocinio formativo/stage
+Contribuire alla progettazione e allo sviluppo di nuovi prodotti data driven, in collaborazione con i Manager e gli altri Data Scientist dell’area e con altri…
+Posted
+30+ giorni fa·altro...
+
+Unit Manager – Medicinal Chemistry
+AXXAM SPA
+Torre Annunziata, Campania
+Tirocinio formativo/stage
+Candidati facilmente
+Enthusiasm for generating knowledge from data.
+Ability to produce report / presentation to discuss projects and data.
+Manage the group of chemists.
+Posted
+30+ giorni fa·altro...
+
+Data Scientist
+Entain3,0
+00196 Roma
+Candidati facilmente
+Work with large, complex data sets.
+Structure relevant data science questions given a set of business objectives.
+MS degree in Statistic or Mathematic.
+Posted
+30+ giorni fa·altro...
+
+Principal Applications Scientist
+nuovo annuncio
+ASML
+Provincia di Siena, Toscana
+Understand various patterning methods to fabricate future memory devices through modeling studies, and interactions with key customers and industry experts.
+Posted
+7 giorni fa·altro...
+
+Data Scientist
+nuovo annuncio
+Uni Systems
+Varese, Lombardia
+Tempo pieno
+Candidati facilmente
+LPIS data analysis and data aggregation.
+At least 5 years of specific expertise in data analytics techniques and tools.
+Posted
+1 giorno fa·altro...
+
+DATA ARCHITECT
+nuovo annuncio
+S2E
+Da remoto in 20121 Milano
+Tempo indeterminato
+Candidati facilmente
+Acquisire e preparare i dati per usi analitici e/o operativi, garantendone la disponibilità, qualità, fruibilità ai Data Consumer, quali Data Scientist e Data…
+Posted
+2 giorni fa·altro...
+
+Senior Data Engineer
+H-FARM S.p.A
+Da remoto in 20143 Milano
+Tempo pieno
+Candidati facilmente
+In H-FARM abbiamo una business unit chiamata Digital Marketing, dove uniamo dati e creatività per generare risultati concreti con i nostri clienti.
+Posted
+30+ giorni fa·altro...
+
+Data Scientist & Machine Learning Engineer
+Almawave S.r.l.
+Roma, Lazio
+Analizzare e modellare data set tramite algoritmi statistici e di Machine Learning.
+Per il potenziamento dei team dedicati all’AI e alla Data Science,…
+Posted
+30+ giorni fa·altro...
+
+//a[@data-testid='pagination-page-12']
+Data Engineer
+nuovo annuncio
+TUI3,8
+Da remoto in Milano, Lombardia
+Build the Data platform required for optimal extraction, transformation, loading and orchestration of data from a wide variety of data sources using SQL and AWS…
+Posted
+2 giorni fa·altro...
+
+Junior Data Scientist
+sdg group
+Da remoto in Milano, Lombardia
+Conoscenza almeno basilare di SQL, Python e dei principali strumenti per la data science (Numpy, Pandas, Jupyter).
+Posted
+30+ giorni fa·altro...
+
+Analytical Scientist Technical Team Member (TTM)
+Evotec
+Verona, Veneto
+Tempo pieno
+Writing and/or reviewing scientific and technical documentation, with the full accountability for the data presented and the comments/conclusions provided, as…
+Posted
+30+ giorni fa·altro...
+
+Data Scientist
+BIP - Business Integration Partners3,3
+Da remoto in 90143 Palermo
++4 luoghi
+In contesti più semplificati in cui la componente di Data Engineering è meno elaborata, i nostri Data Scientist procederanno in autonomia anche nella data…
+Posted
+30+ giorni fa·altro...
+
+Data scientist
+Wikicasa
+Genova, Liguria
+Tirocinio formativo/stage
+Ottima conoscenza di database SQL (MySQL/MariaDB).
+Buona conoscenza di ricerca, sviluppo e testing di pipeline ML.
+Posted
+30+ giorni fa·altro...
+
+DATA SCIENTIST
+ENI3,8
+San Donato Milanese, Lombardia
+Tempo indeterminato
+Esperienza nell’utilizzo dell’architettura cloud Azure e dei principali servizi correlati rispetto allo sviluppo della pipeline di data science (ad esempio…
+Posted
+30+ giorni fa·altro...
+
+Internal Audit Data Scientist In Stage
+GIGROUP3,3
+10100 Torino
+800 € al mese
+Tempo determinato
++1
+Siamo alla ricerca di un Data Scientist che supporti il Team di Internal Audit con approfondimenti ottenuti dall'analisi dei dati aziendali.
+Posted
+30+ giorni fa·altro...
+
+Risk & Compliance Data Architect
+Accenture4,0
+Milano, Lombardia
+Tempo pieno
+Relazionarti con i data analyst e data scientist nell’implementazione di progetti che contemplano data lake, data warehouse, data mining e machine learning.
+Posted
+30+ giorni fa·altro...
+
+DATA SCIENTIST
+Vicino a Te
+Oristano, Sardegna
+Tempo indeterminato
+Selezionare i migliori strumenti software per data management e data analytics di Small e Big Data.
+Laurea magistrale in Data Science, Business Analytics,…
+Posted
+30+ giorni fa·altro...
+
+Stage Data Scientist
+Groupama3,6
+00144 Roma
+Tempo pieno
++1
+Sviluppare strumenti di data visualization.
+La risorsa verrà coinvolta full time in un progetto che prevede lo svolgimento delle seguenti attività:
+Posted
+30+ giorni fa·altro...
+
+Senior Scientist
+Evotec
+Verona, Veneto
+Tempo pieno
+Plan, set up, conduct, and analyse experiments independently ensuring project deliverables (written reports, presentations, data management) and discuss…
+Posted
+30+ giorni fa·altro...
+
+Data Scientist Senior
+NTT Data3,4
+00165 Roma
+Experience of at least 3-5 years as data scientist.
+Work with data engineers to produce fully productionized pipelines including data ingestion, cleaning,…
+Posted
+30+ giorni fa·altro...
+
+Field Application Scientist, High Content Screening - Remote
+PerkinElmer3,6
+Da remoto in Milano, Lombardia
+Understanding of clinical trial data/analytics is highly desirable.
+Experience with TIBCO Spotfire or other data analytics platforms is highly desirable.
+Posted
+30+ giorni fa·altro...
+
+Senior Data Engineer, Business Intelligence
+nuovo annuncio
+Technogym3,5
+Emilia-Romagna
+Acquire data from primary or secondary data sources (mongodb/bigquery) and maintain databases/data systems.
+Identify, analyze, and interpret trends or patterns…
+Posted
+7 giorni fa·altro...
+
+Lead Machine Learning Engineer - remote friendly
+Qonto
+Da remoto in Milano, Lombardia
+Tempo pieno
+Qonto is highly data-driven and our different business stakeholders are also thriving in that direction.
+You’ll work on difficult problems (few or no labeled…
+Posted
+30+ giorni fa·altro...
+
+//a[@data-testid='pagination-page-13']
+Senior Safety Scientist
+Alira Health
+Da remoto
+Tempo pieno
+Candidati facilmente
+Ensure accuracy and continued process improvement of safety data entry conventions.
+Work with vendor or client Data Management teams to ensure reconciliation of…
+Posted
+30+ giorni fa·altro...
+
+Global Residue Technical Expert (m/f/d)
+Corteva Agriscience
+Da remoto
+Tempo pieno
+Ability to independently design experiments, interpret complex technical data, provide recommendations and implications.
+Knowledge of Food Chain is a plus.
+Posted
+30+ giorni fa·altro...
+
+DATA SCIENTIST – ROMA Rif. Annuncio G.DS.RM
+R1spa
+Roma, Lazio
+Tempo pieno
+Ottima conoscenza dei linguaggi di programmazione R, Python e/o Java;
+Ottima conoscenza dei principali modelli di Machine Learning;
+Posted
+30+ giorni fa·altro...
+
+Development of Biochemical Assays – Enzymologist
+AXXAM SPA
+27010 Bresso
+Candidati facilmente
+Ability to work effectively under strict deadlines within a team framework in cross-functional projects as well as an independent scientist, in compliance with…
+Posted
+14 giorni fa·altro...
+
+JR DATA SCIENCE ENGINEER
+ELSE Corp
+Milano, Lombardia
+Tirocinio formativo/stage
+Candidati facilmente
+As a data-oriented engineer, you will be required to design and implement data management and data analytics services, monitor their performance in real-time…
+Posted
+30+ giorni fa·altro...
+
+Data Scientist
+nuovo annuncio
+AC&D Technologies
+Da remoto in Roma, Lazio
+Tempo pieno
+Dal lunedì al venerdì
+Candidati facilmente
+Assunzione urgente
+Assunzione di più candidati
+Esperienza pregressa per analisi dati con python (pandas) su progetti svolti per un cliente (es: non progetti interni in ambito pre-processing, data modeling,…
+Employer
+Ultimo accesso 4 giorni fa·altro...
+
+Data Scientist – Internship
+Easy Market3,7
+Rimini, Emilia-Romagna
+Tirocinio formativo/stage
+Lavorare a supporto del reparto Marketing identificando e integrando nuovi set di dati e modelli che possono essere sfruttati per le ottimizzazioni del business…
+Posted
+30+ giorni fa·altro...
+
+Data Engineer (018792)
+Hunters Group S.r.l.
+Padova, Veneto
+Tempo indeterminato
+Dal lunedì al venerdì
+Candidati facilmente
+La risorsa verrà inserita all'interno del team IoT & Data Analysis, l'obiettivo del team è di integrare i dati IoT con numerose altre fonti di dati presenti in…
+Posted
+30+ giorni fa·altro...
+
+Data Scientist
+Westhouse4,1
+Verona, Veneto
+Tempo indeterminato
++1
+Guidare i clienti nel loro percorso di trasformazione aziendale (partendo dalla determinazione come process mining o data science possono essere un valore…
+Posted
+30+ giorni fa·altro...
+
+Data Scientist
+Bridgestone
+Roma, Lazio
+Part-time
++2
+Signal processing for IoT data.
+3+ years of professional experience in applying machine learning and data mining techniques to real problems with copious…
+Posted
+30+ giorni fa·altro...
+
+Data Analyst/Scientist (m/w)
+Business Pool
+Provincia di Trento, Trentino-Alto Adige
+Analyse und Aufbereitung von Datenmodellen und Datenstrukturen.
+Konzipieren und Erstellen von Reportings.
+Formulierung von Handlungsempfehlungen nach Auswertung…
+Posted
+30+ giorni fa·altro...
+
+Junior Developer
+H-FARM S.p.A
+20143 Milano
+Tempo pieno
+Candidati facilmente
+Parte fondante di questo processo è il poter utilizzare, e proporre, tecnologie all'avanguardia, architetture e soluzioni innovative in un confronto continuo…
+Posted
+30+ giorni fa·altro...
+
+IoT & Digital Twin Junior Data Scientist
+Atos3,5
+Bari, Puglia
+Tecniche di data cleansing e di controllo integrità dei dati.
+Streaming data: Kafka, MS-Streaming Analytics, Spark Streaming.
+Posted
+24 giorni fa·altro...
+
+Solution Architect | Data & AI
+nuovo annuncio
+Avanade3,7
+Bologna, Emilia-Romagna
+Siamo alla ricerca di Solution Architect in ambito Data&AI che collaborino alla definizione di soluzioni IT per progetti in ambito Cloud Transformation,…
+Posted
+Oggi·altro...
+
+Data Engineer Senior
+Dils
+Milano, Lombardia
+Supportare il business ed il team di di data scientist nella creazione di estrazioni/report/dashboard BI.
+Mantenere ed evolvere le basi dati aziendali.
+Posted
+30+ giorni fa·altro...
+
+//a[@data-testid='pagination-page-14']
+Data Scientist Portafoglio Finanziario
+Mediolanum Banca3,4
+Basiglio, Lombardia
+Monitoraggio e analisi delle performance dei prodotti di risparmio gestito;
+Costruzione di KPI inerenti attività di monitoraggio;
+Posted
+30+ giorni fa·altro...
+
+Data Lab Consultant
+Jakala2,5
+20122 Milano
+Candidati facilmente
+Le risorse saranno inserite in un contesto fortemente dinamico e “data-intensive” dove potranno mettere a frutto, con un elevato grado di autonomia, le proprie…
+Posted
+30+ giorni fa·altro...
+
+Senior Customer Data Scientist - Customer Insight - Private...
+
+PwC4,0
+Milano, Lombardia
+Tempo pieno
+Hai forti competenze analitiche ed un approccio data-driven nel trovare soluzioni funzionali, creative ed innovative a progetti complessi;
+Posted
+30+ giorni fa·altro...
+
+CTO
+nuovo annuncio
+Reverse SpA
+Da remoto in Milano, Lombardia
+(Python) sia lato front-end (Javascript, Angular, React), hai familiarità con la metodologia AGILE, conosci le tematiche di machine learning e data science e…
+Posted
+Oggi·altro...
+
+data scientist
+3E Informatica3,5
+Torino, Piemonte
+Ricerchiamo Data Scientist per analisi dati e sviluppo di soluzioni per cui sono necessarie ottime hard skills e conoscenze di Business Intelligence, capacità…
+Posted
+30+ giorni fa·altro...
+
+Senior Data Scientist
+Open Search Network Ltd
+Milano, Lombardia
+Demonstrated experience with advanced data visualization libraries and tools (Matplotlib, Seaborn, Altair).
+Strong working knowledge on programming languages …
+Posted
+30+ giorni fa·altro...
+
+Data & Analytics Consultant - INTERNSHIP - Milano [CNS]
+PwC4,0
+Milano, Lombardia
+Tempo pieno
++1
+Sarai coinvolto in progetti di consulenza e maturerai esperienza su tematiche di Data Warehouse, Big Data, Business Intelligence, Data Science, Machine Learning…
+Posted
+30+ giorni fa·altro...
+
+Scientist II, Field Applications
+Thermo Fisher Scientific3,5
+Da remoto in Roma, Lazio
+Tempo pieno
+Strong data analysis/data manipulation skills.
+The role of FAS involves providing scientific expertise, applications support and training to customers with a…
+Posted
+27 giorni fa·altro...
+
+Analytics Tech-Product Manager
+nuovo annuncio
+Vodafone3,9
+Milano, Lombardia
+This includes also identifying new data sources and evaluate emerging technologies for data discovery usage.
+Delve into data from different systems, structured…
+Posted
+Appena pubblicato·altro...
+
+Data Scientist Senior
+Westhouse4,1
+Milano, Lombardia
+Tempo pieno
+Laurea, preferibilmente in Scienze Statistiche, Data Science, Matematica applicata o affini.
+Esperienza di almeno 5-10 anni nel ruolo, preferibilmente in ambito…
+Posted
+30+ giorni fa·altro...
+
+Spark Data Engineer
+Accenture4,0
+Roma, Lazio
+Tempo pieno
+Implementazione di procedure di data quality, prescrittive e statistiche, a supporto dei Data Scientist per la preparazione dei dataset.
+Posted
+30+ giorni fa·altro...
+
+Computer Forensic Scientist (Biometrics) (OCONUS)
+SOSi
+Vicenza, Veneto
+Coordinate with users and providers of biometrics and BEI to maximize effective use of biometrics data.
+SOSi is seeking a Computer Forensic Scientist with…
+Posted
+30+ giorni fa·altro...
+
+Data Scientist – Advanced Analytics
+Dockfintech
+Roma, Lazio
+Dock è alla ricerca di candidati con esperienza in contabilità applicata ad ambito fintech per inserimento in contesto finanziario.
+Posted
+30+ giorni fa·altro...
+
+R&I DATA ANALYST/SCIENTIST
+NIER Ingegneria3,3
+Bologna, Emilia-Romagna
+Implementazione di metodi di gestione del dato (cleansing, archiviazione, data check, etc.);
+Sviluppo di algoritmi con strumenti analytics o di data science per…
+Posted
+30+ giorni fa·altro...
+
+Data Scientist - SAS Specialist
+BIP - Business Integration Partners3,3
+Da remoto in 20122 Milano
+Tempo pieno
+Verrà data priorità ai candidati che dimostreranno in sede di intervista di avere un’attitudine a sviluppare e ricercare soluzioni innovative.
+Posted
+20 giorni fa·altro...
+
+//a[@data-testid='pagination-page-15']
+Data Scientist
+Prometeia3,8
+Da remoto in Milano, Lombardia
+Critical/experimental approach to data analysis.
+Critical analysis of large volumes of banking/insurance data.
+Experience with code versioning systems (git).
+Posted
+30+ giorni fa·altro...
+
+Data Engineer / Data Visualization Engineer
+Reale Mutua Assicurazioni4,2
+Torino, Piemonte
+Tempo indeterminato
+Works with data analysts, data scientist, data AI engineer and data architect in order to collaborate in creation, optimization, scaling data products and…
+Posted
+15 giorni fa·altro...
+
+Responsabile Advanced Analytics
+CairoRcs Media
+Milano, Lombardia
+Tempo indeterminato
+Lavorare con gli stakeholder interni (area marketing, advertising e campaign management) per identificare quali siano, nel contesto big data, i requisiti di…
+Posted
+30+ giorni fa·altro...
+
+Business Intelligence Analyst
+BIP - Business Integration Partners3,3
+Da remoto in 20122 Milano
++3 luoghi
+Conoscenza di tecnologie di data processing and extraction Big Data (Hive, Pig, Flume, Sqoop, Python basico).
+Supporterai la delivery tecnica ed applicativa dei…
+Posted
+30+ giorni fa·altro...
+
+Technology Consulting- Data & Analytics- Consultant Bari
+EY4,0
+Bari, Puglia
+Esperienza con strumenti per big data: Hadoop, Spark, Kafka;
+Esperienza con i servizi cloud Azure/AWS (es. EC2, EMR, RDS, Redshift, Azure data factory, Azure…
+Posted
+30+ giorni fa·altro...
+
+Fleet support centre Engineer
+ALSTOM4,0
+Sesto San Giovanni, Lombardia
+Data driven (makes objective decisions based on data/ facts and speaks with data).
+Defines standard rules to analyse train diagnostic data.
+Posted
+27 giorni fa·altro...
+
+Senior Data & Analytics Consultant - Financial Services [CNS...
+
+PwC4,0
+Milano, Lombardia
+Tempo pieno
+Sarai coinvolto in progetti di consulenza e maturerai esperienza su tematiche di Data Warehouse, Data Governance, Big Data, Business Intelligence e Data Science…
+Posted
+30+ giorni fa·altro...
+
+DATA SCIENTIST
+Reverse SpA
+Da remoto in Milano, Lombardia
+Sarai inserito in un contesto fortemente “data-intensive” e supporterai le altre figure del gruppo (Data Science Business Translator, Machine Learning Engineer,…
+Posted
+30+ giorni fa·altro...
+
+Data Scientist
+Alti Profili
+Marche
+Selezionare i migliori strumenti software per data management e data analytics di Small Data e Big Data.
+La persona che stiamo cercando sarà inserita nell'area…
+Posted
+30+ giorni fa·altro...
+
+Software Application Engineer / Data Scientist
+Tools group
+Milano, Lombardia
+Our solutions include Demand Analytics, Planning and Sensing, Inventory Optimisation and DRP.
+Demand Planning & Sensing, Inventory Optimization, Replenishment…
+Posted
+30+ giorni fa·altro...
+
+Data Scientist
+Atos3,5
+Bari, Puglia
+Competenze di business intelligence, di semantica, di ontologie per la gestione delle informazioni, di metodi e tecnologie per la gestione di progetti data…
+Posted
+30+ giorni fa·altro...
+
+Data Scientist
+Jakin
+Roma, Lazio
+Training on the job, con piano di formazione intensiva per incrementare le competenze negli ambiti di interesse;
+Posted
+30+ giorni fa·altro...
+
+DATA SCIENTIST
+TXT e-solutions SPA3,7
+Roma, Lazio
+Candidati facilmente
+A, leader nei servizi di IT Governance e parte del Gruppo TXT, per espansione e potenziamento dell’organico della sede di Roma, è alla ricerca di Risorse da…
+Posted
+30+ giorni fa·altro...
+
+Associate Scientist - Serology and Immunology Preclinical
+Adecco Italia3,7
+53100 Siena
+Tempo pieno
++1
+Prepares and presents scientific data in internal meetings.
+The associate scientist will be part of a vibrant team of scientists and will independently…
+Posted
+14 giorni fa·altro...
+
+DATA ENGINEER
+Edison3,9
+Milano, Lombardia
+Tempo indeterminato
+Ottima conoscenza delle tecnologie di data transformation (ETL) e di data communication.
+Problem solving, capacità di relazionarsi e lavorare in gruppo (agile…
+Posted
+21 giorni fa·altro...
+
+//a[@data-testid='pagination-page-16']
+AWS REDSHIFT DEVELOPER
+LUBEA
+Da remoto
+2+ anni di esperienza nel campo dell’ingegneria dei dati, data scientist, business intelligence o settori paralleli.
+Apertura e gestione case con AWS.
+Posted
+30+ giorni fa·altro...
+
+Desenvolvedor(a) Java Pleno | Busca
+Americanas S.A.
+Da remoto
+O time da busca da Americanas SA é responsável pelo ranking, lista/categorias de produtos, filtros, autocomplete, spell checking das marcas Americanas,…
+Posted
+30+ giorni fa·altro...
+
+ETL Developer per Data warehouse
+Centro Medico Santagostino2,8
+Milano, Lombardia
+Candidati facilmente
+Collaborerai con il nostro chief software architect e con la nostra data scientist per rispondere alle esigenze aziendali di gestione e analisi dei dati.
+Posted
+30+ giorni fa·altro...
+
+Quant Analyst - Data Scientist
+BIP - Business Integration Partners3,3
+90143 Palermo
++4 luoghi
+Laurea Specialistica in Ingegneria Informatica, Ingegneria Matematica, Data Science, Matematica applicata, Finanza Quantitativa o discipline affini (STEM);
+Posted
+30+ giorni fa·altro...
+
+Process Technologist R&D Automation
+Danieli Group3,6
+Buttrio, Friuli-Venezia Giulia
+We are looking for a Deep Learning/Computer vision scientist to work in our R&D team on the development of computer vision algorithms that can tackle these…
+Posted
+30+ giorni fa·altro...
+
+Data Analyst
+Randstad Italia Spa3,6
+Viadana, Lombardia
+Tempo indeterminato
++1
+Dal lunedì al venerdì
+Candidati facilmente
+Forte approccio quantitativo e brillanti capacità analitiche, supportata da basi statistiche.
+Passione e competenze nello sviluppo di modelli ed algoritmi di…
+Posted
+30+ giorni fa·altro...
+
+Team Leader - Physical Properties
+Evotec
+Verona, Veneto
+Tempo pieno
+Additional knowledge of other technologies like specific XRPD data manipulation, single crystal XRD, surface area, powder rheology, electron scanning microscopy…
+Posted
+30+ giorni fa·altro...
+
+Senior Data Architect
+Dedagroup spa3,7
+Roma, Lazio
+Candidati facilmente
+Interfacciarti con gli analisti funzionali per la comprensione delle problematiche che impattano sul disegno dell’architettura;
+Posted
+30+ giorni fa·altro...
+
+Machine Translation Scientist
+Translated4,1
+Da remoto in 00144 Roma
+Tempo pieno
+Candidati facilmente
+You will be embedded in Translated's AI team, which works on several products all centered around translation, such as expressive speech synthesis, Bayesian…
+Posted
+30+ giorni fa·altro...
+
+Expert/senior research scientist in distributed ledger techn...
+
+CEFRIEL
+Milano, Lombardia
+Sarai coinvolto nella stesura delle proposte e nella diffusione scientifica dei risultati dei progetti.
+Master o Dottorato di ricerca in discipline scientifiche…
+Posted
+30+ giorni fa·altro...
+
+B Cell Expert Scientist
+GSK4,1
+53100 Siena
+Ability to present scientific data.
+Can present own preclinical data at technical project team level.
+Ensures timely data collection & reporting (including…
+Posted
+21 giorni fa·altro...
+
+Data Analyst
+Fido
+20128 Milano
+Tempo pieno
+Candidati facilmente
+Present information using data visualization techniques.
+Undertake preprocessing of structured and unstructured data.
+Analytical mind and business acumen.
+Posted
+30+ giorni fa·altro...
+
+CRO & Analytics - Stage
+H-FARM S.p.A
+20143 Milano
+Tempo pieno
++1
+Candidati facilmente
+Parte fondante di questo processo è la possibilità di utilizzare e proporre tecnologie all'avanguardia, architetture e soluzioni innovative in un confronto…
+Posted
+30+ giorni fa·altro...
+
+Senior Data&Analytics Consultant - Financial Services - Mila...
+
+PwC4,0
+Milano, Lombardia
+Tempo pieno
+Sarai coinvolto in progetti di consulenza e maturerai esperienza su tematiche di Data Warehouse, Data Governance, Big Data, Business Intelligence e Data Science…
+Posted
+30+ giorni fa·altro...
+
+DATA SCIENTIST - computer vision
+Alti Profili
+Lombardia
+Capacità nella gestione dei dataset: estrazione dei dati e loro organizzazione, data cleaning e data wrangling.
+Conoscenza di algoritmi di computer vision.
+Posted
+30+ giorni fa·altro...
+
+//a[@data-testid='pagination-page-17']
+Data Science Engineer Senior
+Intesa San Paolo3,8
+Milano, Lombardia
+Svolgere azioni idonee in diverse fasi tecniche di un progetto di data science (data extraction, data exploration, technical performance testing).
+Posted
+30+ giorni fa·altro...
+
+Data Science & Machine Learning Specialist
+Snam4,0
+20097 San Donato Milanese
+Supportare la definizione della strategia per lo sviluppo di modelli di Machine Learning e di algoritmi ad hoc per realizzare soluzioni di: Forecasting, Natural…
+Posted
+30+ giorni fa·altro...
+
+Principal Data Scientist
+BIP - Business Integration Partners3,3
+Da remoto in 20122 Milano
+Esperienza nella gestione di team in ambito data projects.
+Le attività di presale e progettuali spaziano da tematiche di Advisory, a modelli di Machine Learning…
+Posted
+30+ giorni fa·altro...
+
+Senior Consultant - Engagement/Marketing Lead
+CRIF3,4
+Milano, Lombardia
+Nell’ambito delle applicazioni di marketing, su cui questa ricerca è focalizzata, forniamo il supporto necessario affinché i nostri deliverable siano inseriti…
+Posted
+30+ giorni fa·altro...
+
+Data Scientist | Categorie Protette - Centre of Excellence
+nuovo annuncio
+Avanade3,7
+Bologna, Emilia-Romagna
+1 L. 68/99, che collaborino alla realizzazione di progetti in ambito Cloud Transformation sfruttando le potenzialità della piattaforma Microsoft Azure.
+Posted
+2 giorni fa·altro...
+
+Data Scientist
+SISAL3,7
+20159 Milano
+Tempo pieno
+A è alla ricerca di un Data Scientist da inserire all’interno della Digital Factory.
+La figura sarà inserita a diretto riporto dell’AI & Data Platform Manager,…
+Posted
+30+ giorni fa·altro...
+
+Data Scientist
+G-move
+Da remoto in 50142 Firenze
+Tempo pieno
+Orario flessibile
+Candidati facilmente
+L'azienda svolge attività di sviluppo e consulenza in ambito IoT, big data, blockchain, cyber security (ISO 27001).
+Posted
+30+ giorni fa·altro...
+
+Senior Data Scientist
+Cortilia S.p.a Società Benefit
+Da remoto in Milano, Lombardia
+Tempo pieno
+Candidati facilmente
+Support CTO in defining and then implementing a data governance process compatible with Cortilia needs (e.g. data access policy, data lineage, data quality,…
+Posted
+30+ giorni fa·altro...
+
+Data Scientist - expert in data migration
+Mydesq Italia Srl
+Temporaneamente da remoto in 20123 Milano
+Fino a 2.000 € al mese
+Tempo pieno
+Candidati facilmente
+Analyze the Migration Data and perform data validations.
+Support the client in all data migration issues.
+Our suite of products consists in financial advisor’s…
+Posted
+21 giorni fa·altro...
+
+Senior Data Architect
+Deda Next
+Roma, Lazio
+Sarai inserito/a all’interno della nostra Dedagroup Public Services, azienda del Gruppo che offre alle Pubbliche Amministrazioni Centrali e Locali e alle…
+Posted
+30+ giorni fa·altro...
+
+Data Project Manager
+BIP - Business Integration Partners3,3
+35133 Padova
++1 luogo
+Progetti di realizzazione di Basi Dati integrate (Big data e non).
+Esperienze in ambito Data warehousing e data mining, conoscenza di costrutti SQL, concetti di…
+Posted
+30+ giorni fa·altro...
+
+Senior Data & Analytics Consultant [CNS]
+PwC4,0
+Milano, Lombardia
+Tempo pieno
+Sarai coinvolto in progetti di consulenza e maturerai esperienza su tematiche di Data Warehouse, Data Governance, Big Data, Business Intelligence e Data Science…
+Posted
+30+ giorni fa·altro...
+
+Data Engineer (Categorie Protette Art. 1 Legge 68/99)
+nuovo annuncio
+TUI Musement
+Da remoto in Milano, Lombardia
+Tempo pieno
+Candidati facilmente
+Assunzione urgente
+Fornire soluzioni di dati di alta qualità per TUI MM in conformità con gli SLA concordati e nel rispetto del budget.
+Esperienza di lavoro con framework CI/CD.
+Posted
+3 giorni fa·altro...
+
+Senior Manager Data & Analytics - Financial Services [CNS]
+PwC4,0
+Milano, Lombardia
+Tempo pieno
+Sarai coinvolto in progetti di consulenza e maturerai esperienza su tematiche di Data Warehouse, Data Governance, Big Data, Business Intelligence e Data Science…
+Posted
+30+ giorni fa·altro...
+
+Senior Machine Learning Engineer - remote friendly
+Qonto
+Da remoto in Milano, Lombardia
+Tempo pieno
+Within the Data department, the Data Products Team (10+) is an applied machine learning (ML) team with a focus on delivery, working closely with our data…
+Posted
+30+ giorni fa·altro...
+
+//a[@data-testid='pagination-page-18']
+Data Scientist
+Prima.it3,3
+Milano, Lombardia
+Siamo alla ricerca di nuovi talenti da inserire come Data Scientist.
+Monitorare l'andamento dei KPI, individuando problemi e aree di miglioramento.
+Posted
+30+ giorni fa·altro...
+
+Senior Data Scientist, Global Sales Performance
+Amplifon3,1
+Milano, Lombardia
+Share the data-analysis best practices.
+Preparation of presentation with data-based recommendations.
+Uses advanced analytics methods to extract insights from…
+Posted
+30+ giorni fa·altro...
+
+Lead Data Scientist
+Satispay
+Milano, Lombardia
+Tempo pieno
+Candidati facilmente
+Work alongside other talented data engineers and data analysts building a best in class data infrastructure and performing analysis on large sets of data to…
+Posted
+30+ giorni fa·altro...
+
+Digital Analytics - Junior Consultant
+H-FARM S.p.A
+20143 Milano
+Tempo pieno
+Candidati facilmente
+Potrai proporre nuove idee, utilizzare tecnologie all'avanguardia, architetture e soluzioni innovative in un confronto continuo con colleghi di differenti…
+Posted
+30+ giorni fa·altro...
+
+Digital Strategist & Analyst
+Wellnet
+Milano, Lombardia
+Tempo pieno
+Implementare e misurare strategie multicanale e data driven di digital marketing & sales con relativo measurement plan.
+Posted
+30+ giorni fa·altro...
+
+Customer Data Specialist
+YOOX NET-A-PORTER GROUP3,3
+Milano, Lombardia
++1 luogo
+Tempo pieno
+Good understanding of the data domain pillars (data collection, data analysis, data quality, governance etc.).
+The type of person we are looking for:
+Posted
+30+ giorni fa·altro...
+
+BIG DATA SCIENTIST- TORINO
+ISCS Srls3,3
+Torino, Piemonte
+Tempo pieno
+Come Data Scientist ti occuperai di ricercare e ideare modelli statistici innovativi per l'analisi dei dati, collaborando alla progettazione, sviluppo e…
+Posted
+28 giorni fa·altro...
+
+Junior Data Science
+GIGROUP3,3
+20136 Milano
+Tempo determinato
++1
+Supporto ai data scientist nella visualizzazione e analisi descrittiva dei dati;
+Automation, per attività di analisi e modellazione dati attraverso l’uso di…
+Posted
+27 giorni fa·altro...
+
+Data Scientist Categoria Protetta Lg. 68/99
+Randstad Italia Spa3,6
+Da remoto in Milano, Lombardia
+28.000 € - 35.000 € all''anno
+Tempo indeterminato
++1
+Dal lunedì al venerdì
+Candidati facilmente
+Formazione in materie Scientifiche (Laurea in Matematica, Statistica, Ingegneria Gestionale, Economia) o indirizzi affini.
+Data science: 2 anni (Obbligatorio).
+Posted
+30+ giorni fa·altro...
+
+Senior Data Scientist
+Prima.it3,3
+Milano, Lombardia
+Siamo alla ricerca di nuovi talenti da inserire come Senior Data Scientist.
+Monitorare l’andamento dei KPI, individuando problemi e aree di miglioramento.
+Posted
+30+ giorni fa·altro...
+
+CHIEF TECHNICAL OFFICIER
+Moxoff S.p.A.
+20157 Milano
+Candidati facilmente
+Lavorare in Moxoff significa fare parte di una grande famiglia che condivide gli stessi valori e la passione per l’innovazione.
+Posted
+30+ giorni fa·altro...
+
+Data Scientist - 017338
+HUNTERS GROUP
+20139 Milano
+Candidati facilmente
+Esperienza di almeno 2 anni nel ruolo di data scientist;
+Comunicare con chiarezza i risultati delle proprie analisi tramite documenti scritti e attraverso l'uso…
+Posted
+30+ giorni fa·altro...
+
+JUNIOR DATA ANALYST
+Adecco Italia3,7
+Roma, Lazio
+Tempo pieno
++1
+Customer Experience Analyst / Junior Data Analyst.
+La risorsa si interfaccerà con l'ufficio Marketing e l'ufficio Technology per l'analisi e l'interpretazione…
+Posted
+17 giorni fa·altro...
+
+Process Engineer for Small Scale Laboratory - Internship [20...
+
+GSK4,1
+53018 Rosia
+Tirocinio formativo/stage
+MSAT (Manufacturing science and technologies) Process science.
+Grazie all'esperienza di stage, la persona svilupperà competenze per l’applicazione reale in…
+Posted
+23 giorni fa·altro...
+
+Senior Medical Project Manager, Cell Therapy
+Gilead Sciences3,6
+Milano, Lombardia
+Presents scientific and clinical data in a variety of settings.
+Supports the generation of scientific data through collaboration with the Kite colleagues in R&D…
+Posted
+10 giorni fa·altro...
+
+//a[@data-testid='pagination-page-19']
+Master Data Specialist
+Page Personnel Italia3,1
+Alessandria, Piemonte
+41.000 € all''anno
+Agire come di riferimento per tutte le attività relative ai master data tecnici.
+Agire come contact point IT per raccogliere tutti i requisiti Master Data e i…
+Posted
+30+ giorni fa·altro...
+
+Senior Data Lab Solutions Architect
+Amazon EU SARL (Italy Branch)3,5
+Milano, Lombardia
+Tempo pieno
+Hands on experience as a database, data warehouse, big data/analytics developer or administrator, or work as a data scientist.
+Up to 25% travel may be required.
+Posted
+30+ giorni fa·altro...
+
+Artificial Intelligence Specialist (4681)
+Stevanato Group3,4
+Piombino Dese, Veneto
+Fornire competenze in materia nei settori dell'Intelligenza Artificiale (AI), Machine Learning (ML) e Deep Learning (DL).
+Posted
+30+ giorni fa·altro...
+
+IoT & Digital Twin Senior Data Scientist
+Atos3,5
+Bari, Puglia
+Tecniche di data cleansing e di controllo integrità dei dati.
+Streaming data: Kafka, MS-Streaming Analytics, Spark Streaming.
+Sviluppo di procedure di ETL/ELT.
+Posted
+24 giorni fa·altro...
+
+DATA ANALYST MANAGER-UDINE
+MAW S.p.A.4,2
+Udine, Friuli-Venezia Giulia
+Tempo indeterminato
+Pregressa esperienza (accademica o professionale) di almeno 3 anni nel ruolo di data Scientist/Analyst;
+Migliorare significativamente la qualità, l’efficienza e…
+Posted
+13 giorni fa·altro...
+
+Data Strategy Consultant
+Spring Italy
+Da remoto in Milano, Lombardia
+Per agenzia pubblicitaria di fama mondiale e leader nel settore, siamo alla ricerca di un Data Strategy Consultant da inserire nella sede di Milano.
+Posted
+30+ giorni fa·altro...
+
+Big Data Engineer
+BIP - Business Integration Partners3,3
+Da remoto in 90143 Palermo
++4 luoghi
+Certificazioni in ambito Data Engineering (es. Azure data engineer, Google Professional Data Engineer).
+Sarai responsabile di operare su Data Platform Big Data…
+Posted
+30+ giorni fa·altro...
+
+Head of Research, GH Vaccines
+GSK4,1
+53100 Siena
+Be a strong and innovative scientist with external recognition in the vaccine scientific community,.
+Ensure delivery of high quality data for Regulatory files,…
+Posted
+30+ giorni fa·altro...
+
+RD&T Battery Platform - Lab Technician - Bollate
+Solvay4,0
+Bollate, Lombardia
+Tempo determinato
+Simple data elaboration and critical analysis of results to support the definition of next steps for experimental activities during the discussion with the…
+Posted
+30+ giorni fa·altro...
+
+ML Engineering Senior
+NTT Data3,4
+20143 Milano
+Understanding of data structures, data modeling and software architecture;
+Experience in building an infrastructure for technical users, such as Data Scientist,…
+Posted
+30+ giorni fa·altro...
+
+Data Engineer Specialist
+RE COLLECTION SRL
+Mangone, Calabria
+Tempo pieno
+Costruire processi e pipeline in streaming di elaborazione dei big data di Cerved.
+Siamo pionieri del big data eco-system e ogni giorno ci impegniamo ad essere…
+Posted
+30+ giorni fa·altro...
+
+Electron Microscopy Data Bank Team Leader
+EMBL-EBI
+Da remoto in Milano, Lombardia
+The successful candidate will manage a team (of 7 staff members at present) to further develop EMDB, working with wwPDB partners and community experts, to…
+Posted
+30+ giorni fa·altro...
+
+Solution Architect
+RE COLLECTION SRL
+San Donato Milanese, Lombardia
+Tempo pieno
+Collaborare, affiancato da data architect senior e di grande esperienza, alla progettazione e all’evoluzione dell’architettura dei sistemi nosql e del data lake…
+Posted
+30+ giorni fa·altro...
+
+SERVICE - Data Analyst Manager (Costing)
+Danieli Group3,6
+Buttrio, Friuli-Venezia Giulia
+Pregressa esperienza (accademica o professionale) di almeno 6 anno nel ruolo di data Scientist/Analyst;
+Gestione dell’attività di sviluppo, test, deploy e…
+Posted
+30+ giorni fa·altro...
+
+Senior Statistician / Data Scientist - Data Scientist & Adva...
+
+IQVIA3,8
+Milano, Lombardia
+Tempo pieno
+Data Science & Advanced Analytics is responsible for developments of the statistical procedures and methods used for quality assurance processes, data…
+Posted
+30+ giorni fa·altro...
+
+//a[@data-testid='pagination-page-20']
+Marketing Automation Specialist
+H-FARM S.p.A
+20143 Milano
+Tempo pieno
+Candidati facilmente
+Parte fondante del processo è la possibilità di utilizzare e proporre tecnologie all'avanguardia, architetture e soluzioni innovative in un confronto continuo…
+Posted
+30+ giorni fa·altro...
+
+Specialist Solutions Architect
+Databricks
+Milano, Lombardia
+Candidati facilmente
+Provide technical expertise in an area such as data management, cloud platforms, data science, machine learning, or architecture.
+Posted
+30+ giorni fa·altro...
+
+Business Intelligence Specialist
+BIP - Business Integration Partners3,3
+Da remoto in Bologna, Emilia-Romagna
++3 luoghi
+Conoscenza di almeno una delle tecnologie di data processing and extraction Big Data (Hive, Pig, Flume, Sqoop, Python basico).
+Posted
+30+ giorni fa·altro...
+
+project manager
+Randstad3,6
+Bologna, Emilia-Romagna
+Tempo indeterminato
+Laurea ad indirizzo tecnico (preferibilmente ingegneria gestionale);
+Doti di Intraprendenza, spirito innovativo e problem solving.
+Posted
+30+ giorni fa·altro...
+
+mRNA Process Development Manager
+Thermo Fisher Scientific3,5
+Monza, Lombardia
+Tempo pieno
+Uses a data driven approach to progress development deliverables.
+You will join a newly established team responsible for cGMP mRNA-based drug production and you…
+Posted
+21 giorni fa·altro...
+
+Data Platform Engineer
+Avanade3,7
+Roma, Lazio
+Lavorerai nei principali mercati Enterprise (Automotive, Insurance and Banking, Energy and Resources), collaborando con professionisti internazionali di grande…
+Posted
+30+ giorni fa·altro...
+
+Big Data Engineer
+Immobiliare.it3,0
+Da remoto in Roma, Lazio
+Tempo pieno
+Artificial Intelligence and Data Engineering (AIDE) È il team di ricerca e sviluppo del gruppo Core che si occupa di definire e applicare le principali…
+Posted
+30+ giorni fa·altro...
+
+data scientist
+Randstad3,6
+Roma, Lazio
+Somministrazione
+Randstad Inhouse per importante cliente del settore delle Public Utilities è alla ricerca di un Data scientist da inserire nel dipartimento BIM per la sede di…
+Posted
+23 giorni fa·altro...
+
+Post-doc position in Human Neurophysiology of Sensorimotor C...
+
+Istituto Italiano di Tecnologia4,3
+Ferrara, Emilia-Romagna
+Tempo determinato
+Experience in advanced data analysis.
+In this context, we are looking for a highly-motivated scientist who will design and implement multi-agent interaction set…
+Posted
+30+ giorni fa·altro...
+
+ELECTRONIC ENGINEER | NEOLAUREATO INGEGNERIA ELETTRONICA | P...
+
+Techyon4,6
+Da remoto in Varese, Lombardia
+Si interfaccia con altre funzioni aziendali (R&D, Qualità, Produzione, Engineering, Acquisti) per individuare soluzioni/opportunità progettuali e/o per…
+Posted
+16 giorni fa·altro...
+
+Senior Big Data Engineer
+BIP - Business Integration Partners3,3
+Da remoto in 35133 Padova
++3 luoghi
+Sarai responsabile di operare su Data Platform Big Data o ibride, on-premises o cloud, implementando pipeline di lavorazione batch o real time, trasformazione e…
+Posted
+30+ giorni fa·altro...
+
+Deloitte NextHub Bari – Digital Risk & Regulatory – Data Man...
+
+Deloitte3,9
+Bari, Puglia
+Diploma o Laurea con indirizzo STEM.
+Interesse ad essere inseriti in un contesto consulenziale a contatto e per supporto dei propri colleghi che, a loro volta,…
+Posted
+14 giorni fa·altro...
+
+Deloitte NextHub Bari – Data Scientist & Engineering - Junio...
+
+Deloitte3,9
+Bari, Puglia
+Diploma o Laurea con indirizzo STEM.
+Interesse ad essere inseriti in un contesto consulenziale a contatto e per supporto dei propri colleghi che, a loro volta,…
+Posted
+30+ giorni fa·altro...
+
+Big Data Scientist- Torino
+ISCS
+10121 Torino
+Tempo pieno
+Candidati facilmente
+Come Data Scientist ti occuperai di ricercare e ideare modelli statistici innovativi per l'analisi dei dati, collaborando alla progettazione, sviluppo e…
+Posted
+28 giorni fa·altro...
+
+Senior Data Scientist
+Wellnet
+Milano, Lombardia
+Tempo pieno
+Conoscenza avanzata del linguaggio R: data handling and data visualization, statistics, estrazione dati via API.
+Ricerca e sviluppo di innovazioni su AIDA.
+Posted
+30+ giorni fa·altro...
+
+//a[@data-testid='pagination-page-21']
+Senior Business Analyst
+Wyser
+Da remoto in Roma, Lazio
+Interpretare i dati al fine di ideare e sviluppare iniziative strategiche volte al miglioramento della Customer Satisfaction;
+Posted
+14 giorni fa·altro...
+
+Senior UX/UI Designer - Private - Milano [CNS]
+PwC4,0
+Milano, Lombardia
+Tempo pieno
+Entrerai a far parte del nostro team di experience makers e seguirai progetti che spazieranno dal digital product design al service design,lavorando a stretto…
+Posted
+30+ giorni fa·altro...
+
+Marketing Insight Analyst Consultant
+H-FARM S.p.A
+20143 Milano
+Tempo pieno
+Candidati facilmente
+In HDM siamo guidati da un approccio integrato che mette in dialogo hard data e soft data.
+Parte fondante di questo processo è la possibilità di utilizzare e…
+Posted
+30+ giorni fa·altro...
+
+Senior Consultant - Data Scientist MLops - Corporate, Privat...
+
+Deloitte3,9
+Milano, Lombardia
+Prendere i modelli offline costruiti dagli data scientist e trasformarli in un vero e proprio sistema di produzione di apprendimento automatico;
+Posted
+30+ giorni fa·altro...
+
+Customer Analytics Consultant
+EY4,0
+20123 Milano
+Conoscenza in ambito data management e governance (data preparation, data quality, data cleaning, ecc.).
+Le risorse saranno inserite in un contesto Analytics…
+Posted
+30+ giorni fa·altro...
+
+Senior Sales Specialist/Account Manager for Analytical Ultra...
+
+Beckman Coulter Life Sciences3,6
+Da remoto in Milano, Lombardia
+Tempo pieno
+Track the market and activities effectively and provide accurate current and forecast data using information tools available as company Customer Relationship…
+Posted
+30+ giorni fa·altro...
+
+Senior Data Scientist - Actuarial Modelling - Allianz Direct
+Allianz Italy3,9
+Da remoto in 20145 Milano
+Tempo pieno
+Data collection and preparation for further analysis and modelling.
+Develop and update statistical models for Motor products using advanced statistical…
+Posted
+30+ giorni fa·altro...
+
+Medical Affairs Scientist (MAS) Lombardia e Piemonte (12 mon...
+
+Pfizer4,2
+Da remoto in Roma, Lazio
+Tempo pieno
++1
+Actively identifying data gaps for pipelines assets and actively collaborating with Medical Affairs Data Expert and Health & Value colleagues in generation of…
+Posted
+9 giorni fa·altro...
+
+Business Analyst
+BIP - Business Integration Partners3,3
+Da remoto in 20122 Milano
+Sarai responsabile di operare su piattaforme dati tradizionali per realizzare analisi di dati periodiche o ad hoc, nell’ambito di progettualità o in modalità a…
+Posted
+30+ giorni fa·altro...
+
+CUSTOMER EXPERIENCE ANALYST
+GIGROUP3,3
+00100 Roma
+Tempo determinato
+Per Gruppo Internazionale che svolge attività di distribuzione carburanti e vendita diretta dei lubrificanti e carburanti per la marina e per l’aviazione.
+Posted
+17 giorni fa·altro...
+
+Senior Data Scientist
+BIP - Business Integration Partners3,3
+Da remoto in 04011 Roma
++3 luoghi
+In contesti più semplificati in cui la componente di Data Engineering è meno elaborata, i nostri Data Scientist procederanno in autonomia anche nella data…
+Posted
+30+ giorni fa·altro...
+
+PROCESS TECHNOLOGIST AUTOMATION
+ManpowerGroup3,8
+Vicenza, Veneto
+Tempo pieno
+For a company operating in automation and control systems sector, we are looking for a Deep Learning/Computer vision scientist to work in R&D team on the…
+Posted
+30 giorni fa·altro...
+
+Senior Data Science/Assistant Manager Consultant - Roma
+KPMG3,9
+Roma, Lazio
+Harness the power of technology with a business strategy mindset.
+In un contesto fortemente orientato all'innovazione tecnologica con un’impostazione Business…
+Posted
+30+ giorni fa·altro...
+
+Data Architect Manager
+Human Value
+Milano, Lombardia
+Almeno 8 anni di esperienza in ambito big data, data architecture e data engineering.
+Padronanza del enterprise data architecture design.
+Posted
+30+ giorni fa·altro...
+
+Data Scientist - Categorie Protette
+Atelier Recruitment
+20157 Milano
+Tempo indeterminato
+Candidati facilmente
+Per il potenziamento del proprio organico siamo stati incaricati di ricercare Data Scientist che possa contribuire al miglioramento dei processi aziendali di…
+Posted
+30+ giorni fa·altro...
+
+//a[@data-testid='pagination-page-22']
+Senior Data Analyst/Data Scientist
+Adecco Italia3,7
+Mantova, Lombardia
+Tempo indeterminato
++1
+Dal lunedì al venerdì
+Adecco filiale di Casalmaggiore è in cerca di un Senior Data Analyst / Data Scientist di talento a supporto del piano di sviluppo di azienda leader in Italia…
+Posted
+30+ giorni fa·altro...
+
+Data scientist / Analista di prodotto
+EgoValeo
+Roma, Lazio
+Candidati facilmente
+Elaborazione dati statistici (data mining).
+Per la sede italiana di una multinazionale del settore Intrattenimento, presente in Europa e Sud America, stiamo…
+Posted
+30+ giorni fa·altro...
+
+Project Manager SaaS - SiliconExpert EMEA
+Arrow Electronics, Inc.3,5
+Da remoto in 20126 Milano
+Tempo indeterminato
++1
+High affinity for software and data.
+Our now 400+ electronics and software engineers have digitized data on more than 1 billion electronic components across…
+Posted
+30+ giorni fa·altro...
+
+Categorie protette- Data Scientist - MI/RO
+Page Personnel Italia3,1
+Milano, Lombardia
+26.000 € all''anno
+Si ricerca un* professionista con il desiderio di crescere professionalmente in ambito Data Science.
+La figura, a diretto riporto del Responsabile di funzione,…
+Posted
+16 giorni fa·altro...
+
+Software Developer
+Fondazione Links_Leading Innovation and Knowledge...
+
+10138 Torino
+Tempo pieno
++1
+Candidati facilmente
+Il candidato sarà inserito nel dominio di ricerca Connected Systems & Cybersecurity – che integra anche il laboratorio di Collaborative and Service Robotics, in…
+Posted
+30+ giorni fa·altro...
+
+Neo laureati Economia/Giurisprudenza - Categorie protette le...
+
+Abile job
+40132 Bologna
+Tempo indeterminato
+Candidati facilmente
+Compagnia assicurativa multiramo leader in Italia nei rami danni, ricerca Risorse da inserire, appartenenti alle categorie protette (L. 68/99), presso la sede…
+Posted
+30+ giorni fa·altro...
+
+Azure - Data Engineer
+NTT Data3,4
+00165 Roma
+In this role, you will deliver data acquisition, transformations and improvement, cleansing, conversion, compression, and loading of data into data lakes in…
+Posted
+30+ giorni fa·altro...
+
+Categorie protette- Data Scientist - Roma
+Page Personnel Italia3,1
+Roma, Lazio
+26.000 € all''anno
+RuoloSi ricerca un* professionista con il desiderio di crescere professionalmente in ambito Data Science.
+Conduzione di analisi di fattibilità, raccolta dei…
+Posted
+16 giorni fa·altro...
+
+Consumer Journey Data Analyst
+ManpowerGroup3,8
+Roma, Lazio
+Tempo indeterminato
++1
+Comfort with reporting, analytics and data visualisation with highly numeric & system-based approach.
+Analyse data points within CRM system, investigating…
+Posted
+30+ giorni fa·altro...
+
+Tableau Business Intelligence Consultant
+Ecoh Media
+Milano, Lombardia
+Solide basi statistiche e conoscenza di principali metodi di estrazione, incluso SQL, e data preparation / cleansing dei dati.
+Le nostri sedi di lavoro.
+Posted
+30+ giorni fa·altro...
+
+Mobility & Transportation Scientist – Government & Public Se...
+
+BIP - Business Integration Partners3,3
+04011 Roma
+Tempo indeterminato
+Mobility & Transportation Scientist – Government & Public Services.
+Quale sarà la tua sfida?
+Sarai parte attiva della crescita del nostro team del Government &…
+Posted
+30+ giorni fa·altro...
+
+Data Engineer - Categorie Protette legge 68/99.
+Abile job
+Temporaneamente da remoto in 20131 Milano
+Candidati facilmente
+Comprensione dei modelli di dati (data warehouse, data lake o qualsiasi loro versione più recente).
+Sarai responsabile dell'espansione e dell'ottimizzazione…
+Posted
+30+ giorni fa·altro...
+
+data scientist (cat. protetta l. 68/99)
+Randstad3,6
+Da remoto in Roma, Lazio
+Tempo indeterminato
+Randstad Talent Selection Hopportunities è la divisione di Randstad Italia specializzata nella Ricerca & Selezione di figure qualificate appartenenti alle…
+Posted
+30+ giorni fa·altro...
+
+Senior Consultant - Data Scientist NLP - Corporate, Private...
+
+Deloitte3,9
+Milano, Lombardia
+Suggerire approcci al solutioning dei requisiti dei clienti in ambito data science;
+Senior Consultant - Data Scientist NLP - Corporate, Private & Public Sector …
+Posted
+30+ giorni fa·altro...
+
+data scientist categoria protetta lg. 68/99
+Randstad3,6
+Da remoto in Roma, Lazio
+Tempo indeterminato
++1
+Randstad Talent Selection Hopportunities è la divisione di Randstad Italia specializzata nella Ricerca & Selezione di figure qualificate appartenenti alle…
+Posted
+30+ giorni fa·altro...
+
+//a[@data-testid='pagination-page-23']
+Azure Data Architect
+NTT Data3,4
+00165 Roma
+In this role, you will deliver data acquisition, transformations and improvement, cleansing, conversion, compression, and loading of data into data lakes in…
+Posted
+30+ giorni fa·altro...
+
+
+Senior Data Analyst / Data Scientist
+Caleffi S.P.A3,0
+Parma, Emilia-Romagna
++3 luoghi
+Tempo indeterminato
++1
+Dal lunedì al venerdì
+Candidati facilmente
+Assunzione urgente
+Siamo alla ricerca di un Senior Data Analyst / Data Scientist di talento a supporto del nostro importante piano di sviluppo.
+Employer
+Ultimo accesso 25 giorni fa
+
+Data Scientist
+Modelway SRL
+Torino, Piemonte
+Tempo pieno
+Candidati facilmente Assunzione di più candidati
+Ability to develop experimental and analytic plans for data modelling processes;
+Data processing, data labeling and augmentation, dataset creation; ·.
+Posted
+9 giorni fa
+
+Junior Data Scientist
+Volocom Srl
+20151 Milano
+1.200 € al mese
+Tempo indeterminato
++2
+Turno diurno
++1
+Candidati facilmente Assunzione di più candidati
+(www.volocom.it) è una società leader nel settore del Media Monitoring e della Media Analysis, che propone ai propri clienti servizi innovativi per l’analisi e…
+Employer
+Ultimo accesso 1 giorno fa
+
+Data Job Opportunities
+Michael Page3,6
+Milano, Lombardia
+Aziende specializzate in ambito Data Analytics & Visualization|Si valutano candidature spontanee Il nostro cliente Gestiamo opportunità presso start-up,…
+Posted
+13 giorni fa
+
+DATA SCIENTIST
+Michael Page3,6
+Da remoto in Roma, Lazio
+Il nostro cliente è una multinazionale in forte espansione operante nel settore E - Commerce per clienti nazionali e internazionali.
+Posted
+22 giorni fa
+
+DATA SCIENTIST
+Umana spa3,4
+Da remoto in Milano, Lombardia
++2 luoghi
+Tempo indeterminato
+Il candidato dovrà occuparsi dell’ analisi di dati per il training dei modelli utilizzati con lo scopo di automatizzare i processi, identificando la soluzione e…
+Posted
+20 giorni fa
+
+data scientist
+DACOMAT SRL
+Da remoto in Milano, Lombardia
+Tempo pieno
+# Data Scientist Remoto • Python • Machine Learning models - English >= 1…
+Posted
+22 giorni fa
+
+Data Scientist Junior
+Sferanet
+Da remoto in Roma, Lazio
+Implementazione di modelli di machine learning o deep learning quali classification, regression, clustering.
+Programmazione in Jupyter Notebook o Google Colab,…
+Posted
+17 giorni fa·altro...
+
+
+Data Scientist
+nuovo annuncio
+Thermo Fisher Scientific3,5
+Monza, Lombardia
+Tempo pieno
+Experience of 2+ years in data science.
+The data scientist collaborates with business partners to define the technical problem statement and hypothesis to test;…
+Posted
+Oggi·altro...
+
+
+Data Science Intern EMEA (Milan based)
+nuovo annuncio
+Boston Scientific Corporation3,9
+Da remoto in Milano, Lombardia
+Tirocinio formativo/stage
+Perform primary data analysis of our data.
+Work with the team to improve data quality and data governance.
+Technical expertise such as data models, data mining…
+Posted
+2 giorni fa·altro...
+
+
+DATA SCIENTIST/PYTHON (Remoto)
+nuovo annuncio
+Omicron Srl
+Milano, Lombardia
+Tempo determinato
+Dal lunedì al venerdì
+Candidati facilmente
+Azienda reattiva
+Esperienza pregressa per analisi dati con python (pandas) su progetti svolti per un cliente (es: non progetti interni in ambito pre-processing, data modeling,…
+Employer
+Ultimo accesso 3 giorni fa·altro...
+
+
+Data Scientist
+Blutec Srl
+Trento, Trentino-Alto Adige
++3 luoghi
+Tempo indeterminato
++2
+Dal lunedì al venerdì
+Candidati facilmente
+Progettazione data warehouse per analisi dati.
+Progettiamo soluzioni ad hoc per i nostri clienti in tutta Italia e abbiamo sede a Rimini, Bologna, Milano e…
+Posted
+30+ giorni fa·altro...
+
+
+DATA SCIENTIST | AI | COMPUTER VISION
+nuovo annuncio
+Techyon4,6
+Parma, Emilia-Romagna
+Progettare e fornire analisi e report di dati da fonti di diversi paesi;
+Laurea in Ingegneria Informatica o indirizzo equivalente;
+Posted
+3 giorni fa·altro...
+
+
+Data Scientist
+nuovo annuncio
+Gruppo MutuiOnline
+Faenza, Emilia-Romagna
++1 luogo
+Candidati facilmente
+Consulenza per approcci data driven;
+Gestione dell'infrastruttura e le data pipelines necessarie per portare i progetti in produzione;
+Posted
+Oggi·altro...
+
+
+Data Scientist
+nuovo annuncio
+Npo Sistemi S.r.l.4,5
+Vimodrone, Lombardia
+Candidati facilmente
+Ti occuperai di data mining, analisi dati, creazione di modelli statistici e di Machine Learning/Deep Learning, coprendo tutti gli ambiti cognitivi ad ampio…
+Posted
+1 giorno fa·altro...
+
+
+Remote Sensing Scientist Passive Microwave Imaging (Based in...
+
+nuovo annuncio
+EUMETSAT
+Da remoto in Italia
+Fino a 7.500 € al mese
+Tempo pieno
+Support the prototyping and operational implementation of advanced algorithms for retrieval of ocean and atmospheric product families from CIMR data and other…
+Posted
+Oggi
+
+Data Scientist -Milano
+ISCS SRL
+Da remoto in Milano, Lombardia
++2 luoghi
+Tempo pieno
+Come Data Scientist ti occuperai di ricercare e ideare modelli statistici innovativi per l'analisi dei dati, collaborando alla progettazione, sviluppo e…
+Posted
+30+ giorni fa
+
+DATA SCIENTIST
+UMANA S.p.A.3,4
+Da remoto in Milano, Lombardia
+Tempo indeterminato
++1
+Il candidato dovrà occuparsi dell’ analisi di dati per il training dei modelli utilizzati con lo scopo di automatizzare i processi, identificando la soluzione e…
+Posted
+20 giorni fa
+
+Data Scientist Junior M/F
+Gruppo Bancario Crédit Agricole Italia3,8
+Parma, Emilia-Romagna
+Tempo indeterminato
+Identificazione di nuove fonti informative, anche esterne all’azienda (dati di 3° parti) guidandone l’integrazione con i sistemi aiziendali.
+Posted
+30+ giorni fa·altro...
+
+
+DATA SCIENTIST
+TMC
+Milano, Lombardia
+Experience with processing large data sets (> 1 TB) is considered a plus.
+Proven experience in modeling physical-technical problems, risk modeling, algorithm…
+Posted
+30+ giorni fa·altro...
+
+
+2023 Data Science Internship
+Amazon EU SARL (Italy Branch)3,5
+Da remoto in Torino, Piemonte
+Part-time
++2
+Experience with big data: processing, filtering, and presenting large quantities (100K to Millions of rows) of data.
+Experience with MySQL/PostgreSQL/Redshift.
+Posted
+28 giorni fa·altro...
+
+
+DATA SCIENTIST | MACHINE LEARNING | DATA VISUALIZATION
+Techyon4,6
+Da remoto in 50142 Firenze
+Conoscenze in statistica e matematica, dei linguaggi di programmazione (SQL, Python, R, VBA ...
+), dei DBMS (DataBase Management Systems) e di data visualization…
+Posted
+30+ giorni fa·altro...
+
+
+Molecular R&D Scientist
+DiaSorin3,3
+Bresso, Lombardia
+Tempo pieno
+Produces & analyzes data for publication & presentation at scientific meetings.
+Responsible for initiating & executing scientific research and/or development…
+Posted
+10 giorni fa·altro...
+
+
+Junior Data Scientist
+Digital360
+Da remoto in Milano, Lombardia
+Raccolta e/o estrazione dati da diverse fonti (open data, social media, database aziendali, ecc.).
+Partecipazione ad incontri di analisi e raccolta requisiti…
+Posted
+30+ giorni fa·altro...
+
+
+Data Scientist
+nuovo annuncio
+MA Computer
+Torino, Piemonte
+Il candidato deve possedere competenze specifiche nell’utilizzo di vari strumenti: data mining, tecniche statistiche, algoritmi e principi di machine learning…
+Posted
+8 giorni fa·altro...
+
+
+R&D Data Scientist
+Hyntelo srl
+Pisa, Toscana
+Tempo pieno
+Our international team develops cutting-edge software to store, process, analyze and visualize data to automatically generate insights.
+Posted
+8 giorni fa·altro...
+
+
+Data Scientist/ Data Analyst
+GeekandJob
+Da remoto in Milano, Lombardia
+35.000 € - 40.000 € all''anno
+Tempo indeterminato
+Dal lunedì al venerdì
+Candidati facilmente
+Assunzione urgente
+Experience leveraging and analyzing unstructured data, i.e., social media data;
+Ability to transform data to create a story with actionable insights.
+Employer
+Ultimo accesso 24 giorni fa·altro...
+
+
+Junior Data Scientist
+Spectus
+Da remoto in Milano, Lombardia
+Conducting advanced data analyses and highly complex algorithms.
+You will get the chance to work closely with our senior Data Scientists and interface day by…
+Posted
+30+ giorni fa·altro...
+
+
+Junior Data Scientist - Internship
+Kirey Group
+Da remoto in Torino, Piemonte
+Apprendistato
++1
+Candidati facilmente
+Contiamo su solide partnership con i migliori vendor del mercato.
+Entrerai a far parte di un team di lavoro interdisciplinare che realizza progetti di sviluppo…
+Posted
+15 giorni fa·altro...
+
+
+DATA SCIENTIST
+Autotorino spa3,8
+Da remoto in Cosio Valtellino, Lombardia
+Tempo pieno
+Dal lunedì al venerdì
+Candidati facilmente
+Conoscenza delle principali librerie di data science (Pandas, Scikit-learn, Tensorflow, Keras, etc.);
+Analizzare dati provenienti da differenti sistemi, real…
+Posted
+30+ giorni fa·altro...
+
+
+Junior Data Scientist
+Piemme spa4,0
+Roma, Lazio
+Candidati facilmente
+Sviluppo di modelli di Machine Learning e Deep Learning.
+Hai conseguito il titolo di laurea magistrale in Data Science o in Ingegneria/Statistica/Matematica…
+Posted
+10 giorni fa·altro...
+
+
+Junior Data Scientist - Milano [CNS]
+PwC4,0
+Milano, Lombardia
+Tempo pieno
+Hai conseguito o stai conseguendo una laurea magistrale in Data Science , Statistica , Ingegneria Matematica , Fisica , Matematica o altre discipline…
+Posted
+30+ giorni fa·altro...
+
+
+Junior & Senior Data Scientist
+nuovo annuncio
+Jakala2,5
+Milano, Lombardia
+Conoscenza in ambito data management e governance (data preparation, data lineage, data quality, data clenasing, data masking, ecc.).
+Posted
+1 giorno fa·altro...
+
+
+Data Scientist
+ERRE Technology4,0
+Moncalieri, Piemonte
+Sfruttare metodologie statistiche per la validazione degli algoritmi di Machine Learning e data analysis.
+Le attività vengono proposte al Cliente attraverso…
+Posted
+30+ giorni fa·altro...
+
+
+Jr. Research Scientist
+IRBM
+Pomezia, Lazio
+Generate accurate and reliable set of data working hard at bench;
+Accurately record, analyse, summarize, and present data when required;
+Posted
+14 giorni fa·altro...
+
+
+Data scientist
+lol.travel
+Rimini, Emilia-Romagna
+Candidati facilmente
+Experience with data visualisation tools, such as D3.js, GGplot, etc.
+Experience with common data science toolkits, such as R, Weka, NumPy, MatLab, etc.
+Posted
+30+ giorni fa·altro...
+
+
+Molecular Biology Scientist
+AXXAM SPA
+27010 Bresso
+Candidati facilmente
+Sanger and NGS technologies, bioinformatics data analysis.
+Practice with set up and data output of TaqMan based RNA analysis.
+Posted
+30+ giorni fa·altro...
+
+
+Associate Scientist
+nuovo annuncio
+GSK4,1
+53100 Siena
+Tirocinio formativo/stage
+Prepares and presents scientific data in internal meeting within own Technical R&D area.
+Works closely under the direction of scientific staff to, implement,…
+Posted
+6 giorni fa·altro...
+
+
+Data Scientist
+i-EM
+57121 Livorno
+Tempo pieno
+In-depth knowledge of data science, machine learning and deep learning approaches.
+The CV sent must contain the authorization to process personal data pursuant…
+Posted
+30+ giorni fa·altro...
+
+
+Borsa Italiana - Associate, Junior Data Scientist
+Euronext
+Milano, Lombardia
+Tempo pieno
+Recommends underlying data systems, including big data solutions, and data analytic tool sets.
+Extracts meaning from large scale, structured, unstructured and…
+Posted
+30+ giorni fa·altro...
+
+
+Associate Scientist
+Evotec
+Verona, Veneto
+Tempo pieno
+Provide data checking, tabulated data and reports for accuracy.
+For our site in Verona, Italy, we are looking for a highly motivated Associate Scientist with…
+Posted
+30+ giorni fa·altro...
+
+
+Scientist Signal Processing
+NATO - OTAN4,5
+La Spezia, Liguria
+4.194 € al mese
+Tempo pieno
+Experience in developing signal- and data processing algorithms, and testing and validating them on data collected during scientific experimentation,…
+Posted
+30+ giorni fa·altro...
+
+
+DATA SCIENTIST | MACHINE LEARNING | BIG DATA
+nuovo annuncio
+Techyon4,6
+35121 Padova
+Adottare adeguate tecniche di data visualisation, effettuare l’elaborazione di dati strutturati e non strutturati per individuare trend e modelli;
+Posted
+3 giorni fa·altro...
+
+
+JUNIOR DATA SCIENTIST
+A2A S.p.A.3,4
+Milano, Lombardia
+Raccolta ed organizzazione dei dati storici dei livelli degli invasi e delle produzioni degli impianti idroelettrici.
+Posted
+10 giorni fa·altro...
+
+
+Data Scientist/Machine Learning
+Luna Labs Srl
+Milano, Lombardia
+Candidati facilmente
+Per ampliamento del nostro team interno ramo assicurativo, stiamo ricercando una figura con competenze in ambito Machine Learning e Intelligenza Artificiale.…
+Posted
+30+ giorni fa·altro...
+
+
+Junior Data Scientist
+TEIA Technologies S.r.l
+Da remoto in Milano, Lombardia
+Siamo alla ricerca di un Junior Data Scientist con 2 anni di esperienza circa nel ruolo.
+Posted
+30+ giorni fa·altro...
+
+
+Data Scientist
+Electra Vehicles
+Da remoto in Torino, Piemonte
+Tempo pieno
+Candidati facilmente
+Support in the collection & cleaning of data for model training.
+Anticipated power demand throughout an active driving cycle using route planning data.
+Employer
+Ultimo accesso 24 giorni fa·altro...
+
+
+J&J Consumer - RMC Scientist (permanent contract)
+nuovo annuncio
+Johnson & Johnson4,2
+Santa Palomba, Lazio
+Tempo indeterminato
+Lab data statistical analysis and reporting (Minitab) for raw materials.
+Technical lead to evaluate and execute projects to secure Business, ensure compliance,…
+Posted
+3 giorni fa·altro...
+
+
+Data Scientist
+Freudenberg Sealing Technologies S.a.s. di Externa...
+3,6
+Pinerolo, Piemonte
+Knowledge of data modelling logic and creation of data marts for data analysis.
+Create and implement necessary data model, data set, definition logic of data…
+Posted
+30+ giorni fa·altro...
+
+
+Data Scientist
+FARMAÈ GROUP
+Da remoto in 55049 Viareggio
+Tempo pieno
+Candidati facilmente
+FARMAE' SPA azienda leader nel settore della Salute & Benessere, è alla ricerca per inserimento in organico di una figura di Data Scientist da inserire all…
+Posted
+30+ giorni fa·altro...
+
+
+Data Engineer / Data Scientist
+Sorint4,0
+24050 Grassobbio
+Participate in the entire development lifecycle, from definition to design, implementation and testing.
+Collaborate with the team to move from proof-of-concept…
+Posted
+30+ giorni fa·altro...
+
+
+Data Scientist - stage
+nuovo annuncio
+Dune
+Da remoto in Milano, Lombardia
+1.000 € al mese
+Tempo indeterminato
++1
+Dal lunedì al venerdì
+Candidati facilmente
+Ti affiancherà un team di data scientists & data modelers, che ti trasmetterà le competenze necessarie per permetterti di mettere le mani in pasta appena…
+Posted
+2 giorni fa·altro...
+
+
+DATA SCIENTIST - MARKETING
+Iper La grande i3,6
+20149 Milano
+Candidati facilmente
+Analisi dati di vendita relativi alle performance economiche e di comportamento del cliente (dati carte fedeltà) con una logica orientata alla omnicanalità.
+Posted
+14 giorni fa·altro...
+
+
+Junior Data Scientist
+Rationence SRL
+Milano, Lombardia
+Tempo indeterminato
++1
+Dal lunedì al venerdì
+Candidati facilmente Assunzione di più candidati
+Ottime doti di problem solving.
+Buona conoscenza della lingua inglese.
+Conoscenza di almeno un linguaggio di programmazione, in particolare SAS.
+Employer
+Ultimo accesso 24 giorni fa·altro...
+
+
+Scientist / Cell Biology
+AXXAM SPA
+27010 Bresso
+Candidati facilmente
+Knowledge of data analysis software such as Microsoft Excel and GraphPad Prism.
+Axxam is also engaged in developing novel innovative therapies for diseases with…
+Posted
+30+ giorni fa·altro...
+
+
+Data Scientist
+Fendi3,9
+Roma, Lazio
+Evidence of successful delivery of data driven projects.
+Demonstrated interest in keeping up with emerging technologies and the data trends.
+Posted
+30+ giorni fa·altro...
+
+
+Data Scientist
+A-Tono
+Catania, Sicilia
+Sono rilevanti le conoscenze degli algoritmi di machine learning e deep learning, la conoscenza di linguaggi di programmazione come R e Python, l'uso di…
+Posted
+30+ giorni fa·altro...
+
+
+Formulation Development and Analytical Development Scientist
+Thermo Fisher Scientific3,5
+Ferentino, Lazio
+Tempo pieno
+The scientist works with a multidisciplinary project team for the success of the project and customer satisfaction.
+Guide Laboratory visits from Customers.
+Posted
+15 giorni fa·altro...
+
+
+Data Scientist - Machine Learning, Data Processing and Visua...
+
+Serco Europe3,4
+Da remoto in Ispra, Lombardia
+Candidati facilmente
+Experience in data processing, data visualisation, analytical problem solving.
+Design and implementation of data visualization dashboards with optimal usability…
+Posted
+30+ giorni fa·altro...
+
+
+Data Scientist - Process Science
+Johnson & Johnson4,2
+Latina, Lazio
+Tempo indeterminato
+Provide model lifecycle support activities for multivariate modeling efforts through statistical analysis of manufacturing data and model predictions.
+Posted
+30+ giorni fa·altro...
+
+
+Senior Data Scientist
+IQVIA3,8
+Da remoto
+Tempo pieno
+Knowledge of pharmaceutical market and experience with pharmaceutical data (medical, hospital, pharmacy, claims data) would be a plus, but not a must.
+Posted
+30+ giorni fa·altro...
+
+
+Data Scientist
+ION
+Da remoto in Pisa, Toscana
+Tempo indeterminato
++1
+You’ll be able to put at work the recent advances in technology for big data (data processing / visualization and machine learning) to imagine, customize, and…
+Posted
+30+ giorni fa·altro...
+
+
+Stage Data Scientist
+T4V Srl5,0
+Da remoto in 20123 Milano
+800 € al mese
+Tirocinio formativo/stage
+Turno diurno
++2
+Candidati facilmente Assunzione di più candidati
+Laureato o laureando, preferibilmente in Scienze Statistiche, Data Science, Matematica applicata o affini;
+Conoscenza di almeno uno dei seguenti linguaggi: SAS,…
+Employer
+Ultimo accesso 6 giorni fa·altro...
+
+
+Junior Data & AI Engineer
+Accenture4,0
+Da remoto in Roma, Lazio
++3 luoghi
+Tempo pieno
+Implementare procedure statistiche di qualità dei dati sulle sorgenti dati e applicare rigorose analisi iterative per supportare i data scientist nell…
+Posted
+30+ giorni fa·altro...
+
+
+BI Expert / Data Scientist
+Energee3 srl
+Reggio Emilia, Emilia-Romagna
+Tempo pieno
+Candidati facilmente
+Energee3 S.r.l., azienda di consulenza, progettazione e realizzazione di sistemi informativi, attiva nel settore dell'Information & Communication Technology …
+Posted
+30+ giorni fa·altro...
+
+
+Senior Data Scientist
+Vector Synergy
+19126 La Spezia
+Candidati facilmente
+Experience with geo-spatial data.
+At least 5 years of experience with data visualization.
+At least 3 years of experience with data modelling and database…
+Posted
+30+ giorni fa·altro...
+
+
+Data Scientist (International)
+Prima.it3,3
+Da remoto in Milano, Lombardia
+Milano - Italia (Possibilità Full Remote).
+Siamo alla ricerca di nuovi talenti da inserire come Data Scientist (International), che potranno essere basati…
+Posted
+30+ giorni fa·altro...
+
+
+Senior Data Scientist
+CRIF3,4
+Bologna, Emilia-Romagna
+Under the supervision of the Managers of the team, the data scientist will be involved in the following activities:
+Posted
+30+ giorni fa·altro...
+
+
+Digital Marketing Strategist
+H-FARM S.p.A
+Da remoto in 20143 Milano
+Tempo pieno
+Candidati facilmente
+In H-FARM abbiamo una business unit chiamata Digital Marketing (HDM), dove uniamo dati e creatività per generare risultati concreti con i nostri clienti.
+Posted
+30+ giorni fa·altro...
+
+
+Data Scientist Business Analytics
+nuovo annuncio
+Dentsu Aegis Network3,6
+Milano, Lombardia
+Tempo pieno
+Leading data collection from internal business units and client.
+Managing and running complex analysis using different tools and data analysis techniques.
+Posted
+7 giorni fa·altro...
+
+
+Data Scientist
+Piksel SRL
+Ispra, Lombardia
+Tempo pieno
+Candidati facilmente
+Expertise in the field of data analysis and data science (i.e. outlier identification and treatment, panel data, network analysis, etc..).
+Posted
+30+ giorni fa·altro...
+
+
+Data scientist - INTERNSHIP
+EasyMarket spa
+Rimini, Emilia-Romagna
+Tempo pieno
++1
+Dal lunedì al venerdì
+Candidati facilmente
+Lavora a supporto del reparto Marketing identificando e integrando nuovi set di dati e modelli che possono essere sfruttati per le ottimizzazioni del business.
+Posted
+10 giorni fa·altro...
+
+
+Analytics and Insights Intern
+Prada3,9
+Milano, Lombardia
+Tirocinio formativo/stage
+Integrate and analyze internal and external data coming from different data sources.
+Managing and proactively monitoring data integrity.
+Posted
+23 giorni fa·altro...
+
+
+Stage Data Science
+Exacon
+Da remoto in Milano, Lombardia
+Tirocinio formativo/stage
+Acquisirai competenze in ambito DB relazionali, NoSQL, Big Data, Data Science, Business Intelligence e Data Warehouse.
+Posted
+30+ giorni fa·altro...
+
+
+Process Development Scientist
+Evotec
+Modena, Emilia-Romagna
+Tempo pieno
+Examine data and preparing technical reports, summaries, protocols, and quantitative analysis and ensuring experiments are well documented.
+Posted
+30+ giorni fa·altro...
+
+
+Big Data Scientist- Torino
+ISCS SRL
+Torino, Piemonte
+Tempo pieno
+Come Data Scientist ti occuperai di ricercare e ideare modelli statistici innovativi per l'analisi dei dati, collaborando alla progettazione, sviluppo e…
+Posted
+28 giorni fa
+
+Stage - Junior Data Scientist
+Keda Srl
+Da remoto in Milano, Lombardia
+500 € - 800 € al mese
+Part-time
++2
+Orario flessibile
++2
+Candidati facilmente
+Keda Srl è una start-up innovativa nata nel 2017, con l’obiettivo di sviluppare competenze e capabilities nell’ambito della Digital Transformation, sia nel…
+Posted
+13 giorni fa·altro...
+
+
+Junior Data Scientist
+SI2001 S.p.A.
+Milano, Lombardia
+Tempo indeterminato
++1
+No weekend
++1
+Candidati facilmente
+Assunzione urgente
+Assunzione di più candidati
+SI2001 è specializzata nella realizzazione di progetti in ambito Microsoft su tecnologia Microsoft SharePoint e sul framework .
+Posted
+30+ giorni fa·altro...
+
+
+Data Scientist
+Contents.com
+20136 Milano
+Tempo indeterminato
++1
+Dal lunedì al venerdì
+Candidati facilmente
+Azienda reattiva
+Experience in data science and data analysis, including statistical analysis, A/B testing, including conducting experiments in large-scale environments.
+Employer
+Ultimo accesso 7 giorni fa·altro...
+
+
+Data Scientist
+nuovo annuncio
+Vodafone3,9
+Milano, Lombardia
+As a data scientist, you will be In charge to follow the entire technical pipeline starting from the customer-operator conversation up to the extraction of…
+Posted
+1 giorno fa·altro...
+
+
+Senior Data Scientist
+EY4,0
+20123 Milano
+Conoscenza in ambito data management (data preparation, data quality, data cleaning, ecc.).
+Laurea preferibilmente in Data Science, Scienze Statistiche, Big…
+Posted
+20 giorni fa·altro...
+
+
+Junior Data Scientist- Costumer Analytics
+EY4,0
+Bari, Puglia
+Laureato o laureando, preferibilmente in Data Science, Scienze Statistiche, Big data Analytics, Matematica, Ingegneria matematica, Fisica o affini con…
+Posted
+30+ giorni fa·altro...
+
+
+Data Scientist - Curricular internship
+Fater SpA3,9
+65010 Spoltore
+Apprendistato
++1
+Candidati facilmente
+Linguaggi di programmazione data science Python e R.
+Il tirocinio ha una durata di 6 mesi, è previsto un rimborso spese e la data di inizio è prevista ad…
+Posted
+30+ giorni fa·altro...
+
+
+DATA SCIENTIST
+Moxoff S.p.A.
+20158 Milano
+Candidati facilmente
+Hai maturato esperienze accademiche e lavorative nello sviluppo di modelli di data science e sei motivat* a metterle in pratica per offrire valore aggiunto al…
+Posted
+30+ giorni fa·altro...
+
+
+Earth Observation Ocean Scientist
+nuovo annuncio
+EUROPEAN SPACE AGENCY4,7
+Frascati, Lazio
+Tirocinio formativo/stage
+Knowledge of data-intensive science, digital technology and platforms applied to EO and Earth system sciences.
+Your main tasks will include:
+Posted
+2 giorni fa·altro...
+
+
+Data Scientist
+BNP Paribas3,9
+Milano, Lombardia
+Tempo indeterminato
++1
+La risorsa verrà inserita nella direzione Business Trasformation all’interno della struttura Data Office & Reporting, con l’obiettivo di sviluppare iniziative…
+Posted
+30+ giorni fa·altro...
+
+
+Stage Digital Data Scientist
+Wellnet
+Milano, Lombardia
+Tempo pieno
++1
+Familiarità con tools di data visualization.
+Data integration e data ingestion: processing e verifica dell’integrità dei dati.
+Posted
+30+ giorni fa·altro...
+
+
+Data Scientist, Machine Learning & AI
+Musixmatch
+Bologna, Emilia-Romagna
+Tempo indeterminato
++1
+Natural Language Processing and Query Understanding.
+Image Processing and Computer Vision.
+Recommendation systems and Content Personalization.
+Posted
+30+ giorni fa·altro...
+
+
+Small-Molecule Artificial Intelligence/Machine Learning Data...
+
+nuovo annuncio
+Angelini Pharma
+Roma, Lazio
+Knowledge in large scale data handling.
+Experience with relevant research applying modern machine learning and artificial intelligence techniques to preclinical…
+Posted
+3 giorni fa·altro...
+
+
+Junior Data Scientist
+BVA Doxa
+20144 Milano
+Gestione e analisi database e creazione di datawarehouse.
+Posted
+30+ giorni fa·altro...
+
+
+Data Scientist
+Snam4,0
+20097 San Donato Milanese
+Support the Manager of the "Data Science & Machine Learning" team in identifying how to leverage business data to generate business value.
+Posted
+30+ giorni fa·altro...
+
+
+Data Scientist
+Value Partners
+Da remoto in Milano, Lombardia
+Tempo indeterminato
+Laurea preferibilmente in Data Science, Data Analytics, Matematica, Ingegneria Informatica, Fisica o affini.
+Buona conoscenza delle principiali strategie di pre…
+Posted
+30+ giorni fa·altro...
+
+
+Data scientist
+GEO MARKETING SRL
+Roma, Lazio
+Tempo pieno
++1
+Aggiornamento di data base statistico territoriali fino al livello di sezione di censimento.
+Un contratto di lavoro a tempo determinato di sei mesi.
+Posted
+24 giorni fa
+
+Data Scientist_Sede di Osimo
+Lega del Filo d'Oro4,8
+Osimo, Marche
+Data Scientist_ La Risorsa, rispondendo al Responsabile IT, si occuperà principalmente dell’integrazione dei Sistemi Informativi.
+Posted
+30+ giorni fa·altro...
+
+
+Data Scientist
+3Brain AG
+16145 Genova
+Tempo pieno
+Candidati facilmente
+The candidate will have a critical role in establishing the foundations of the 3Brain’s future software products.
+This position also requires hands-on coding.
+Posted
+17 giorni fa·altro...
+
+
+Data scientist
+Marchesini Group S.p.a.4,5
+40065 Pianoro
+Candidati facilmente
+Neolaureato in Data science / Fisica / Matematica / Statistica;
+Esperienza nel campo dell’Analisi dati e Machine learning;
+Posted
+30+ giorni fa·altro...
+
+
+JUNIOR DATA SCIENTIST | ARTIFICIAL INTELLIGENCE ENTRY LEVEL
+JP Mawel
+Nola, Campania
+Stiamo cercando un "Junior Data Scientist" appassionato e di grande talento da inserire nel nostro team di Consulenti di Business Intelligence, Big data e…
+Posted
+30+ giorni fa·altro...
+
+
+Data Scientist – Artificial Intelligence - IBM CIC
+IBM3,9
+Napoli, Campania
+Tempo pieno
+Hands-on ML model development, Data refinement (data gathering will be done by on-site teams), ML training, ML Engineering, ML model lifecycle management and ML…
+Posted
+30+ giorni fa·altro...
+
+
+Data Scientist - Italy
+Cogniflare
+Da remoto in 20121 Milano
+Work with large, complex data sets.
+Develop comprehensive knowledge of Google data structures and metrics, advocating for changes where needed for product…
+Posted
+30+ giorni fa·altro...
+
+
+DATA SCIENTIST -MILANO
+ISCS Srls3,3
+Da remoto in Milano, Lombardia
++2 luoghi
+Tempo pieno
+Come Data Scientist ti occuperai di ricercare e ideare modelli statistici innovativi per l'analisi dei dati, collaborando alla progettazione, sviluppo e…
+Posted
+30+ giorni fa·altro...
+
+
+Senior Scientist - Analytical Sciences
+Evotec
+Verona, Veneto
+Tempo pieno
+Correctly and timely report the generated data, according to the data integrity principles.
+Office suite / chromatographic data systems (CDS – e.g. Empower).
+Posted
+30+ giorni fa·altro...
+
+
+Data Scientist
+LimaCorporate
+San Daniele del Friuli, Friuli-Venezia Giulia
+Supportare gli esperti interni ed esterni nella progettazione e nell’implementazione delle necessarie strutture dati, degli strumenti analitici e delle…
+Posted
+30+ giorni fa·altro...
+
+
+JUNIOR POWER BUSINESS ANALYST /DATA SCIENTIST
+ENI3,8
+San Donato Milanese, Lombardia
+Apprendistato
+Locale | Junior | Residential.
+In Eni siamo alla ricerca di una/un Junior Power Business Analyst/Data Scientist che, all’interno dell’Unità Organizzativa di…
+Posted
+22 giorni fa·altro...
+
+
+Junior Data Analyst
+ADR Aeroporti di Roma3,6
+Roma, Lazio
+Tempo indeterminato
+Candidati facilmente
+La struttura si occupa principalmente delle analisi di performance e della raccolta dati, in modo trasversale, per tutte le linee di business della Business…
+Posted
+17 giorni fa·altro...
+
+
+Data Scientist
+Empatica
+Da remoto in Milano, Lombardia
+Tirocinio formativo/stage
+Candidati facilmente
+Have worked a minimum of 3 years with medical or healthcare data.
+Analyze and visualize physiological and behavioral data to extract meaningful knowledge…
+Posted
+30+ giorni fa·altro...
+
+
+Data Scientist
+CGM Consulting
+Milano, Lombardia
+Tempo indeterminato
++1
+Laurea o laureando, preferibilmente in Data Science, Scienze Statistiche, Business Informatics, Big data Analytics, Matematica applicata, Ingegneria matematica…
+Posted
+30+ giorni fa·altro...
+
+
+Junior Data Scientist
+A. Agrati S.p.A3,4
+Veduggio con Colzano, Lombardia
+Conoscenza ed esperienza nell’utilizzo di tecniche di machine e deep learning, big data analytics, data modelling ed advanced simulation;
+Posted
+30+ giorni fa·altro...
+
+
+Data Scientist
+AKKA TECHNOLOGIES3,1
+Milano, Lombardia
+Tempo indeterminato
+Il candidato lavorerà in qualità di Data Scientist e si occuperà dell’analisi dei dati per il controllo attivo delle reti di telecomunicazioni.
+Posted
+30+ giorni fa·altro...
+
+
+R&D Testing Scientist (m/f/d)
+Enapter
+Pisa, Toscana
+Tempo pieno
+Candidati facilmente
+Utilise Python to analyse data in order to generate reports, graphs and create basic models.
+Set up experimental tests and studies in the R&D department, create…
+Posted
+30+ giorni fa·altro...
+
+
+Senior Data Scientist Market Potential
+LUXOTTICA3,5
+Milano, Lombardia
+B - Assess the effectiveness and accuracy of new/external data sources and data gathering techniques.
+C - Develop custom data models and algorithms to apply to…
+Posted
+30+ giorni fa·altro...
+
+
+Cell Biology Scientist
+AXXAM SPA
+27010 Bresso
+Candidati facilmente
+Axxam is also engaged in developing strategic partnerships aimed at generating novel innovative therapies for diseases with high unmet medical need.
+Posted
+30+ giorni fa·altro...
+
+
+JR DATA SCIENTIST
+Connexia Società Benefit srl
+Milano, Lombardia
+Candidati facilmente
+Build data tools and data viz to give insights.
+We are looking for a Jr. Data Scientist who will assist our project team and our customers to design and define…
+Posted
+30+ giorni fa·altro...
+
+
+Senior Clinical Data Scientist- EMEA wide
+Syneos Health Clinical
+Da remoto
+Coordinates cross functional data cleaning activities to ensure quality standards and timelines are met for clinical data deliverables Ensures the required data…
+Posted
+29 giorni fa·altro...
+
+
+Cell Biology Scientist experienced in iPSC
+AXXAM SPA
+27010 Bresso
+Candidati facilmente
+Evaluate, analyse and interpret research data.
+Axxam is also engaged in developing novel innovative therapies for diseases with a high unmet medical need.
+Posted
+13 giorni fa·altro...
+
+
+Data Scientist
+Kirey Group
+Da remoto in 10134 Torino
+Candidati facilmente
+Contiamo su solide partnership con i migliori vendor del mercato.
+Per la nostra divisione Information Management, a diretto riposto del Senior Manager, stiamo…
+Posted
+15 giorni fa·altro...
+
+
+Data Engineer / Python Developer
+CGM Consulting
+Milano, Lombardia
+Tempo indeterminato
++1
+Siamo alla ricerca di profili con esperienza come Data Engineer e conoscenza di linguaggio Python da impiegare presso un nostro cliente.
+Posted
+30+ giorni fa·altro...
+
+
+Junior Data & Analytics Consultant [CNS]
+PwC4,0
+Milano, Lombardia
+Tempo pieno
+Sarai coinvolto in progetti di consulenza e maturerai esperienza su tematiche di Data Warehouse, Data Governance, Big Data, Business Intelligence e Data Science…
+Posted
+30+ giorni fa·altro...
+
+
+Data Scientist
+MAW - Men At Work Spa - Filiale di Firenze4,2
+Firenze, Toscana
+Tempo pieno
+Dal lunedì al venerdì
+Candidati facilmente
+La risorsa si occuperà di condurre sperimentazioni su algoritmi di machine learning e analizzare i dati a supporto delle decisioni aziendali.
+Posted
+30+ giorni fa·altro...
+
+
+Senior Data Scientist
+Sysdig
+Milano, Lombardia
+Candidati facilmente
+Lead data science solutions from beginning to end.
+Streams of high-resolution time-series data and events coming from customers' infrastructure give us the…
+Posted
+29 giorni fa·altro...
+
+
+Data Scientist -Milano
+ISCS
+Da remoto in 20121 Milano
++2 luoghi
+Tempo pieno
+Candidati facilmente
+Come Data Scientist ti occuperai di ricercare e ideare modelli statistici innovativi per l'analisi dei dati, collaborando alla progettazione, sviluppo e…
+Posted
+30+ giorni fa·altro...
+
+
+Data scientist
+Experis3,5
+San Giuliano Milanese, Lombardia
+Tempo pieno
+2+ years of working experience in a research science, machine learning, or data scientist role with a strong track record leveraging both structured and…
+Posted
+30+ giorni fa
+
+Research Scientist
+IRBM
+Pomezia, Lazio
+Active participation with the program teams and the ability to design the bioanalytical methods and interpret the data within the program context, using both…
+Posted
+30 giorni fa·altro...
+
+
+Senior Data Scientist
+Cortilia4,0
+Da remoto in Milano, Lombardia
+For data querying and processing: AWS Athena, Spark;
+For data storage: AWS S3, Snowflake, Deltalake;
+At least 2 years of experience in managing small/medium…
+Posted
+30+ giorni fa·altro...
+
+
+DATA SCIENTIST - PYTHON/SPARK
+Proxima Network
+Da remoto in Roma, Lazio
+Tempo indeterminato
++1
+Dal lunedì al venerdì
+Candidati facilmente
+Azienda reattiva
+Assunzione di più candidati
+FACTORY, un centro di competenze dove sviluppiamo progetti, principalmente Web application in ambito Risk Management e Cripto Currency, Big data e Sentiment…
+Employer
+Ultimo accesso 2 giorni fa·altro...
+
+
+DATA ENGINEER
+LUBEA
+Da remoto
+3+ anni di esperienza nel campo dell’ingegneria dei dati, data scientist, business intelligence o settori paralleli;
+Ottimo utilizzo di SQL scripting;
+Posted
+30+ giorni fa·altro...
+
+
+AI Developer Junior/Senior
+Sferanet
+Da remoto in Roma, Lazio
+Capacità di ingegnerizzazione di codice ereditato dal team di data scientist che si occupa di implementare ed addestrare i modelli di ML e DL.
+Posted
+15 giorni fa·altro...
+
+
+Data Scientist
+Falconi
+Da remoto
+Transformar dados em resultados nas demandas de clientes externos juntamente com o time de consultoria;
+Exercer a supervisão técnica do time, entre outras…
+Posted
+30+ giorni fa·altro...
+
+
+Principal Biologist
+Corteva Agriscience
+Da remoto in 26100 Cremona
+Tempo pieno
+Accountable for exact planting, applications and evaluations as well reliable upload of data to pertinent data bases.
+MSc or PhD is preferred.
+Posted
+9 giorni fa·altro...
+
+
+SENIOR FULLSTACK DATA SCIENTIST | DEEP LEARNING | ECOMMERCE
+Techyon4,6
+Da remoto in 20060 Cassina de' Pecchi
+Design and co-develop end-to-end solutions: data ingestion, data storage, query & processing, data transformation and analysis / consumption of outputs.
+Posted
+30+ giorni fa·altro...
+
+
+Product Designer
+nuovo annuncio
+Everli3,0
+Da remoto in Milano, Lombardia
+Tempo pieno
+Candidati facilmente
+You will be obsessed with research and experiments to identify areas of improvement and new opportunities before defining the best solution to design in the…
+Posted
+1 giorno fa·altro...
+
+
+Data Engineer
+TechnoAlpin
+Bolzano - Bozen, Trentino-Alto Adige
+Tempo pieno
+As a Data Scientist, you will work to unlock the value of this data as comprehensively as possible.
+You will develop data-driven services (e.g. production…
+Posted
+30+ giorni fa·altro...
+
+
+Data Science Specialist
+Thermo Fisher Scientific3,5
+Da remoto
+Tempo pieno
+This role will play a critical role in driving the evolution and updates of data science to enable the commercial team to make data-driven decisions.
+Posted
+16 giorni fa·altro...
+
+
+Data Scientist
+Exacon
+Milano, Lombardia
+Selezionare caratteristiche, costruire e ottimizzare i classificatori mediante tecniche di apprendimento automatico, usando metodologie di data mining all…
+Posted
+30+ giorni fa·altro...
+
+
+DATA SCIENTIST
+Akronos Technologies
+Torino, Piemonte
+Laurea magistrale o PhD in discipline scientifiche;
+Esperienza nel trattamento di dati e nel reporting;
+Buona conoscenza della lingua inglese.
+Posted
+30+ giorni fa·altro...
+
+
+Junior Data Scientist – Maternity leave replacement
+ING Direct3,9
+Milano, Lombardia
+Demonstrated solid data handling skills.
+The candidate will support the team in applying advanced analytics and quantitative algorithms, statistical modelling…
+Posted
+30+ giorni fa·altro...
+
+
+Data Science Consultant
+nuovo annuncio
+Jakala2,5
+00187 Roma
+Candidati facilmente
+Conoscenza in ambito data management e governance (data preparation, data quality, ecc.).
+Conoscenza in ambito data integration e streaming, con relativi…
+Posted
+2 giorni fa·altro...
+
+
+Internship - Process Virtualization and Intelligence
+Pirelli4,3
+Milano, Lombardia
+Tirocinio formativo/stage
+To manage vast amounts of inter-functional data, and help R&D dept.
+Enhancing data collection procedures to include information that is relevant for building…
+Posted
+30+ giorni fa·altro...
+
+
+Clinical Research Scientist
+AIMS
+Da remoto in Nerviano, Lombardia
+Work closely with Medical Monitor and Data Management to support medical review and data query resolution.
+Experience in clinical protocol development, medical…
+Posted
+30+ giorni fa·altro...
+
+
+DATA SCIENTIST
+R1 S.p.A.
+Roma, Lazio
+Tempo pieno
+La risorsa dovrà possedere i seguenti requisiti e competenze: Ottima conoscenza dei linguaggi di programmazione R, Python e/o Java; Ottima conoscenza dei…
+Posted
+10 giorni fa·altro...
+
+
+Principal Scientist - Bioanalysis
+Evotec
+Verona, Veneto
+Tempo pieno
+Sign and date the final report of the study (phase report for delegated phase of GLP study) to indicate acceptance of responsibility for the validity of the…
+Posted
+30+ giorni fa·altro...
+
+
+Data Scientist
+Open Search Network Ltd
+Milano, Lombardia
++1 luogo
+Management, manipulation, standardisation and storage of data, in line with the main recognized standards in the field of data security and privacy;
+Posted
+30+ giorni fa·altro...
+
+
+Data scientist and optimization expert
+EnginSoft SpA4,7
+Giambellino, Lombardia
+Tempo pieno
+Data scientist and optimization expert.
+Work with data preparation, processing and analysis using state of the art data analytics tools (e.g. Python, R) in…
+Posted
+30+ giorni fa·altro...
+
+
+AI Developer Junior/Senior
+SFERANET SRL
+Da remoto in 00156 Roma
+Tempo pieno
+Dal lunedì al venerdì
+Candidati facilmente Assunzione di più candidati
+Capacità di ingegnerizzazione di codice ereditato dal team di data scientist che si occupa di implementare ed addestrare i modelli di ML e DL.
+Employer
+Ultimo accesso 7 giorni fa·altro...
+
+
+DATA SCIENTIST - ALLIANZ SPA
+Allianz Italy3,9
+Da remoto in 20145 Milano
+Tempo pieno
+Storytelling and data visualization skills;
+Good knowledge of programming languages for data analysis (Python, PySpark);
+Posted
+30+ giorni fa·altro...
+
+
+Senior Data Scientist - Active TS/SCI
+Logistics Management Institute
+Vicenza, Veneto
+Tempo pieno
+Must have an enterprise perspective to data and how the data drives business value.
+Demonstrate the ability to frame and scale data problems to analyze,…
+Posted
+30+ giorni fa·altro...
+
+
+Data Scientist
+Opyn
+20156 Milano
+Efficientamento e innovazione nelle attività di data management e data mining.
+Disegno, sviluppo e delivery di progetti di Business Intelligence e data analysis…
+Posted
+30+ giorni fa·altro...
+
+
+Data Scientist
+IQUII2,5
+Da remoto in Roma, Lazio
+Le analisi dei dati serviranno a guidare la progettazione di nuovi prodotti /servizi per il cliente, business model o strategie commerciali, (Pricing…
+Posted
+30+ giorni fa·altro...
+
+
+JR MACHINE LEARNING PYTHON ENGINEER
+ELSE Corp
+Milano, Lombardia
+Tirocinio formativo/stage
+Candidati facilmente
+This Data Scientist internship role is ideal for someone who is inquisitive, likes to solve problems and who thrives in a start-up environment.
+Posted
+30+ giorni fa·altro...
+
+
+Data Scientist - Center of Excellence (Innovation HUB)
+Avanade3,7
+Bologna, Emilia-Romagna
+5+ years of experience using statistics and data science.
+Support project teams in developing client solutions that are passionate about exploratory data…
+Posted
+30+ giorni fa·altro...
+
+
+Data Engineer M/F
+Max Mara3,8
+Reggio Emilia, Emilia-Romagna
+Tempo indeterminato
++1
+Esperienza pregressa in ambito data management.
+Sarai responsabile di operare su Data Platform Big Data o ibride, on-premises o Cloud, implementando pipeline di…
+Posted
+30+ giorni fa·altro...
+
+
+Data Scientist
+Reale Mutua Assicurazioni4,2
+10122 Torino
+Indagare nuove tecniche all'interno delle discipline di sua competenza (Advanced Analytics e Artificial Intelligence) e suggerire e promuovere cambiamenti data…
+Posted
+30+ giorni fa·altro...
+
+
+Medical Affairs Scientist (MAS) - Emilia Romagna e Toscana
+Pfizer4,2
+Da remoto in Roma, Lazio
+Tempo pieno
+Actively identifying data gaps for pipelines assets and actively collaborating with Medical Affairs Data Expert and Health & Value colleagues in generation of…
+Posted
+9 giorni fa·altro...
+
+
+Data Scientist
+Artemest
+40126 Bologna
+Candidati facilmente
+Artemest is looking for a clear thinking, organized and enthusiastic self-starter to work as the first data scientist in the team.
+Posted
+30+ giorni fa·altro...
+
+
+Senior Scientist - PL&Stability
+Evotec
+Verona, Veneto
+Tempo pieno
+Accurately review analytical data, as required.
+Write and/or review scientific and technical documentation, with the full accountability for the data presented…
+Posted
+30+ giorni fa·altro...
+
+
+Junior Data Scientist & Data Engineer
+Wind Tre S.p.A. con Socio Unico
+Rho, Lombardia
+800 € al mese
+Tirocinio formativo/stage
+Candidati facilmente
+You will create and manage automated data pipelines from data ingestion to information extraction.
+You will work together with data scientists and engineers,…
+Posted
+30+ giorni fa·altro...
+
+
+DATA ANALYST | DATA SCIENTIST | BI DATA ANALYST
+Techyon4,6
+20125 Milano
+Lavorerai principalmente con uno strumento di estrazione SQL e/o visualizzazione/analisi (come Tableau, Excel, Power Point) per elaborare le analisi e…
+Posted
+30+ giorni fa·altro...
+
+
+Addetta/o Data Scientist
+nuovo annuncio
+Fondaco SGR S.p.A.
+Torino, Piemonte
+Candidati facilmente
+Laurea in data science, ingegneria, matematica o fisica.
+Esperienza di minimo due anni su progetti in ambito data science.
+Posted
+7 giorni fa·altro...
+
+
+Internship Analyst
+CRIF3,4
+Bologna, Emilia-Romagna
+Tirocinio formativo/stage
+Contribuire alla progettazione e allo sviluppo di nuovi prodotti data driven, in collaborazione con i Manager e gli altri Data Scientist dell’area e con altri…
+Posted
+30+ giorni fa·altro...
+
+
+Unit Manager – Medicinal Chemistry
+AXXAM SPA
+Torre Annunziata, Campania
+Tirocinio formativo/stage
+Candidati facilmente
+Enthusiasm for generating knowledge from data.
+Ability to produce report / presentation to discuss projects and data.
+Manage the group of chemists.
+Posted
+30+ giorni fa·altro...
+
+
+Data Scientist
+Entain3,0
+00196 Roma
+Candidati facilmente
+Work with large, complex data sets.
+Structure relevant data science questions given a set of business objectives.
+MS degree in Statistic or Mathematic.
+Posted
+30+ giorni fa·altro...
+
+
+Principal Applications Scientist
+nuovo annuncio
+ASML
+Provincia di Siena, Toscana
+Understand various patterning methods to fabricate future memory devices through modeling studies, and interactions with key customers and industry experts.
+Posted
+7 giorni fa·altro...
+
+
+Data Scientist
+nuovo annuncio
+Uni Systems
+Varese, Lombardia
+Tempo pieno
+Candidati facilmente
+LPIS data analysis and data aggregation.
+At least 5 years of specific expertise in data analytics techniques and tools.
+Posted
+1 giorno fa·altro...
+
+
+DATA ARCHITECT
+nuovo annuncio
+S2E
+Da remoto in 20121 Milano
+Tempo indeterminato
+Candidati facilmente
+Acquisire e preparare i dati per usi analitici e/o operativi, garantendone la disponibilità, qualità, fruibilità ai Data Consumer, quali Data Scientist e Data…
+Posted
+2 giorni fa·altro...
+
+
+Senior Data Engineer
+H-FARM S.p.A
+Da remoto in 20143 Milano
+Tempo pieno
+Candidati facilmente
+In H-FARM abbiamo una business unit chiamata Digital Marketing, dove uniamo dati e creatività per generare risultati concreti con i nostri clienti.
+Posted
+30+ giorni fa·altro...
+
+
+Data Scientist & Machine Learning Engineer
+Almawave S.r.l.
+Roma, Lazio
+Analizzare e modellare data set tramite algoritmi statistici e di Machine Learning.
+Per il potenziamento dei team dedicati all’AI e alla Data Science,…
+Posted
+30+ giorni fa·altro...
+
+
+Data Engineer
+nuovo annuncio
+TUI3,8
+Da remoto in Milano, Lombardia
+Build the Data platform required for optimal extraction, transformation, loading and orchestration of data from a wide variety of data sources using SQL and AWS…
+Posted
+2 giorni fa·altro...
+
+
+Junior Data Scientist
+sdg group
+Da remoto in Milano, Lombardia
+Conoscenza almeno basilare di SQL, Python e dei principali strumenti per la data science (Numpy, Pandas, Jupyter).
+Posted
+30+ giorni fa·altro...
+
+
+Analytical Scientist Technical Team Member (TTM)
+Evotec
+Verona, Veneto
+Tempo pieno
+Writing and/or reviewing scientific and technical documentation, with the full accountability for the data presented and the comments/conclusions provided, as…
+Posted
+30+ giorni fa·altro...
+
+
+Data Scientist
+BIP - Business Integration Partners3,3
+Da remoto in 90143 Palermo
++4 luoghi
+In contesti più semplificati in cui la componente di Data Engineering è meno elaborata, i nostri Data Scientist procederanno in autonomia anche nella data…
+Posted
+30+ giorni fa·altro...
+
+
+Data scientist
+Wikicasa
+Genova, Liguria
+Tirocinio formativo/stage
+Ottima conoscenza di database SQL (MySQL/MariaDB).
+Buona conoscenza di ricerca, sviluppo e testing di pipeline ML.
+Posted
+30+ giorni fa·altro...
+
+
+DATA SCIENTIST
+ENI3,8
+San Donato Milanese, Lombardia
+Tempo indeterminato
+Esperienza nell’utilizzo dell’architettura cloud Azure e dei principali servizi correlati rispetto allo sviluppo della pipeline di data science (ad esempio…
+Posted
+30+ giorni fa·altro...
+
+
+Internal Audit Data Scientist In Stage
+GIGROUP3,3
+10100 Torino
+800 € al mese
+Tempo determinato
++1
+Siamo alla ricerca di un Data Scientist che supporti il Team di Internal Audit con approfondimenti ottenuti dall'analisi dei dati aziendali.
+Posted
+30+ giorni fa·altro...
+
+
+Risk & Compliance Data Architect
+Accenture4,0
+Milano, Lombardia
+Tempo pieno
+Relazionarti con i data analyst e data scientist nell’implementazione di progetti che contemplano data lake, data warehouse, data mining e machine learning.
+Posted
+30+ giorni fa·altro...
+
+
+DATA SCIENTIST
+Vicino a Te
+Oristano, Sardegna
+Tempo indeterminato
+Selezionare i migliori strumenti software per data management e data analytics di Small e Big Data.
+Laurea magistrale in Data Science, Business Analytics,…
+Posted
+30+ giorni fa·altro...
+
+
+Stage Data Scientist
+Groupama3,6
+00144 Roma
+Tempo pieno
++1
+Sviluppare strumenti di data visualization.
+La risorsa verrà coinvolta full time in un progetto che prevede lo svolgimento delle seguenti attività:
+Posted
+30+ giorni fa·altro...
+
+
+Senior Scientist
+Evotec
+Verona, Veneto
+Tempo pieno
+Plan, set up, conduct, and analyse experiments independently ensuring project deliverables (written reports, presentations, data management) and discuss…
+Posted
+30+ giorni fa·altro...
+
+
+Data Scientist Senior
+NTT Data3,4
+00165 Roma
+Experience of at least 3-5 years as data scientist.
+Work with data engineers to produce fully productionized pipelines including data ingestion, cleaning,…
+Posted
+30+ giorni fa·altro...
+
+
+Field Application Scientist, High Content Screening - Remote
+PerkinElmer3,6
+Da remoto in Milano, Lombardia
+Understanding of clinical trial data/analytics is highly desirable.
+Experience with TIBCO Spotfire or other data analytics platforms is highly desirable.
+Posted
+30+ giorni fa·altro...
+
+
+Senior Data Engineer, Business Intelligence
+nuovo annuncio
+Technogym3,5
+Emilia-Romagna
+Acquire data from primary or secondary data sources (mongodb/bigquery) and maintain databases/data systems.
+Identify, analyze, and interpret trends or patterns…
+Posted
+7 giorni fa·altro...
+
+
+Lead Machine Learning Engineer - remote friendly
+Qonto
+Da remoto in Milano, Lombardia
+Tempo pieno
+Qonto is highly data-driven and our different business stakeholders are also thriving in that direction.
+You’ll work on difficult problems (few or no labeled…
+Posted
+30+ giorni fa·altro...
+
+
+Senior Safety Scientist
+Alira Health
+Da remoto
+Tempo pieno
+Candidati facilmente
+Ensure accuracy and continued process improvement of safety data entry conventions.
+Work with vendor or client Data Management teams to ensure reconciliation of…
+Posted
+30+ giorni fa·altro...
+
+
+Global Residue Technical Expert (m/f/d)
+Corteva Agriscience
+Da remoto
+Tempo pieno
+Ability to independently design experiments, interpret complex technical data, provide recommendations and implications.
+Knowledge of Food Chain is a plus.
+Posted
+30+ giorni fa·altro...
+
+
+DATA SCIENTIST – ROMA Rif. Annuncio G.DS.RM
+R1spa
+Roma, Lazio
+Tempo pieno
+Ottima conoscenza dei linguaggi di programmazione R, Python e/o Java;
+Ottima conoscenza dei principali modelli di Machine Learning;
+Posted
+30+ giorni fa·altro...
+
+
+Development of Biochemical Assays – Enzymologist
+AXXAM SPA
+27010 Bresso
+Candidati facilmente
+Ability to work effectively under strict deadlines within a team framework in cross-functional projects as well as an independent scientist, in compliance with…
+Posted
+14 giorni fa·altro...
+
+
+JR DATA SCIENCE ENGINEER
+ELSE Corp
+Milano, Lombardia
+Tirocinio formativo/stage
+Candidati facilmente
+As a data-oriented engineer, you will be required to design and implement data management and data analytics services, monitor their performance in real-time…
+Posted
+30+ giorni fa·altro...
+
+
+Data Scientist
+nuovo annuncio
+AC&D Technologies
+Da remoto in Roma, Lazio
+Tempo pieno
+Dal lunedì al venerdì
+Candidati facilmente
+Assunzione urgente
+Assunzione di più candidati
+Esperienza pregressa per analisi dati con python (pandas) su progetti svolti per un cliente (es: non progetti interni in ambito pre-processing, data modeling,…
+Employer
+Ultimo accesso 4 giorni fa·altro...
+
+
+Data Scientist – Internship
+Easy Market3,7
+Rimini, Emilia-Romagna
+Tirocinio formativo/stage
+Lavorare a supporto del reparto Marketing identificando e integrando nuovi set di dati e modelli che possono essere sfruttati per le ottimizzazioni del business…
+Posted
+30+ giorni fa·altro...
+
+
+Data Engineer (018792)
+Hunters Group S.r.l.
+Padova, Veneto
+Tempo indeterminato
+Dal lunedì al venerdì
+Candidati facilmente
+La risorsa verrà inserita all'interno del team IoT & Data Analysis, l'obiettivo del team è di integrare i dati IoT con numerose altre fonti di dati presenti in…
+Posted
+30+ giorni fa·altro...
+
+
+Data Scientist
+Westhouse4,1
+Verona, Veneto
+Tempo indeterminato
++1
+Guidare i clienti nel loro percorso di trasformazione aziendale (partendo dalla determinazione come process mining o data science possono essere un valore…
+Posted
+30+ giorni fa·altro...
+
+
+Data Scientist
+Bridgestone
+Roma, Lazio
+Part-time
++2
+Signal processing for IoT data.
+3+ years of professional experience in applying machine learning and data mining techniques to real problems with copious…
+Posted
+30+ giorni fa·altro...
+
+
+Data Analyst/Scientist (m/w)
+Business Pool
+Provincia di Trento, Trentino-Alto Adige
+Analyse und Aufbereitung von Datenmodellen und Datenstrukturen.
+Konzipieren und Erstellen von Reportings.
+Formulierung von Handlungsempfehlungen nach Auswertung…
+Posted
+30+ giorni fa·altro...
+
+
+Junior Developer
+H-FARM S.p.A
+20143 Milano
+Tempo pieno
+Candidati facilmente
+Parte fondante di questo processo è il poter utilizzare, e proporre, tecnologie all'avanguardia, architetture e soluzioni innovative in un confronto continuo…
+Posted
+30+ giorni fa·altro...
+
+
+IoT & Digital Twin Junior Data Scientist
+Atos3,5
+Bari, Puglia
+Tecniche di data cleansing e di controllo integrità dei dati.
+Streaming data: Kafka, MS-Streaming Analytics, Spark Streaming.
+Posted
+24 giorni fa·altro...
+
+
+Solution Architect | Data & AI
+nuovo annuncio
+Avanade3,7
+Bologna, Emilia-Romagna
+Siamo alla ricerca di Solution Architect in ambito Data&AI che collaborino alla definizione di soluzioni IT per progetti in ambito Cloud Transformation,…
+Posted
+Oggi·altro...
+
+
+Data Engineer Senior
+Dils
+Milano, Lombardia
+Supportare il business ed il team di di data scientist nella creazione di estrazioni/report/dashboard BI.
+Mantenere ed evolvere le basi dati aziendali.
+Posted
+30+ giorni fa·altro...
+
+
+Data Scientist Portafoglio Finanziario
+Mediolanum Banca3,4
+Basiglio, Lombardia
+Monitoraggio e analisi delle performance dei prodotti di risparmio gestito;
+Costruzione di KPI inerenti attività di monitoraggio;
+Posted
+30+ giorni fa·altro...
+
+
+Data Lab Consultant
+Jakala2,5
+20122 Milano
+Candidati facilmente
+Le risorse saranno inserite in un contesto fortemente dinamico e “data-intensive” dove potranno mettere a frutto, con un elevato grado di autonomia, le proprie…
+Posted
+30+ giorni fa·altro...
+
+
+Senior Customer Data Scientist - Customer Insight - Private...
+
+PwC4,0
+Milano, Lombardia
+Tempo pieno
+Hai forti competenze analitiche ed un approccio data-driven nel trovare soluzioni funzionali, creative ed innovative a progetti complessi;
+Posted
+30+ giorni fa·altro...
+
+
+CTO
+nuovo annuncio
+Reverse SpA
+Da remoto in Milano, Lombardia
+(Python) sia lato front-end (Javascript, Angular, React), hai familiarità con la metodologia AGILE, conosci le tematiche di machine learning e data science e…
+Posted
+Oggi·altro...
+
+
+data scientist
+3E Informatica3,5
+Torino, Piemonte
+Ricerchiamo Data Scientist per analisi dati e sviluppo di soluzioni per cui sono necessarie ottime hard skills e conoscenze di Business Intelligence, capacità…
+Posted
+30+ giorni fa·altro...
+
+
+Senior Data Scientist
+Open Search Network Ltd
+Milano, Lombardia
+Demonstrated experience with advanced data visualization libraries and tools (Matplotlib, Seaborn, Altair).
+Strong working knowledge on programming languages …
+Posted
+30+ giorni fa·altro...
+
+
+Data & Analytics Consultant - INTERNSHIP - Milano [CNS]
+PwC4,0
+Milano, Lombardia
+Tempo pieno
++1
+Sarai coinvolto in progetti di consulenza e maturerai esperienza su tematiche di Data Warehouse, Big Data, Business Intelligence, Data Science, Machine Learning…
+Posted
+30+ giorni fa·altro...
+
+
+Scientist II, Field Applications
+Thermo Fisher Scientific3,5
+Da remoto in Roma, Lazio
+Tempo pieno
+Strong data analysis/data manipulation skills.
+The role of FAS involves providing scientific expertise, applications support and training to customers with a…
+Posted
+27 giorni fa·altro...
+
+
+Analytics Tech-Product Manager
+nuovo annuncio
+Vodafone3,9
+Milano, Lombardia
+This includes also identifying new data sources and evaluate emerging technologies for data discovery usage.
+Delve into data from different systems, structured…
+Posted
+Appena pubblicato·altro...
+
+
+Data Scientist Senior
+Westhouse4,1
+Milano, Lombardia
+Tempo pieno
+Laurea, preferibilmente in Scienze Statistiche, Data Science, Matematica applicata o affini.
+Esperienza di almeno 5-10 anni nel ruolo, preferibilmente in ambito…
+Posted
+30+ giorni fa·altro...
+
+
+Spark Data Engineer
+Accenture4,0
+Roma, Lazio
+Tempo pieno
+Implementazione di procedure di data quality, prescrittive e statistiche, a supporto dei Data Scientist per la preparazione dei dataset.
+Posted
+30+ giorni fa·altro...
+
+
+Computer Forensic Scientist (Biometrics) (OCONUS)
+SOSi
+Vicenza, Veneto
+Coordinate with users and providers of biometrics and BEI to maximize effective use of biometrics data.
+SOSi is seeking a Computer Forensic Scientist with…
+Posted
+30+ giorni fa·altro...
+
+
+Data Scientist – Advanced Analytics
+Dockfintech
+Roma, Lazio
+Dock è alla ricerca di candidati con esperienza in contabilità applicata ad ambito fintech per inserimento in contesto finanziario.
+Posted
+30+ giorni fa·altro...
+
+
+R&I DATA ANALYST/SCIENTIST
+NIER Ingegneria3,3
+Bologna, Emilia-Romagna
+Implementazione di metodi di gestione del dato (cleansing, archiviazione, data check, etc.);
+Sviluppo di algoritmi con strumenti analytics o di data science per…
+Posted
+30+ giorni fa·altro...
+
+
+Data Scientist - SAS Specialist
+BIP - Business Integration Partners3,3
+Da remoto in 20122 Milano
+Tempo pieno
+Verrà data priorità ai candidati che dimostreranno in sede di intervista di avere un’attitudine a sviluppare e ricercare soluzioni innovative.
+Posted
+20 giorni fa·altro...
+
+
+Data Scientist
+Prometeia3,8
+Da remoto in Milano, Lombardia
+Critical/experimental approach to data analysis.
+Critical analysis of large volumes of banking/insurance data.
+Experience with code versioning systems (git).
+Posted
+30+ giorni fa·altro...
+
+
+Data Engineer / Data Visualization Engineer
+Reale Mutua Assicurazioni4,2
+Torino, Piemonte
+Tempo indeterminato
+Works with data analysts, data scientist, data AI engineer and data architect in order to collaborate in creation, optimization, scaling data products and…
+Posted
+15 giorni fa·altro...
+
+
+Responsabile Advanced Analytics
+CairoRcs Media
+Milano, Lombardia
+Tempo indeterminato
+Lavorare con gli stakeholder interni (area marketing, advertising e campaign management) per identificare quali siano, nel contesto big data, i requisiti di…
+Posted
+30+ giorni fa·altro...
+
+
+Business Intelligence Analyst
+BIP - Business Integration Partners3,3
+Da remoto in 20122 Milano
++3 luoghi
+Conoscenza di tecnologie di data processing and extraction Big Data (Hive, Pig, Flume, Sqoop, Python basico).
+Supporterai la delivery tecnica ed applicativa dei…
+Posted
+30+ giorni fa·altro...
+
+
+Technology Consulting- Data & Analytics- Consultant Bari
+EY4,0
+Bari, Puglia
+Esperienza con strumenti per big data: Hadoop, Spark, Kafka;
+Esperienza con i servizi cloud Azure/AWS (es. EC2, EMR, RDS, Redshift, Azure data factory, Azure…
+Posted
+30+ giorni fa·altro...
+
+
+Fleet support centre Engineer
+ALSTOM4,0
+Sesto San Giovanni, Lombardia
+Data driven (makes objective decisions based on data/ facts and speaks with data).
+Defines standard rules to analyse train diagnostic data.
+Posted
+27 giorni fa·altro...
+
+
+Senior Data & Analytics Consultant - Financial Services [CNS...
+
+PwC4,0
+Milano, Lombardia
+Tempo pieno
+Sarai coinvolto in progetti di consulenza e maturerai esperienza su tematiche di Data Warehouse, Data Governance, Big Data, Business Intelligence e Data Science…
+Posted
+30+ giorni fa·altro...
+
+
+DATA SCIENTIST
+Reverse SpA
+Da remoto in Milano, Lombardia
+Sarai inserito in un contesto fortemente “data-intensive” e supporterai le altre figure del gruppo (Data Science Business Translator, Machine Learning Engineer,…
+Posted
+30+ giorni fa·altro...
+
+
+Data Scientist
+Alti Profili
+Marche
+Selezionare i migliori strumenti software per data management e data analytics di Small Data e Big Data.
+La persona che stiamo cercando sarà inserita nell'area…
+Posted
+30+ giorni fa·altro...
+
+
+Software Application Engineer / Data Scientist
+Tools group
+Milano, Lombardia
+Our solutions include Demand Analytics, Planning and Sensing, Inventory Optimisation and DRP.
+Demand Planning & Sensing, Inventory Optimization, Replenishment…
+Posted
+30+ giorni fa·altro...
+
+
+Data Scientist
+Atos3,5
+Bari, Puglia
+Competenze di business intelligence, di semantica, di ontologie per la gestione delle informazioni, di metodi e tecnologie per la gestione di progetti data…
+Posted
+30+ giorni fa·altro...
+
+
+Data Scientist
+Jakin
+Roma, Lazio
+Training on the job, con piano di formazione intensiva per incrementare le competenze negli ambiti di interesse;
+Posted
+30+ giorni fa·altro...
+
+
+DATA SCIENTIST
+TXT e-solutions SPA3,7
+Roma, Lazio
+Candidati facilmente
+A, leader nei servizi di IT Governance e parte del Gruppo TXT, per espansione e potenziamento dell’organico della sede di Roma, è alla ricerca di Risorse da…
+Posted
+30+ giorni fa·altro...
+
+
+Associate Scientist - Serology and Immunology Preclinical
+Adecco Italia3,7
+53100 Siena
+Tempo pieno
++1
+Prepares and presents scientific data in internal meetings.
+The associate scientist will be part of a vibrant team of scientists and will independently…
+Posted
+14 giorni fa·altro...
+
+
+DATA ENGINEER
+Edison3,9
+Milano, Lombardia
+Tempo indeterminato
+Ottima conoscenza delle tecnologie di data transformation (ETL) e di data communication.
+Problem solving, capacità di relazionarsi e lavorare in gruppo (agile…
+Posted
+21 giorni fa·altro...
+
+
+AWS REDSHIFT DEVELOPER
+LUBEA
+Da remoto
+2+ anni di esperienza nel campo dell’ingegneria dei dati, data scientist, business intelligence o settori paralleli.
+Apertura e gestione case con AWS.
+Posted
+30+ giorni fa·altro...
+
+
+Desenvolvedor(a) Java Pleno | Busca
+Americanas S.A.
+Da remoto
+O time da busca da Americanas SA é responsável pelo ranking, lista/categorias de produtos, filtros, autocomplete, spell checking das marcas Americanas,…
+Posted
+30+ giorni fa·altro...
+
+
+ETL Developer per Data warehouse
+Centro Medico Santagostino2,8
+Milano, Lombardia
+Candidati facilmente
+Collaborerai con il nostro chief software architect e con la nostra data scientist per rispondere alle esigenze aziendali di gestione e analisi dei dati.
+Posted
+30+ giorni fa·altro...
+
+
+Quant Analyst - Data Scientist
+BIP - Business Integration Partners3,3
+90143 Palermo
++4 luoghi
+Laurea Specialistica in Ingegneria Informatica, Ingegneria Matematica, Data Science, Matematica applicata, Finanza Quantitativa o discipline affini (STEM);
+Posted
+30+ giorni fa·altro...
+
+
+Process Technologist R&D Automation
+Danieli Group3,6
+Buttrio, Friuli-Venezia Giulia
+We are looking for a Deep Learning/Computer vision scientist to work in our R&D team on the development of computer vision algorithms that can tackle these…
+Posted
+30+ giorni fa·altro...
+
+
+Data Analyst
+Randstad Italia Spa3,6
+Viadana, Lombardia
+Tempo indeterminato
++1
+Dal lunedì al venerdì
+Candidati facilmente
+Forte approccio quantitativo e brillanti capacità analitiche, supportata da basi statistiche.
+Passione e competenze nello sviluppo di modelli ed algoritmi di…
+Posted
+30+ giorni fa·altro...
+
+
+Team Leader - Physical Properties
+Evotec
+Verona, Veneto
+Tempo pieno
+Additional knowledge of other technologies like specific XRPD data manipulation, single crystal XRD, surface area, powder rheology, electron scanning microscopy…
+Posted
+30+ giorni fa·altro...
+
+
+Senior Data Architect
+Dedagroup spa3,7
+Roma, Lazio
+Candidati facilmente
+Interfacciarti con gli analisti funzionali per la comprensione delle problematiche che impattano sul disegno dell’architettura;
+Posted
+30+ giorni fa·altro...
+
+
+Machine Translation Scientist
+Translated4,1
+Da remoto in 00144 Roma
+Tempo pieno
+Candidati facilmente
+You will be embedded in Translated's AI team, which works on several products all centered around translation, such as expressive speech synthesis, Bayesian…
+Posted
+30+ giorni fa·altro...
+
+
+Expert/senior research scientist in distributed ledger techn...
+
+CEFRIEL
+Milano, Lombardia
+Sarai coinvolto nella stesura delle proposte e nella diffusione scientifica dei risultati dei progetti.
+Master o Dottorato di ricerca in discipline scientifiche…
+Posted
+30+ giorni fa·altro...
+
+
+B Cell Expert Scientist
+GSK4,1
+53100 Siena
+Ability to present scientific data.
+Can present own preclinical data at technical project team level.
+Ensures timely data collection & reporting (including…
+Posted
+21 giorni fa·altro...
+
+
+Data Analyst
+Fido
+20128 Milano
+Tempo pieno
+Candidati facilmente
+Present information using data visualization techniques.
+Undertake preprocessing of structured and unstructured data.
+Analytical mind and business acumen.
+Posted
+30+ giorni fa·altro...
+
+
+CRO & Analytics - Stage
+H-FARM S.p.A
+20143 Milano
+Tempo pieno
++1
+Candidati facilmente
+Parte fondante di questo processo è la possibilità di utilizzare e proporre tecnologie all'avanguardia, architetture e soluzioni innovative in un confronto…
+Posted
+30+ giorni fa·altro...
+
+
+Senior Data&Analytics Consultant - Financial Services - Mila...
+
+PwC4,0
+Milano, Lombardia
+Tempo pieno
+Sarai coinvolto in progetti di consulenza e maturerai esperienza su tematiche di Data Warehouse, Data Governance, Big Data, Business Intelligence e Data Science…
+Posted
+30+ giorni fa·altro...
+
+
+DATA SCIENTIST - computer vision
+Alti Profili
+Lombardia
+Capacità nella gestione dei dataset: estrazione dei dati e loro organizzazione, data cleaning e data wrangling.
+Conoscenza di algoritmi di computer vision.
+Posted
+30+ giorni fa·altro...
+
+
+Data Science Engineer Senior
+Intesa San Paolo3,8
+Milano, Lombardia
+Svolgere azioni idonee in diverse fasi tecniche di un progetto di data science (data extraction, data exploration, technical performance testing).
+Posted
+30+ giorni fa·altro...
+
+
+Data Science & Machine Learning Specialist
+Snam4,0
+20097 San Donato Milanese
+Supportare la definizione della strategia per lo sviluppo di modelli di Machine Learning e di algoritmi ad hoc per realizzare soluzioni di: Forecasting, Natural…
+Posted
+30+ giorni fa·altro...
+
+
+Principal Data Scientist
+BIP - Business Integration Partners3,3
+Da remoto in 20122 Milano
+Esperienza nella gestione di team in ambito data projects.
+Le attività di presale e progettuali spaziano da tematiche di Advisory, a modelli di Machine Learning…
+Posted
+30+ giorni fa·altro...
+
+
+Senior Consultant - Engagement/Marketing Lead
+CRIF3,4
+Milano, Lombardia
+Nell’ambito delle applicazioni di marketing, su cui questa ricerca è focalizzata, forniamo il supporto necessario affinché i nostri deliverable siano inseriti…
+Posted
+30+ giorni fa·altro...
+
+
+Data Scientist | Categorie Protette - Centre of Excellence
+nuovo annuncio
+Avanade3,7
+Bologna, Emilia-Romagna
+1 L. 68/99, che collaborino alla realizzazione di progetti in ambito Cloud Transformation sfruttando le potenzialità della piattaforma Microsoft Azure.
+Posted
+2 giorni fa·altro...
+
+
+Data Scientist
+SISAL3,7
+20159 Milano
+Tempo pieno
+A è alla ricerca di un Data Scientist da inserire all’interno della Digital Factory.
+La figura sarà inserita a diretto riporto dell’AI & Data Platform Manager,…
+Posted
+30+ giorni fa·altro...
+
+
+Data Scientist
+G-move
+Da remoto in 50142 Firenze
+Tempo pieno
+Orario flessibile
+Candidati facilmente
+L'azienda svolge attività di sviluppo e consulenza in ambito IoT, big data, blockchain, cyber security (ISO 27001).
+Posted
+30+ giorni fa·altro...
+
+
+Senior Data Scientist
+Cortilia S.p.a Società Benefit
+Da remoto in Milano, Lombardia
+Tempo pieno
+Candidati facilmente
+Support CTO in defining and then implementing a data governance process compatible with Cortilia needs (e.g. data access policy, data lineage, data quality,…
+Posted
+30+ giorni fa·altro...
+
+
+Data Scientist - expert in data migration
+Mydesq Italia Srl
+Temporaneamente da remoto in 20123 Milano
+Fino a 2.000 € al mese
+Tempo pieno
+Candidati facilmente
+Analyze the Migration Data and perform data validations.
+Support the client in all data migration issues.
+Our suite of products consists in financial advisor’s…
+Posted
+21 giorni fa·altro...
+
+
+Senior Data Architect
+Deda Next
+Roma, Lazio
+Sarai inserito/a all’interno della nostra Dedagroup Public Services, azienda del Gruppo che offre alle Pubbliche Amministrazioni Centrali e Locali e alle…
+Posted
+30+ giorni fa·altro...
+
+
+Data Project Manager
+BIP - Business Integration Partners3,3
+35133 Padova
++1 luogo
+Progetti di realizzazione di Basi Dati integrate (Big data e non).
+Esperienze in ambito Data warehousing e data mining, conoscenza di costrutti SQL, concetti di…
+Posted
+30+ giorni fa·altro...
+
+
+Senior Data & Analytics Consultant [CNS]
+PwC4,0
+Milano, Lombardia
+Tempo pieno
+Sarai coinvolto in progetti di consulenza e maturerai esperienza su tematiche di Data Warehouse, Data Governance, Big Data, Business Intelligence e Data Science…
+Posted
+30+ giorni fa·altro...
+
+
+Data Engineer (Categorie Protette Art. 1 Legge 68/99)
+nuovo annuncio
+TUI Musement
+Da remoto in Milano, Lombardia
+Tempo pieno
+Candidati facilmente
+Assunzione urgente
+Fornire soluzioni di dati di alta qualità per TUI MM in conformità con gli SLA concordati e nel rispetto del budget.
+Esperienza di lavoro con framework CI/CD.
+Posted
+3 giorni fa·altro...
+
+
+Senior Manager Data & Analytics - Financial Services [CNS]
+PwC4,0
+Milano, Lombardia
+Tempo pieno
+Sarai coinvolto in progetti di consulenza e maturerai esperienza su tematiche di Data Warehouse, Data Governance, Big Data, Business Intelligence e Data Science…
+Posted
+30+ giorni fa·altro...
+
+
+Senior Machine Learning Engineer - remote friendly
+Qonto
+Da remoto in Milano, Lombardia
+Tempo pieno
+Within the Data department, the Data Products Team (10+) is an applied machine learning (ML) team with a focus on delivery, working closely with our data…
+Posted
+30+ giorni fa·altro...
+
+
+Data Scientist
+Prima.it3,3
+Milano, Lombardia
+Siamo alla ricerca di nuovi talenti da inserire come Data Scientist.
+Monitorare l'andamento dei KPI, individuando problemi e aree di miglioramento.
+Posted
+30+ giorni fa·altro...
+
+
+Senior Data Scientist, Global Sales Performance
+Amplifon3,1
+Milano, Lombardia
+Share the data-analysis best practices.
+Preparation of presentation with data-based recommendations.
+Uses advanced analytics methods to extract insights from…
+Posted
+30+ giorni fa·altro...
+
+
+Lead Data Scientist
+Satispay
+Milano, Lombardia
+Tempo pieno
+Candidati facilmente
+Work alongside other talented data engineers and data analysts building a best in class data infrastructure and performing analysis on large sets of data to…
+Posted
+30+ giorni fa·altro...
+
+
+Digital Analytics - Junior Consultant
+H-FARM S.p.A
+20143 Milano
+Tempo pieno
+Candidati facilmente
+Potrai proporre nuove idee, utilizzare tecnologie all'avanguardia, architetture e soluzioni innovative in un confronto continuo con colleghi di differenti…
+Posted
+30+ giorni fa·altro...
+
+
+Digital Strategist & Analyst
+Wellnet
+Milano, Lombardia
+Tempo pieno
+Implementare e misurare strategie multicanale e data driven di digital marketing & sales con relativo measurement plan.
+Posted
+30+ giorni fa·altro...
+
+
+Customer Data Specialist
+YOOX NET-A-PORTER GROUP3,3
+Milano, Lombardia
++1 luogo
+Tempo pieno
+Good understanding of the data domain pillars (data collection, data analysis, data quality, governance etc.).
+The type of person we are looking for:
+Posted
+30+ giorni fa·altro...
+
+
+BIG DATA SCIENTIST- TORINO
+ISCS Srls3,3
+Torino, Piemonte
+Tempo pieno
+Come Data Scientist ti occuperai di ricercare e ideare modelli statistici innovativi per l'analisi dei dati, collaborando alla progettazione, sviluppo e…
+Posted
+28 giorni fa·altro...
+
+
+Junior Data Science
+GIGROUP3,3
+20136 Milano
+Tempo determinato
++1
+Supporto ai data scientist nella visualizzazione e analisi descrittiva dei dati;
+Automation, per attività di analisi e modellazione dati attraverso l’uso di…
+Posted
+27 giorni fa·altro...
+
+
+Data Scientist Categoria Protetta Lg. 68/99
+Randstad Italia Spa3,6
+Da remoto in Milano, Lombardia
+28.000 € - 35.000 € all''anno
+Tempo indeterminato
++1
+Dal lunedì al venerdì
+Candidati facilmente
+Formazione in materie Scientifiche (Laurea in Matematica, Statistica, Ingegneria Gestionale, Economia) o indirizzi affini.
+Data science: 2 anni (Obbligatorio).
+Posted
+30+ giorni fa·altro...
+
+
+Senior Data Scientist
+Prima.it3,3
+Milano, Lombardia
+Siamo alla ricerca di nuovi talenti da inserire come Senior Data Scientist.
+Monitorare l’andamento dei KPI, individuando problemi e aree di miglioramento.
+Posted
+30+ giorni fa·altro...
+
+
+CHIEF TECHNICAL OFFICIER
+Moxoff S.p.A.
+20157 Milano
+Candidati facilmente
+Lavorare in Moxoff significa fare parte di una grande famiglia che condivide gli stessi valori e la passione per l’innovazione.
+Posted
+30+ giorni fa·altro...
+
+
+Data Scientist - 017338
+HUNTERS GROUP
+20139 Milano
+Candidati facilmente
+Esperienza di almeno 2 anni nel ruolo di data scientist;
+Comunicare con chiarezza i risultati delle proprie analisi tramite documenti scritti e attraverso l'uso…
+Posted
+30+ giorni fa·altro...
+
+
+JUNIOR DATA ANALYST
+Adecco Italia3,7
+Roma, Lazio
+Tempo pieno
++1
+Customer Experience Analyst / Junior Data Analyst.
+La risorsa si interfaccerà con l'ufficio Marketing e l'ufficio Technology per l'analisi e l'interpretazione…
+Posted
+17 giorni fa·altro...
+
+
+Process Engineer for Small Scale Laboratory - Internship [20...
+
+GSK4,1
+53018 Rosia
+Tirocinio formativo/stage
+MSAT (Manufacturing science and technologies) Process science.
+Grazie all'esperienza di stage, la persona svilupperà competenze per l’applicazione reale in…
+Posted
+23 giorni fa·altro...
+
+
+Senior Medical Project Manager, Cell Therapy
+Gilead Sciences3,6
+Milano, Lombardia
+Presents scientific and clinical data in a variety of settings.
+Supports the generation of scientific data through collaboration with the Kite colleagues in R&D…
+Posted
+10 giorni fa·altro...
+
+
+Master Data Specialist
+Page Personnel Italia3,1
+Alessandria, Piemonte
+41.000 € all''anno
+Agire come di riferimento per tutte le attività relative ai master data tecnici.
+Agire come contact point IT per raccogliere tutti i requisiti Master Data e i…
+Posted
+30+ giorni fa·altro...
+
+
+Senior Data Lab Solutions Architect
+Amazon EU SARL (Italy Branch)3,5
+Milano, Lombardia
+Tempo pieno
+Hands on experience as a database, data warehouse, big data/analytics developer or administrator, or work as a data scientist.
+Up to 25% travel may be required.
+Posted
+30+ giorni fa·altro...
+
+
+Artificial Intelligence Specialist (4681)
+Stevanato Group3,4
+Piombino Dese, Veneto
+Fornire competenze in materia nei settori dell'Intelligenza Artificiale (AI), Machine Learning (ML) e Deep Learning (DL).
+Posted
+30+ giorni fa·altro...
+
+
+IoT & Digital Twin Senior Data Scientist
+Atos3,5
+Bari, Puglia
+Tecniche di data cleansing e di controllo integrità dei dati.
+Streaming data: Kafka, MS-Streaming Analytics, Spark Streaming.
+Sviluppo di procedure di ETL/ELT.
+Posted
+24 giorni fa·altro...
+
+
+DATA ANALYST MANAGER-UDINE
+MAW S.p.A.4,2
+Udine, Friuli-Venezia Giulia
+Tempo indeterminato
+Pregressa esperienza (accademica o professionale) di almeno 3 anni nel ruolo di data Scientist/Analyst;
+Migliorare significativamente la qualità, l’efficienza e…
+Posted
+13 giorni fa·altro...
+
+
+Data Strategy Consultant
+Spring Italy
+Da remoto in Milano, Lombardia
+Per agenzia pubblicitaria di fama mondiale e leader nel settore, siamo alla ricerca di un Data Strategy Consultant da inserire nella sede di Milano.
+Posted
+30+ giorni fa·altro...
+
+
+Big Data Engineer
+BIP - Business Integration Partners3,3
+Da remoto in 90143 Palermo
++4 luoghi
+Certificazioni in ambito Data Engineering (es. Azure data engineer, Google Professional Data Engineer).
+Sarai responsabile di operare su Data Platform Big Data…
+Posted
+30+ giorni fa·altro...
+
+
+Head of Research, GH Vaccines
+GSK4,1
+53100 Siena
+Be a strong and innovative scientist with external recognition in the vaccine scientific community,.
+Ensure delivery of high quality data for Regulatory files,…
+Posted
+30+ giorni fa·altro...
+
+
+RD&T Battery Platform - Lab Technician - Bollate
+Solvay4,0
+Bollate, Lombardia
+Tempo determinato
+Simple data elaboration and critical analysis of results to support the definition of next steps for experimental activities during the discussion with the…
+Posted
+30+ giorni fa·altro...
+
+
+ML Engineering Senior
+NTT Data3,4
+20143 Milano
+Understanding of data structures, data modeling and software architecture;
+Experience in building an infrastructure for technical users, such as Data Scientist,…
+Posted
+30+ giorni fa·altro...
+
+
+Data Engineer Specialist
+RE COLLECTION SRL
+Mangone, Calabria
+Tempo pieno
+Costruire processi e pipeline in streaming di elaborazione dei big data di Cerved.
+Siamo pionieri del big data eco-system e ogni giorno ci impegniamo ad essere…
+Posted
+30+ giorni fa·altro...
+
+
+Electron Microscopy Data Bank Team Leader
+EMBL-EBI
+Da remoto in Milano, Lombardia
+The successful candidate will manage a team (of 7 staff members at present) to further develop EMDB, working with wwPDB partners and community experts, to…
+Posted
+30+ giorni fa·altro...
+
+
+Solution Architect
+RE COLLECTION SRL
+San Donato Milanese, Lombardia
+Tempo pieno
+Collaborare, affiancato da data architect senior e di grande esperienza, alla progettazione e all’evoluzione dell’architettura dei sistemi nosql e del data lake…
+Posted
+30+ giorni fa·altro...
+
+
+SERVICE - Data Analyst Manager (Costing)
+Danieli Group3,6
+Buttrio, Friuli-Venezia Giulia
+Pregressa esperienza (accademica o professionale) di almeno 6 anno nel ruolo di data Scientist/Analyst;
+Gestione dell’attività di sviluppo, test, deploy e…
+Posted
+30+ giorni fa·altro...
+
+
+Senior Statistician / Data Scientist - Data Scientist & Adva...
+
+IQVIA3,8
+Milano, Lombardia
+Tempo pieno
+Data Science & Advanced Analytics is responsible for developments of the statistical procedures and methods used for quality assurance processes, data…
+Posted
+30+ giorni fa·altro...
+
+
+Marketing Automation Specialist
+H-FARM S.p.A
+20143 Milano
+Tempo pieno
+Candidati facilmente
+Parte fondante del processo è la possibilità di utilizzare e proporre tecnologie all'avanguardia, architetture e soluzioni innovative in un confronto continuo…
+Posted
+30+ giorni fa·altro...
+
+
+Specialist Solutions Architect
+Databricks
+Milano, Lombardia
+Candidati facilmente
+Provide technical expertise in an area such as data management, cloud platforms, data science, machine learning, or architecture.
+Posted
+30+ giorni fa·altro...
+
+
+Business Intelligence Specialist
+BIP - Business Integration Partners3,3
+Da remoto in Bologna, Emilia-Romagna
++3 luoghi
+Conoscenza di almeno una delle tecnologie di data processing and extraction Big Data (Hive, Pig, Flume, Sqoop, Python basico).
+Posted
+30+ giorni fa·altro...
+
+
+project manager
+Randstad3,6
+Bologna, Emilia-Romagna
+Tempo indeterminato
+Laurea ad indirizzo tecnico (preferibilmente ingegneria gestionale);
+Doti di Intraprendenza, spirito innovativo e problem solving.
+Posted
+30+ giorni fa·altro...
+
+
+mRNA Process Development Manager
+Thermo Fisher Scientific3,5
+Monza, Lombardia
+Tempo pieno
+Uses a data driven approach to progress development deliverables.
+You will join a newly established team responsible for cGMP mRNA-based drug production and you…
+Posted
+21 giorni fa·altro...
+
+
+Data Platform Engineer
+Avanade3,7
+Roma, Lazio
+Lavorerai nei principali mercati Enterprise (Automotive, Insurance and Banking, Energy and Resources), collaborando con professionisti internazionali di grande…
+Posted
+30+ giorni fa·altro...
+
+
+Big Data Engineer
+Immobiliare.it3,0
+Da remoto in Roma, Lazio
+Tempo pieno
+Artificial Intelligence and Data Engineering (AIDE) È il team di ricerca e sviluppo del gruppo Core che si occupa di definire e applicare le principali…
+Posted
+30+ giorni fa·altro...
+
+
+data scientist
+Randstad3,6
+Roma, Lazio
+Somministrazione
+Randstad Inhouse per importante cliente del settore delle Public Utilities è alla ricerca di un Data scientist da inserire nel dipartimento BIM per la sede di…
+Posted
+23 giorni fa·altro...
+
+
+Post-doc position in Human Neurophysiology of Sensorimotor C...
+
+Istituto Italiano di Tecnologia4,3
+Ferrara, Emilia-Romagna
+Tempo determinato
+Experience in advanced data analysis.
+In this context, we are looking for a highly-motivated scientist who will design and implement multi-agent interaction set…
+Posted
+30+ giorni fa·altro...
+
+
+ELECTRONIC ENGINEER | NEOLAUREATO INGEGNERIA ELETTRONICA | P...
+
+Techyon4,6
+Da remoto in Varese, Lombardia
+Si interfaccia con altre funzioni aziendali (R&D, Qualità, Produzione, Engineering, Acquisti) per individuare soluzioni/opportunità progettuali e/o per…
+Posted
+16 giorni fa·altro...
+
+
+Senior Big Data Engineer
+BIP - Business Integration Partners3,3
+Da remoto in 35133 Padova
++3 luoghi
+Sarai responsabile di operare su Data Platform Big Data o ibride, on-premises o cloud, implementando pipeline di lavorazione batch o real time, trasformazione e…
+Posted
+30+ giorni fa·altro...
+
+
+Deloitte NextHub Bari – Digital Risk & Regulatory – Data Man...
+
+Deloitte3,9
+Bari, Puglia
+Diploma o Laurea con indirizzo STEM.
+Interesse ad essere inseriti in un contesto consulenziale a contatto e per supporto dei propri colleghi che, a loro volta,…
+Posted
+14 giorni fa·altro...
+
+
+Deloitte NextHub Bari – Data Scientist & Engineering - Junio...
+
+Deloitte3,9
+Bari, Puglia
+Diploma o Laurea con indirizzo STEM.
+Interesse ad essere inseriti in un contesto consulenziale a contatto e per supporto dei propri colleghi che, a loro volta,…
+Posted
+30+ giorni fa·altro...
+
+
+Big Data Scientist- Torino
+ISCS
+10121 Torino
+Tempo pieno
+Candidati facilmente
+Come Data Scientist ti occuperai di ricercare e ideare modelli statistici innovativi per l'analisi dei dati, collaborando alla progettazione, sviluppo e…
+Posted
+28 giorni fa·altro...
+
+
+Senior Data Scientist
+Wellnet
+Milano, Lombardia
+Tempo pieno
+Conoscenza avanzata del linguaggio R: data handling and data visualization, statistics, estrazione dati via API.
+Ricerca e sviluppo di innovazioni su AIDA.
+Posted
+30+ giorni fa·altro...
+
+
+Senior Business Analyst
+Wyser
+Da remoto in Roma, Lazio
+Interpretare i dati al fine di ideare e sviluppare iniziative strategiche volte al miglioramento della Customer Satisfaction;
+Posted
+14 giorni fa·altro...
+
+
+Senior UX/UI Designer - Private - Milano [CNS]
+PwC4,0
+Milano, Lombardia
+Tempo pieno
+Entrerai a far parte del nostro team di experience makers e seguirai progetti che spazieranno dal digital product design al service design,lavorando a stretto…
+Posted
+30+ giorni fa·altro...
+
+
+Marketing Insight Analyst Consultant
+H-FARM S.p.A
+20143 Milano
+Tempo pieno
+Candidati facilmente
+In HDM siamo guidati da un approccio integrato che mette in dialogo hard data e soft data.
+Parte fondante di questo processo è la possibilità di utilizzare e…
+Posted
+30+ giorni fa·altro...
+
+
+Senior Consultant - Data Scientist MLops - Corporate, Privat...
+
+Deloitte3,9
+Milano, Lombardia
+Prendere i modelli offline costruiti dagli data scientist e trasformarli in un vero e proprio sistema di produzione di apprendimento automatico;
+Posted
+30+ giorni fa·altro...
+
+
+Customer Analytics Consultant
+EY4,0
+20123 Milano
+Conoscenza in ambito data management e governance (data preparation, data quality, data cleaning, ecc.).
+Le risorse saranno inserite in un contesto Analytics…
+Posted
+30+ giorni fa·altro...
+
+
+Senior Sales Specialist/Account Manager for Analytical Ultra...
+
+Beckman Coulter Life Sciences3,6
+Da remoto in Milano, Lombardia
+Tempo pieno
+Track the market and activities effectively and provide accurate current and forecast data using information tools available as company Customer Relationship…
+Posted
+30+ giorni fa·altro...
+
+
+Senior Data Scientist - Actuarial Modelling - Allianz Direct
+Allianz Italy3,9
+Da remoto in 20145 Milano
+Tempo pieno
+Data collection and preparation for further analysis and modelling.
+Develop and update statistical models for Motor products using advanced statistical…
+Posted
+30+ giorni fa·altro...
+
+
+Medical Affairs Scientist (MAS) Lombardia e Piemonte (12 mon...
+
+Pfizer4,2
+Da remoto in Roma, Lazio
+Tempo pieno
++1
+Actively identifying data gaps for pipelines assets and actively collaborating with Medical Affairs Data Expert and Health & Value colleagues in generation of…
+Posted
+9 giorni fa·altro...
+
+
+Business Analyst
+BIP - Business Integration Partners3,3
+Da remoto in 20122 Milano
+Sarai responsabile di operare su piattaforme dati tradizionali per realizzare analisi di dati periodiche o ad hoc, nell’ambito di progettualità o in modalità a…
+Posted
+30+ giorni fa·altro...
+
+
+CUSTOMER EXPERIENCE ANALYST
+GIGROUP3,3
+00100 Roma
+Tempo determinato
+Per Gruppo Internazionale che svolge attività di distribuzione carburanti e vendita diretta dei lubrificanti e carburanti per la marina e per l’aviazione.
+Posted
+17 giorni fa·altro...
+
+
+Senior Data Scientist
+BIP - Business Integration Partners3,3
+Da remoto in 04011 Roma
++3 luoghi
+In contesti più semplificati in cui la componente di Data Engineering è meno elaborata, i nostri Data Scientist procederanno in autonomia anche nella data…
+Posted
+30+ giorni fa·altro...
+
+
+PROCESS TECHNOLOGIST AUTOMATION
+ManpowerGroup3,8
+Vicenza, Veneto
+Tempo pieno
+For a company operating in automation and control systems sector, we are looking for a Deep Learning/Computer vision scientist to work in R&D team on the…
+Posted
+30 giorni fa·altro...
+
+
+Senior Data Science/Assistant Manager Consultant - Roma
+KPMG3,9
+Roma, Lazio
+Harness the power of technology with a business strategy mindset.
+In un contesto fortemente orientato all'innovazione tecnologica con un’impostazione Business…
+Posted
+30+ giorni fa·altro...
+
+
+Data Architect Manager
+Human Value
+Milano, Lombardia
+Almeno 8 anni di esperienza in ambito big data, data architecture e data engineering.
+Padronanza del enterprise data architecture design.
+Posted
+30+ giorni fa·altro...
+
+
+Data Scientist - Categorie Protette
+Atelier Recruitment
+20157 Milano
+Tempo indeterminato
+Candidati facilmente
+Per il potenziamento del proprio organico siamo stati incaricati di ricercare Data Scientist che possa contribuire al miglioramento dei processi aziendali di…
+Posted
+30+ giorni fa·altro...
+
+
+Senior Data Analyst/Data Scientist
+Adecco Italia3,7
+Mantova, Lombardia
+Tempo indeterminato
++1
+Dal lunedì al venerdì
+Adecco filiale di Casalmaggiore è in cerca di un Senior Data Analyst / Data Scientist di talento a supporto del piano di sviluppo di azienda leader in Italia…
+Posted
+30+ giorni fa·altro...
+
+
+Data scientist / Analista di prodotto
+EgoValeo
+Roma, Lazio
+Candidati facilmente
+Elaborazione dati statistici (data mining).
+Per la sede italiana di una multinazionale del settore Intrattenimento, presente in Europa e Sud America, stiamo…
+Posted
+30+ giorni fa·altro...
+
+
+Project Manager SaaS - SiliconExpert EMEA
+Arrow Electronics, Inc.3,5
+Da remoto in 20126 Milano
+Tempo indeterminato
++1
+High affinity for software and data.
+Our now 400+ electronics and software engineers have digitized data on more than 1 billion electronic components across…
+Posted
+30+ giorni fa·altro...
+
+
+Categorie protette- Data Scientist - MI/RO
+Page Personnel Italia3,1
+Milano, Lombardia
+26.000 € all''anno
+Si ricerca un* professionista con il desiderio di crescere professionalmente in ambito Data Science.
+La figura, a diretto riporto del Responsabile di funzione,…
+Posted
+16 giorni fa·altro...
+
+
+Software Developer
+Fondazione Links_Leading Innovation and Knowledge...
+
+10138 Torino
+Tempo pieno
++1
+Candidati facilmente
+Il candidato sarà inserito nel dominio di ricerca Connected Systems & Cybersecurity – che integra anche il laboratorio di Collaborative and Service Robotics, in…
+Posted
+30+ giorni fa·altro...
+
+
+Neo laureati Economia/Giurisprudenza - Categorie protette le...
+
+Abile job
+40132 Bologna
+Tempo indeterminato
+Candidati facilmente
+Compagnia assicurativa multiramo leader in Italia nei rami danni, ricerca Risorse da inserire, appartenenti alle categorie protette (L. 68/99), presso la sede…
+Posted
+30+ giorni fa·altro...
+
+
+Azure - Data Engineer
+NTT Data3,4
+00165 Roma
+In this role, you will deliver data acquisition, transformations and improvement, cleansing, conversion, compression, and loading of data into data lakes in…
+Posted
+30+ giorni fa·altro...
+
+
+Categorie protette- Data Scientist - Roma
+Page Personnel Italia3,1
+Roma, Lazio
+26.000 € all''anno
+RuoloSi ricerca un* professionista con il desiderio di crescere professionalmente in ambito Data Science.
+Conduzione di analisi di fattibilità, raccolta dei…
+Posted
+16 giorni fa·altro...
+
+
+Consumer Journey Data Analyst
+ManpowerGroup3,8
+Roma, Lazio
+Tempo indeterminato
++1
+Comfort with reporting, analytics and data visualisation with highly numeric & system-based approach.
+Analyse data points within CRM system, investigating…
+Posted
+30+ giorni fa·altro...
+
+
+Tableau Business Intelligence Consultant
+Ecoh Media
+Milano, Lombardia
+Solide basi statistiche e conoscenza di principali metodi di estrazione, incluso SQL, e data preparation / cleansing dei dati.
+Le nostri sedi di lavoro.
+Posted
+30+ giorni fa·altro...
+
+
+Mobility & Transportation Scientist – Government & Public Se...
+
+BIP - Business Integration Partners3,3
+04011 Roma
+Tempo indeterminato
+Mobility & Transportation Scientist – Government & Public Services.
+Quale sarà la tua sfida?
+Sarai parte attiva della crescita del nostro team del Government &…
+Posted
+30+ giorni fa·altro...
+
+
+Data Engineer - Categorie Protette legge 68/99.
+Abile job
+Temporaneamente da remoto in 20131 Milano
+Candidati facilmente
+Comprensione dei modelli di dati (data warehouse, data lake o qualsiasi loro versione più recente).
+Sarai responsabile dell'espansione e dell'ottimizzazione…
+Posted
+30+ giorni fa·altro...
+
+
+data scientist (cat. protetta l. 68/99)
+Randstad3,6
+Da remoto in Roma, Lazio
+Tempo indeterminato
+Randstad Talent Selection Hopportunities è la divisione di Randstad Italia specializzata nella Ricerca & Selezione di figure qualificate appartenenti alle…
+Posted
+30+ giorni fa·altro...
+
+
+Senior Consultant - Data Scientist NLP - Corporate, Private...
+
+Deloitte3,9
+Milano, Lombardia
+Suggerire approcci al solutioning dei requisiti dei clienti in ambito data science;
+Senior Consultant - Data Scientist NLP - Corporate, Private & Public Sector …
+Posted
+30+ giorni fa·altro...
+
+
+data scientist categoria protetta lg. 68/99
+Randstad3,6
+Da remoto in Roma, Lazio
+Tempo indeterminato
++1
+Randstad Talent Selection Hopportunities è la divisione di Randstad Italia specializzata nella Ricerca & Selezione di figure qualificate appartenenti alle…
+Posted
+30+ giorni fa·altro...
+
+
+Azure Data Architect
+NTT Data3,4
+00165 Roma
+In this role, you will deliver data acquisition, transformations and improvement, cleansing, conversion, compression, and loading of data into data lakes in…
+Posted
+30+ giorni fa·altro...
+
+
+
+331
+
+
