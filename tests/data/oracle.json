@@ -1,0 +1,47 @@
+[
+  {
+    "items": [
+      {
+        "Id": "2001",
+        "Title": "Redattore",
+        "ExternalPostedStartDate": "2026-12-09T10:12:45+00:00",
+        "JobSchedule": "Full time",
+        "ContractType": null,
+        "ExternalDescriptionStr": "<p>Edit the books.</p>",
+        "ExternalResponsibilitiesStr": "<ul><li>Proofreading</li></ul>",
+        "ExternalQualificationsStr": "",
+        "CorporateDescriptionStr": "<p>About us.</p>",
+        "ContentLocale": "it",
+        "PrimaryLocation": "MILANO, LOMBARDIA, Italy",
+        "PrimaryLocationCountry": "IT",
+        "WorkplaceTypeCode": "ORA_HYBRID",
+        "Department": "Books",
+        "secondaryLocations": [
+          {
+            "Name": "ROMA, LAZIO, Italy"
+          }
+        ]
+      }
+    ],
+    "count": 1
+  },
+  {
+    "items": [
+      {
+        "Id": "2002",
+        "Title": "Clerk",
+        "ExternalPostedStartDate": "2026-12-10T08:00:00+00:00",
+        "JobSchedule": null,
+        "ContractType": null,
+        "ExternalDescriptionStr": null,
+        "ContentLocale": null,
+        "PrimaryLocation": null,
+        "PrimaryLocationCountry": null,
+        "WorkplaceTypeCode": null,
+        "Department": null,
+        "secondaryLocations": []
+      }
+    ],
+    "count": 1
+  }
+]

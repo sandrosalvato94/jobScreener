@@ -68,4 +68,6 @@ def _entry_problems(entry: dict) -> list[str]:
         problems.append(f"unknown source '{entry['source']}', use one of: {', '.join(SOURCES)}")
     if not BOARD.fullmatch(entry["board"]):
         problems.append(f"invalid board '{entry['board']}'")
+    elif entry["source"] == "oracle" and "." not in entry["board"]:
+        problems.append(f"invalid board '{entry['board']}', write the host and the site: host.site")
     return problems

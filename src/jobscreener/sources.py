@@ -14,6 +14,8 @@ SOURCES = {
     "greenhouse": "https://boards-api.greenhouse.io/v1/boards/{board}/jobs?content=true",
     "lever": "https://api.lever.co/v0/postings/{board}?mode=json",
     "lever-eu": "https://api.eu.lever.co/v0/postings/{board}?mode=json",
+    # The board is the host without the domain, a dot and the site: see _oracle_details().
+    "oracle": "https://{board}.oraclecloud.com/hcmRestApi/resources/latest/",
     "rippling": "https://api.rippling.com/platform/api/ats/v1/board/{board}/jobs",
     "teamtailor": "https://{board}.teamtailor.com/jobs.json",
     "workable": "https://apply.workable.com/api/v1/widget/accounts/{board}?details=true",
@@ -22,6 +24,7 @@ SOURCES = {
 LIST_FIELDS = {"ashby": "jobs", "greenhouse": "jobs", "teamtailor": "items", "workable": "jobs"}
 TIMEOUT = 30  # seconds, to connect and between two parts of the reply
 PARALLEL_REQUESTS = 4  # only for the sources that need a request for each posting
+ORACLE_PAGE = 100  # postings for each request
 
 
 # Search service of EURES, the European network of the employment services. It is the one
@@ -50,10 +53,16 @@ class SystemCertificatesAdapter(HTTPAdapter):
 
 def fetch_postings(source: str, board: str) -> tuple[bytes, int]:
     """Return the original reply of a job board and the number of postings in it."""
+    site = ""
+    if source == "oracle":
+        board, _, site = board.rpartition(".")
     url = SOURCES[source].format(board=board)
     with requests.Session() as session:
         session.mount("https://", SystemCertificatesAdapter())
-        content = _get(session, url)
+        if source == "oracle":
+            content = _oracle_details(session, url, site)
+        else:
+            content = _get(session, url)
         if source == "rippling":
             content = _rippling_details(session, url, content)
     postings = _parse(source, content)
@@ -181,6 +190,40 @@ def _parse(source: str, content: bytes) -> list:
         raise SourceError(f"the reply has {error}") from error
 
 
+def _oracle_details(session: requests.Session, url: str, site: str) -> bytes:
+    """Return a list with the original reply of each posting of an Oracle Recruiting site.
+
+    It is the service used by the site itself, not a documented interface. The list has no
+    texts, and an unknown site is not an error: the service returns postings anyway.
+    """
+    ids: dict[str, None] = {}  # without repetitions, in order
+    offset = 0
+    while True:
+        finder = f"findReqs;siteNumber={site},limit={ORACLE_PAGE},offset={offset}"
+        query = f"onlyData=true&expand=requisitionList&finder={finder}"
+        reply = _decode(_get(session, f"{url}recruitingCEJobRequisitions?{query}"))
+        try:
+            result = reply["items"][0]
+            total = int(result["TotalJobsCount"])
+            page = [str(entry["Id"]) for entry in result["requisitionList"]]
+        except (KeyError, IndexError, TypeError, ValueError) as error:
+            raise SourceError("the reply has no list of postings") from error
+        ids.update(dict.fromkeys(page))
+        offset += len(page)
+        if offset >= total:
+            break
+        if not page:
+            # A partial list must not look complete.
+            raise SourceError(f"only {offset} of {total} postings were listed")
+
+    query = "onlyData=true&expand=secondaryLocations&finder=ById"
+    details = f"{url}recruitingCEJobRequisitionDetails?{query}"
+    return _details(
+        session,
+        {id_: f"{details};Id=%22{quote(id_, safe='')}%22,siteNumber={site}" for id_ in ids},
+    )
+
+
 def _rippling_details(session: requests.Session, url: str, content: bytes) -> bytes:
     """Return a list with the original reply of each posting.
 
@@ -190,14 +233,19 @@ def _rippling_details(session: requests.Session, url: str, content: bytes) -> by
         ids = list(dict.fromkeys(str(entry["uuid"]) for entry in _parse("rippling", content)))
     except (KeyError, TypeError) as error:
         raise SourceError("a posting has no identifier") from error
+    return _details(session, {id_: f"{url}/{quote(id_, safe='')}" for id_ in ids})
+
+
+def _details(session: requests.Session, urls: dict[str, str]) -> bytes:
+    """Return a list with the original replies of the postings, given their addresses."""
     with ThreadPoolExecutor(PARALLEL_REQUESTS) as executor:
-        details = list(executor.map(lambda id_: _rippling_detail(session, url, id_), ids))
+        details = list(executor.map(lambda item: _detail(session, *item), urls.items()))
     return b"[" + b",\n".join(details) + b"]"
 
 
-def _rippling_detail(session: requests.Session, url: str, posting: str) -> bytes:
+def _detail(session: requests.Session, posting: str, url: str) -> bytes:
     try:
-        return _get(session, f"{url}/{quote(posting, safe='')}")
+        return _get(session, url)
     except SourceError as error:
         reason = "not found" if str(error) == "board not found" else error
         raise SourceError(f"posting {posting}: {reason}") from error

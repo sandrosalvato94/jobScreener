@@ -1,3 +1,4 @@
+import json
 import ssl
 from pathlib import Path
 
@@ -125,6 +126,68 @@ def test_rippling_errors(monkeypatch):
     rippling(monkeypatch, {"jobs": b'[{"uuid": "a"}]'})
     with pytest.raises(SourceError, match="^posting a: not found$"):
         fetch_postings("rippling", "example")
+
+
+def oracle(monkeypatch, *pages, status=200):
+    """Replace the network with the pages of an Oracle list, then a reply for each posting."""
+    urls = []
+
+    def get(self, method, url, timeout):
+        response = requests.Response()
+        response.status_code = 200
+        if "JobRequisitionDetails" in url:
+            response.status_code = status
+            response._content = b'{"id": "%s"}' % url.split("%22")[1].encode()
+        else:
+            response._content = pages[len(urls)]
+            urls.append(url)
+        return response
+
+    monkeypatch.setattr(requests.Session, "request", get)
+    return urls
+
+
+def oracle_page(total, *ids):
+    postings = [{"Id": id_} for id_ in ids]
+    return json.dumps({"items": [{"TotalJobsCount": total, "requisitionList": postings}]}).encode()
+
+
+def test_oracle_reads_every_page_and_posting(monkeypatch):
+    # A posting that moves to the next page during the download is asked once.
+    urls = oracle(monkeypatch, oracle_page(3, "1", "2"), oracle_page(3, "2"))
+    assert fetch_postings("oracle", "example.fa.em2.CX") == (b'[{"id": "1"},\n{"id": "2"}]', 2)
+    list_url = (
+        "https://example.fa.em2.oraclecloud.com/hcmRestApi/resources/latest/"
+        "recruitingCEJobRequisitions?onlyData=true&expand=requisitionList"
+        "&finder=findReqs;siteNumber=CX,limit=100,offset="
+    )
+    assert urls == [f"{list_url}0", f"{list_url}2"]
+
+
+def test_oracle_without_postings(monkeypatch):
+    oracle(monkeypatch, oracle_page(0))
+    assert fetch_postings("oracle", "example.CX") == (b"[]", 0)
+
+
+@pytest.mark.parametrize(
+    ("pages", "message"),
+    [
+        ([b"[]"], "no list of postings"),
+        ([b'{"items": []}'], "no list of postings"),
+        ([b'{"items": [{"TotalJobsCount": 1}]}'], "no list of postings"),
+        ([oracle_page(2, "1"), oracle_page(2)], "^only 1 of 2 postings were listed$"),
+    ],
+)
+def test_oracle_invalid_lists(monkeypatch, pages, message):
+    oracle(monkeypatch, *pages)
+    with pytest.raises(SourceError, match=message):
+        fetch_postings("oracle", "example.CX")
+
+
+def test_oracle_posting_not_found(monkeypatch):
+    oracle(monkeypatch, oracle_page(1, "1"), status=404)
+    with pytest.raises(SourceError, match="^posting 1: not found$"):
+        fetch_postings("oracle", "example.CX")
 
 
 def test_certificates_are_verified():
