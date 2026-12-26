@@ -7,6 +7,8 @@ from importlib.resources import files
 from jobscreener.problems import Problem
 
 LANGUAGES = {"it": "Italiano", "en": "English"}
+# For some problems, the value with the name of a field and the start of the key of its title.
+_TITLES = {"list_words": {"key": "field_"}, "field_empty": {"field": "company_"}}
 
 
 def text(language: str, key: str, /, **values: object) -> str:
@@ -23,10 +25,9 @@ def problem_text(language: str, problem: str) -> str:
     for name, value in values.items():
         if isinstance(value, Problem):
             values[name] = problem_text(language, value)
-    # The name of a list of the file becomes the title of its box.
-    field = f"field_{values.get('key')}"
-    if field in texts(language):
-        values["key"] = text(language, field)
+    # The name of a field of the file becomes the title of its box.
+    for name, prefix in _TITLES.get(problem.key, {}).items():
+        values[name] = texts(language).get(f"{prefix}{values[name]}", values[name])
     return text(language, key, **values)
 
 

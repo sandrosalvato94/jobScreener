@@ -5,6 +5,7 @@ from pathlib import Path
 from nicegui import app, ui
 
 from jobscreener.app import data_folder, parts
+from jobscreener.app.companies_page import CompaniesPage
 from jobscreener.app.profile_page import ProfilePage
 from jobscreener.app.settings import Settings, read_settings, system_language, write_settings
 from jobscreener.app.texts import LANGUAGES, problem_text, text
@@ -41,7 +42,9 @@ class Window:
     def problem(self, problem: object) -> str:
         """Return a problem, or the reason of an error, in the language in use."""
         if isinstance(problem, Exception):
-            problem = problem.args[0] if problem.args else ""
+            # An error can have more problems, one for each line.
+            problems = getattr(problem, "problems", problem.args[:1])
+            return "\n".join(self.problem(one) for one in problems)
         return problem_text(self.language, problem if isinstance(problem, str) else str(problem))
 
     def _welcome(self) -> None:
@@ -75,6 +78,7 @@ class Window:
         pages = {
             "home": ("home", self._home),
             "profile": ("person", lambda: ProfilePage(self)),
+            "companies": ("business", lambda: CompaniesPage(self)),
             "settings": ("settings", self._settings),
         }
         with ui.row(wrap=False).classes("w-full min-h-screen gap-0 items-stretch"):
@@ -85,12 +89,13 @@ class Window:
                 for page, (icon, _) in pages.items():
                     color = "primary" if page == self.page else "grey-9"
                     ui.button(
-                        self.text(page), icon=icon, on_click=lambda page=page: self._open(page)
+                        self.text(page), icon=icon, on_click=lambda page=page: self.open(page)
                     ).props(f"flat no-caps align=left color={color}").classes("w-full")
             with ui.column().classes("grow p-8 gap-4 min-w-0"):
                 pages[self.page][1]()
 
-    async def _open(self, page: str) -> None:
+    async def open(self, page: str) -> None:
+        """Show another page, unless the changes not saved must be kept."""
         if self.unsaved and not await parts.may_leave(self.text):
             return
         self.unsaved = False
@@ -105,7 +110,7 @@ class Window:
             ui.label(self.text("home_profile", name=name))
         else:
             ui.label(self.text("home_no_profile"))
-            ui.button(self.text("home_profiles"), on_click=lambda: self._open("profile"))
+            ui.button(self.text("home_profiles"), on_click=lambda: self.open("profile"))
 
     def _settings(self) -> None:
         parts.title(self.text("settings"))

@@ -76,7 +76,7 @@ class ProfilePage:
         activate(self.data, self.name)
         message = self.text("profile_saved", name=self.name)
         if backup:
-            message += " " + self.text("profile_backup", file=backup.name)
+            message += " " + self.text("file_backup", file=backup.name)
         ui.notify(message, type="positive")
         self.show.refresh()
 
@@ -294,7 +294,7 @@ class ProfileForm:
         self._check_box.clear()
         with self._check_box:
             for line in lines:
-                ui.label(line)
+                ui.label(line).classes("whitespace-pre-line")
 
     def _count(self, postings: int, kind: str = "") -> str:
         key = f"postings_{kind}{'one' if postings == 1 else 'many'}"

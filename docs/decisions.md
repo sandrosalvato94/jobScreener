@@ -90,6 +90,8 @@ searches that are chosen, not the whole job market. The results must say so.
 | D-043 | 2026-12-26 | The app is in the same package, in `src/jobscreener/app/`. It uses the other modules, which never import it: a test checks it. Downloads, calculations and rules stay outside the app. |
 | D-044 | 2026-12-26 | The other modules keep describing the problems in English. A problem that the app shows also has a key and its values: the app translates it with them, and shows it in English when it has no key. The problems of a profile, of its name and of a profile with nothing to look for have one. |
 | D-045 | 2026-12-26 | The app asks before leaving a profile with changes not saved yet, for another page or another profile. It does not ask when the window is closed. |
+| D-046 | 2026-12-26 | The app writes the companies to follow in `companies.toml`, which can still be written by hand: a file with comments is copied first, as the profile is. Without companies there is no file. The problems of the companies have a key too (D-044), and the app asks before leaving their changes (D-045). |
+| D-047 | 2026-12-26 | A company can be added from the address of its job board: the source and the board are read in it, on the computer and without any request. An address that is not recognized adds nothing. The app does not check on the network that the board exists: the download tells it. |
 
 ## Deferred
 

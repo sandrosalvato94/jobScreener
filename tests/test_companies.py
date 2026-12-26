@@ -2,7 +2,15 @@ from pathlib import Path
 
 import pytest
 
-from jobscreener.companies import Company, read_companies
+from jobscreener.companies import (
+    URL_EXAMPLES,
+    Company,
+    board_from_url,
+    company_problems,
+    read_companies,
+    write_companies,
+)
+from jobscreener.sources import SOURCES
 
 EXAMPLE = Path(__file__).parents[1] / "companies.example.toml"
 VALID = '[[company]]\nname = "One"\nsource = "lever"\nboard = "one"\n'
@@ -68,3 +76,76 @@ def test_reports_every_problem(tmp_path):
         "companies.toml: company 2: missing field 'source'",
         "companies.toml: company 2: missing field 'board'",
     ]
+
+
+def test_the_companies_are_read_as_written(tmp_path):
+    path = tmp_path / "new" / "companies.toml"
+    entries = [
+        {"name": 'The "One"', "source": "lever", "board": "one"},
+        {"name": "Società", "source": "oracle", "board": "two.fa.em2.CX_1"},
+    ]
+    assert write_companies(path, entries) is None
+    assert read_companies(path) == [Company(**entry) for entry in entries]
+    before = path.read_bytes()
+    # Only the files written by hand are copied.
+    assert write_companies(path, entries) is None
+    assert path.read_bytes() == before
+    assert [file.name for file in path.parent.iterdir()] == ["companies.toml"]
+
+
+def test_a_file_written_by_hand_is_copied(tmp_path):
+    path = write(tmp_path, "# mine\n" + VALID)
+    backup = write_companies(path, [{"name": "Two", "source": "lever", "board": "two"}])
+    assert backup == tmp_path / "companies.backup.toml"
+    assert backup.read_text(encoding="utf-8") == "# mine\n" + VALID
+    assert read_companies(path) == [Company("Two", "lever", "two")]
+
+
+def test_without_companies_there_is_no_file(tmp_path):
+    path = tmp_path / "companies.toml"
+    assert write_companies(path, []) is None
+    assert not path.exists()
+    write_companies(path, [{"name": "One", "source": "lever", "board": "one"}])
+    assert write_companies(path, []) is None
+    assert list(tmp_path.iterdir()) == []
+
+
+def test_nothing_is_written_with_a_problem(tmp_path):
+    path = write(tmp_path, VALID)
+    entries = [{"name": "", "source": "lever", "board": "one"}, {"name": "Two", "source": None}]
+    with pytest.raises(ValueError, match="company 1: 'name' must be a non-empty text") as error:
+        write_companies(path, entries)
+    assert error.value.problems == company_problems({"company": entries})
+    assert len(error.value.problems) == 3
+    assert path.read_text(encoding="utf-8") == VALID
+
+
+@pytest.mark.parametrize(("source", "example"), URL_EXAMPLES.items())
+def test_the_board_is_read_in_the_address(source, example):
+    url, board = example
+    assert board_from_url(url) == (source, board)
+    assert board_from_url(f"  {url.removeprefix('https://')}/jobs/123?x=1#top ") == (source, board)
+
+
+def test_every_source_has_an_example():
+    assert URL_EXAMPLES.keys() == SOURCES.keys()
+
+
+@pytest.mark.parametrize(
+    ("url", "found"),
+    [
+        ("https://boards.greenhouse.io/embed/job_board?for=example", ("greenhouse", "example")),
+        ("https://boards.greenhouse.io/Example", ("greenhouse", "Example")),
+        ("HTTPS://JOBS.LEVER.CO/example/", ("lever", "example")),
+        ("https://example.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites", None),
+        ("https://example.fa.em2.oraclecloud.com/", None),
+        ("https://jobs.lever.co/", None),
+        ("https://jobs.lever.co/a%20b", None),
+        ("https://www.example.com/careers", None),
+        ("https://teamtailor.com", None),
+        ("https://[", None),
+        ("", None),
+    ],
+)
+def test_other_addresses(url, found):
+    assert board_from_url(url) == found
