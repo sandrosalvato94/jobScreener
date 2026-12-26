@@ -9,7 +9,7 @@ from jobscreener.model import Posting
 from jobscreener.problems import Problem
 from jobscreener.profile import Profile
 from jobscreener.salaries import describe
-from jobscreener.words import contains
+from jobscreener.words import contains, fold
 
 
 @dataclass(frozen=True)
@@ -97,7 +97,12 @@ def _rejection_reasons(posting: Posting, profile: Profile) -> tuple[str, ...]:
 
 def _match(posting: Posting, profile: Profile) -> Match:
     text = f"{posting.title}\n{posting.text}"
-    found = [skill for skill in profile.skills if any(contains(text, w) for w in skill.words)]
+    folded = fold(text)  # the words of a profile are many, and most are not in a posting
+    found = [
+        skill
+        for skill in profile.skills
+        if any(contains(text, word, folded) for word in skill.words)
+    ]
     total = sum(skill.weight for skill in profile.skills)
     ratio = sum(skill.weight for skill in found) / total
     # Without the text the score depends only on the title.
