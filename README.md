@@ -178,10 +178,14 @@ avoided on the development machine.
 ### Desktop app
 
 A desktop app is being written, to use jobScreener without notebooks. For now it asks the
-language and the folder of the data, and has the page of the profiles: it creates them, chooses
-the active one and writes its content, with the check of the words, as `notebooks/profile.ipynb`
-does. The app and the notebooks can use the same folder. After the installation above, start it
-with:
+language and the folder of the data, and has two pages:
+
+- the profiles: it creates them, chooses the active one and writes its content, with the check
+  of the words, as `notebooks/profile.ipynb` does;
+- the companies to follow of the active profile: it writes `companies.toml`, and reads the
+  source and the board of a company in the address of its job board.
+
+The app and the notebooks can use the same folder. After the installation above, start it with:
 
 ```powershell
 .venv\Scripts\python -m jobscreener.app
