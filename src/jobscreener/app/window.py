@@ -78,7 +78,9 @@ class Window:
             "settings": ("settings", self._settings),
         }
         with ui.row(wrap=False).classes("w-full min-h-screen gap-0 items-stretch"):
-            with ui.column().classes("w-56 shrink-0 p-4 gap-1 bg-gray-100"):
+            with ui.column().classes(
+                "w-56 shrink-0 p-4 gap-1 bg-gray-100 sticky top-0 h-screen self-start"
+            ):
                 ui.label("jobScreener").classes("text-xl font-bold px-3 pb-4")
                 for page, (icon, _) in pages.items():
                     color = "primary" if page == self.page else "grey-9"
