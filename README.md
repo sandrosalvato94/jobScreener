@@ -3,11 +3,26 @@
 jobScreener is a project to select job postings that match a personal profile and to
 analyze the job market of the companies that are followed.
 
-> **Status:** early development, no release yet. Only the skeleton of the project exists:
-> a package without functions, its checks and a notebook that imports it. The scripts
-> written in 2022 are in the `archive` branch.
+> **Status:** early development, no release yet. jobScreener downloads the postings, but
+> does not select or analyze them yet. The scripts written in 2022 are in the `archive`
+> branch.
 
 The decisions taken so far are in [docs/decisions.md](docs/decisions.md).
+
+## Download the postings
+
+The postings come from the public job boards that companies have on Greenhouse and Lever.
+No registration or key is needed. After the installation described below:
+
+1. Copy `companies.example.toml` to `data/companies.toml` and write there the companies to
+   follow. The example explains the fields.
+2. Run the notebook `notebooks/download.ipynb`. It prints how many postings each company
+   has and which downloads failed.
+
+The original replies are saved in `data/postings/<source>/<board>/<date>.json`. The boards
+show only the open postings, so the history is made of the files downloaded over time.
+
+Git ignores the `data/` directory: the companies and the postings stay on the computer.
 
 ## Development
 
@@ -19,6 +34,10 @@ py -3.13 -m venv .venv
 
 ```powershell
 .venv\Scripts\python -m pip install -r requirements-dev.txt
+```
+
+```powershell
+.venv\Scripts\python -m pip install .
 ```
 
 ```powershell
@@ -36,7 +55,7 @@ Run the checks before every merge into `develop`:
 .venv\Scripts\python scripts\check.py
 ```
 
-They install the package, run the tests and fail if a notebook still holds results. The
+They reinstall the package, run the tests and fail if a notebook still holds results. The
 linter and the format check run only in CI.
 
 Open the notebooks of `notebooks/` with JupyterLab:
