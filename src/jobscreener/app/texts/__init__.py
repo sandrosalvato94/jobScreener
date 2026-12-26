@@ -8,7 +8,7 @@ from jobscreener.problems import Problem
 
 LANGUAGES = {"it": "Italiano", "en": "English"}
 # For some problems, the value with the name of a field and the start of the key of its title.
-_TITLES = {"list_words": {"key": "field_"}}
+_TITLES = {"list_words": {"key": "field_"}, "field_empty": {"field": "company_"}}
 
 
 def text(language: str, key: str, /, **values: object) -> str:

@@ -1,19 +1,17 @@
 """The page of the profiles, used by a simulated user without a window or a browser."""
 
-import asyncio
 import json
 import re
 from pathlib import Path
 
 import pytest
+from app_helpers import click, marked, put, t, until, use
 from nicegui import ui
-from nicegui.testing import user_simulation
 from nicegui.testing.user_interaction import UserInteraction
 
 import jobscreener
 from jobscreener.app.settings import Settings, write_settings
 from jobscreener.app.texts import LANGUAGES, problem_text, text, texts
-from jobscreener.app.window import show_window
 from jobscreener.profile import Profile, Skill, profile_problems, read_profile, write_profile
 from jobscreener.profiles import activate, active_name, new_name
 from jobscreener.searches import COUNTRIES
@@ -25,45 +23,6 @@ def data(tmp_path):
     folder.mkdir()
     write_settings(tmp_path / "settings.json", Settings("it", str(folder)))
     return folder
-
-
-def t(key, **values):
-    return text("it", key, **values)
-
-
-def use(data, steps, page="profile"):
-    """Open a page of the app and run the steps, a function that receives the user."""
-
-    async def run():
-        async with user_simulation(lambda: show_window(data.parent / "settings.json")) as user:
-            await user.open("/")
-            if page != "home":
-                click(user, t(page))
-                await user.should_see(t(f"{page}_help"))
-            await steps(user)
-
-    asyncio.run(run())
-
-
-def marked(user, marker, position=0):
-    return sorted(user.find(marker=marker).elements, key=lambda element: element.id)[position]
-
-
-def put(user, marker, value, position=0):
-    with user:
-        marked(user, marker, position).value = value
-
-
-def click(user, content):
-    user.find(kind=ui.button, content=content).click()
-
-
-async def until(condition):
-    for _ in range(100):
-        if condition():
-            return
-        await asyncio.sleep(0.02)
-    raise AssertionError("the condition never became true")
 
 
 def save_profile(data, name, words=("infermiere",), positions=("infermiere",)):
@@ -297,7 +256,7 @@ def test_a_file_written_by_hand_is_copied(data):
 
     async def steps(user):
         click(user, t("save_profile"))
-        await user.should_see(t("profile_backup", file="profile.backup.toml"))
+        await user.should_see(t("file_backup", file="profile.backup.toml"))
 
     use(data, steps)
     assert (data / "Ada" / "profile.backup.toml").read_text(encoding="utf-8").startswith("# mine")
