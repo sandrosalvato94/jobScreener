@@ -1,5 +1,5 @@
 # The notebook notebooks/profile.ipynb writes this file with a form. To write it by hand,
-# copy this example to data/profile.toml: it is the profile of an accountant.
+# copy this example to data/<name>/profile.toml: it is the profile of an accountant.
 #
 # Each skill counts once, with its weight, when at least one of its words is in the title or
 # in the text of a posting. The score is the part of the total weight that was found, from

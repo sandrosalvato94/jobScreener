@@ -3,7 +3,8 @@ import json
 import pytest
 
 from jobscreener.profile import Profile, Skill, read_profile
-from jobscreener.profile_form import ProfileForm, edit
+from jobscreener.profile_form import ProfileChooser, ProfileForm, edit
+from jobscreener.profiles import activate, active_name
 
 
 @pytest.fixture
@@ -101,7 +102,7 @@ def test_the_rows_are_numbered_again(path):
 def test_a_profile_with_errors_is_not_replaced(path):
     path.parent.mkdir()
     path.write_text("[[skill]]\nname = '<b>'\n", encoding="utf-8")
-    widget = edit(path)
+    widget = ProfileForm(path).widget
     assert "cannot be opened" in widget.value
     assert "missing field" in widget.value
 
@@ -195,3 +196,84 @@ def test_every_word_is_found(path):
     form.check_words()
     assert form.suggestions == []
     assert "never found" in shown(form)[-1]
+
+
+def opened(chooser):
+    """Return the form shown by the choice of the profile."""
+    return next(
+        form
+        for form in chooser.forms.values()
+        if (form.widget,) == tuple(chooser.widget.children[-1].children)
+    )
+
+
+def create(chooser, name, skill="Nursing"):
+    chooser.new.value = name
+    chooser.create_button.click()
+    form = opened(chooser)
+    fill(form.rows[0], skill, 4, "nurse")
+    return form
+
+
+def test_a_new_profile_is_active_once_saved(tmp_path):
+    data = tmp_path / "data"
+    chooser = ProfileChooser(data)
+    assert "Create the first profile" in chooser.status.value
+    assert chooser.widget.children[-1].children == ()
+    form = create(chooser, " Nurses ")
+    assert "New profile: <b>Nurses</b>" in chooser.status.value
+    assert chooser.new.value == ""
+    # Nothing is written before it is saved.
+    assert not data.exists()
+    form.save_button.click()
+    assert "Saved" in form.status.value
+    assert "Active profile: <b>Nurses</b>" in chooser.status.value
+    assert (chooser.names.options, chooser.names.value) == (("Nurses",), "Nurses")
+    assert active_name(data) == "Nurses"
+
+
+def test_another_profile_is_chosen(tmp_path):
+    chooser = ProfileChooser(tmp_path)
+    create(chooser, "One", "Skill one").save()
+    second = create(chooser, "Two", "Skill two")
+    assert (chooser.names.value, active_name(tmp_path)) == (None, "One")
+    second.save()
+    assert chooser.names.options == ("One", "Two")
+    second.rows[0].name.value = "Not saved yet"
+    chooser.names.value = "One"
+    assert active_name(tmp_path) == "One"
+    assert opened(chooser).rows[0].name.value == "Skill one"
+    chooser.names.value = "Two"
+    assert active_name(tmp_path) == "Two"
+    assert opened(chooser).rows[0].name.value == "Not saved yet"
+    assert read_profile(tmp_path / "One" / "profile.toml").skills[0].name == "Skill one"
+
+    again = ProfileChooser(tmp_path)
+    assert again.names.value == "Two"
+    assert opened(again).rows[0].name.value == "Skill two"
+
+
+def test_a_profile_is_not_created_twice(tmp_path):
+    chooser = ProfileChooser(tmp_path)
+    form = create(chooser, "One")
+    create(chooser, "ONE")
+    assert opened(chooser) is form
+    form.save()
+    chooser.new.value = "one"
+    chooser.create()
+    assert "Not created" in chooser.status.value
+    assert "&#x27;One&#x27; already exists" in chooser.status.value
+    assert opened(chooser) is form
+
+
+def test_no_profile_is_active(tmp_path):
+    create(ProfileChooser(tmp_path), "One").save()
+    activate(tmp_path, "Deleted")
+    chooser = ProfileChooser(tmp_path)
+    assert "choose one" in chooser.status.value
+    assert (chooser.names.options, chooser.names.value) == (("One",), None)
+    assert active_name(tmp_path) is None
+
+
+def test_the_notebook_shows_the_choice(tmp_path):
+    assert len(edit(tmp_path).children) == 4

@@ -1,5 +1,6 @@
 """Form to write the profile in a notebook, without editing its file by hand."""
 
+from collections.abc import Callable
 from html import escape
 from pathlib import Path
 
@@ -7,6 +8,7 @@ import ipywidgets as widgets
 
 from jobscreener.postings import PostingsError, read_texts
 from jobscreener.profile import ACCEPT_FIELDS, Profile, Skill, read_profile, write_profile
+from jobscreener.profiles import activate, active_name, new_name, profile_names
 from jobscreener.searches import COUNTRIES
 from jobscreener.similar_words import PostingWords, WordCheck
 from jobscreener.targets import read_targets
@@ -26,8 +28,13 @@ ACCEPT_HELP = {
     "workplaces": ("Workplaces", "remote\nhybrid"),
     "languages": ("Languages", "en\nit"),
 }
+CHOICE = """
+<h2>Profiles</h2>
+<p>Choose the profile to use: every notebook follows this choice. To add one, for example for
+another person, write its name and press <b>Create</b>.</p>
+"""
 INTRODUCTION = """
-<h2>Your profile</h2>
+<h2>Content of the profile</h2>
 <p>Write what you look for, then press <b>Save</b>. In every box, write <b>one word or phrase
 for each line</b>: upper and lower case are the same, and only whole words are found.</p>
 """
@@ -70,8 +77,9 @@ _BOX = widgets.Layout(width="230px", height="110px")
 class ProfileForm:
     """The form and its content. The attribute widget is what the notebook shows."""
 
-    def __init__(self, path: Path) -> None:
+    def __init__(self, path: Path, on_save: Callable[[], None] = lambda: None) -> None:
         self.path = path
+        self.on_save = on_save
         self.rows: list[_SkillRow] = []
         self.accept = {
             key: _words_box(title, example) for key, (title, example) in ACCEPT_HELP.items()
@@ -173,6 +181,7 @@ class ProfileForm:
         """Write the file, or show what must be corrected."""
         try:
             backup = write_profile(self.path, self.content())
+            self.on_save()
         except ValueError as error:
             self.status.value = f"<p><b>Not saved.</b> To correct:</p>{_list(str(error))}"
             return
@@ -310,9 +319,83 @@ class _SkillRow:
         )
 
 
-def edit(path: Path) -> widgets.Widget:
-    """Return the form to write the profile in a file, or to change it if it exists."""
-    return ProfileForm(path).widget
+class ProfileChooser:
+    """The choice of the active profile, with its form below."""
+
+    def __init__(self, data: Path) -> None:
+        self.data = data
+        self.forms: dict[str, ProfileForm] = {}
+        self.names = widgets.Dropdown(options=[], layout=widgets.Layout(width="230px"))
+        self.new = widgets.Text(placeholder="Name", layout=widgets.Layout(width="230px"))
+        self.create_button = widgets.Button(description="Create", icon="plus")
+        self.create_button.on_click(lambda _: self.create())
+        self.status = widgets.HTML()
+        self._form_box = widgets.VBox()
+        self.widget = widgets.VBox(
+            [
+                widgets.HTML(CHOICE),
+                widgets.HBox(
+                    [
+                        _titled("Profile", self.names),
+                        _titled("New profile", self.new),
+                        _titled("&nbsp;", self.create_button),
+                    ]
+                ),
+                self.status,
+                self._form_box,
+            ]
+        )
+        self.names.observe(self._chosen, "value")
+        self._show(active_name(data))
+
+    def create(self) -> None:
+        """Open the empty form of a new profile, which exists only once it is saved."""
+        try:
+            name = new_name(self.data, self.new.value)
+        except ValueError as error:
+            self.status.value = f"<p><b>Not created.</b> {escape(str(error))}</p>"
+            return
+        self.new.value = ""
+        # A new profile not saved yet is in no directory, but its form is already open.
+        same = (other for other in self.forms if other.casefold() == name.casefold())
+        self._show(next(same, name))
+
+    def _chosen(self, change: dict) -> None:
+        activate(self.data, change["new"])
+        self._show(change["new"])
+
+    def _saved(self, name: str) -> None:
+        activate(self.data, name)
+        self._show(name)
+
+    def _show(self, name: str | None) -> None:
+        names = profile_names(self.data)
+        # The list must show the choice, not make another one.
+        self.names.unobserve(self._chosen, "value")
+        self.names.options = names
+        self.names.value = name if name in names else None
+        self.names.observe(self._chosen, "value")
+        if name is None:
+            text = "No profile is active: choose one." if names else "Create the first profile."
+            self.status.value = f"<p>{text}</p>"
+            return
+        if name in names:
+            self.status.value = f"<p>Active profile: <b>{escape(name)}</b></p>"
+        else:
+            self.status.value = (
+                f"<p>New profile: <b>{escape(name)}</b>. It becomes the active one when you "
+                "save it.</p>"
+            )
+        # A form already open keeps the changes not saved yet.
+        if name not in self.forms:
+            path = self.data / name / "profile.toml"
+            self.forms[name] = ProfileForm(path, on_save=lambda: self._saved(name))
+        self._form_box.children = [self.forms[name].widget]
+
+
+def edit(data: Path) -> widgets.Widget:
+    """Return the choice of the profile and its form, for the directory of the data."""
+    return ProfileChooser(data).widget
 
 
 def _words_box(label: str, example: str) -> widgets.Textarea:

@@ -9,6 +9,28 @@ job, and to analyze what they ask for.
 
 The decisions taken so far are in [docs/decisions.md](docs/decisions.md).
 
+## Choose the profile
+
+The same installation can hold more than one profile, for example for more people or for
+different jobs. The notebook `notebooks/profile.ipynb` creates them and chooses the active one,
+which every other notebook uses and shows at its beginning. Each profile has its own directory:
+
+```text
+data/
+  active.txt           name of the active profile
+  <name>/
+    profile.toml       skills, filters and positions to search
+    companies.toml     companies to follow, optional
+    postings/          downloaded postings
+    reports/           brochures
+```
+
+The profiles share nothing: two that search the same position download it twice. To delete a
+profile, delete its directory.
+
+Git ignores the `data/` directory: everything in it stays on the computer. The next sections
+name the files of the active profile without its directory.
+
 ## Download the postings
 
 The postings come from two kinds of sources. No registration or key is needed.
@@ -17,9 +39,9 @@ The postings come from two kinds of sources. No registration or key is needed.
   searched on [EURES](https://eures.europa.eu), the European network of the employment
   services, for any job and without choosing any company. How many postings there are
   depends on the country: Germany and France have many, Italy few and mostly from agencies.
-- **Companies to follow.** Optional. Copy `companies.example.toml` to `data/companies.toml`
-  and write there the companies. They must have a public job board on Ashby, Greenhouse,
-  Lever, Oracle Recruiting, Rippling, Teamtailor or Workable.
+- **Companies to follow.** Optional. Copy `companies.example.toml` to `companies.toml`,
+  in the directory of the profile, and write there the companies. They must have a public job
+  board on Ashby, Greenhouse, Lever, Oracle Recruiting, Rippling, Teamtailor or Workable.
 
 After the installation described below and the profile, run the notebook
 `notebooks/download.ipynb`. It prints how many postings each search and company has and
@@ -33,11 +55,8 @@ Oracle and Rippling are slower than the others, because they need a request for 
 The service of Oracle is the one used by the portals of the companies and is not documented, so
 it could change.
 
-The original replies are saved in `data/postings/<source>/<board>/<date>.json`. The boards
+The original replies are saved in `postings/<source>/<board>/<date>.json`. The boards
 show only the open postings, so the history is made of the files downloaded over time.
-
-Git ignores the `data/` directory: the companies, the postings and the profile stay on the
-computer.
 
 ## Read the postings
 
@@ -52,7 +71,7 @@ where it was read, to check it.
 
 ## Select the postings
 
-1. Run the notebook `notebooks/profile.ipynb` and write your profile in its form: the
+1. Run the notebook `notebooks/profile.ipynb`, create a profile and write it in the form: the
    skills, each one with its importance and the words to look for, and the filters. It can be
    for any job. Run it again to change the profile.
 2. Run the notebook `notebooks/selection.ipynb`. It shows the best postings, with the skills
@@ -69,7 +88,7 @@ The notebook `notebooks/analytics.ipynb` shows statistics on the postings accept
 filters of the profile, from a minimum score that can be changed at its beginning:
 
 - how many ask for each skill of the profile, and for the other words listed under
-  `[analytics]` in `data/profile.toml`;
+  `[analytics]` in `profile.toml`;
 - how many each company and each place has;
 - how old they are;
 - the yearly salaries, by currency and without conversions;
@@ -86,7 +105,7 @@ never seen.
 ## Write the report
 
 The notebook `notebooks/report.ipynb` writes a brochure with the best postings,
-`data/reports/<date>.pdf`, in Italian. It has:
+`reports/<date>.pdf`, in Italian. It has:
 
 - a page for each of the five best postings, with the skills found and the words of the
   posting where they were found, and their whole texts at the end;
@@ -99,9 +118,9 @@ published: they are not the trend of the market, because the closed ones are mis
 
 ## Write the profile by hand
 
-The form saves the profile in `data/profile.toml`, which can also be written by hand:
+The form saves the profile in `profile.toml`, which can also be written by hand:
 `profile.example.toml` explains its format. The form keeps no comments: before it replaces a
-file written by hand, it copies it to `data/profile.backup.toml`.
+file written by hand, it copies it to `profile.backup.toml`.
 
 ## Check the words of the profile
 

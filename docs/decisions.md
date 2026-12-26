@@ -45,6 +45,8 @@ searches that are chosen, not the whole job market. The results must say so.
 | D-019 | 2026-12-26 | The postings are downloaded only on command, never on a schedule. |
 | D-012 | 2026-12-26 | Every posting is converted to one model with the fields common to the sources and some optional ones. An optional value is filled only when the source declares it, and is never deduced from the text. |
 | D-022 | 2026-12-26 | The yearly salary is read also in the text, when the source has no field for it. The rules are strict: in doubt nothing is recorded. The piece of text is kept and shown. Replaces D-012 for the salary only. |
+| D-035 | 2026-12-26 | The same installation can hold more than one profile. Each one has its own directory `data/<name>/`, with `profile.toml`, `companies.toml`, `postings/` and `reports/`. The profiles share nothing: sharing the postings was compared and left out, so two equal searches are downloaded twice. Replaces the paths of D-009, D-011 and D-015. |
+| D-036 | 2026-12-26 | One profile is active, chosen once in `notebooks/profile.ipynb` and written in `data/active.txt`. The other notebooks use it and show its name. A variable in each notebook was left out, because the names of the profiles could reach the public repository. Profiles are deleted only by hand, with their directory. |
 
 ## Selection
 
@@ -86,5 +88,4 @@ searches that are chosen, not the whole job market. The results must say so.
 - Companies to follow.
 - Architecture of the package.
 - Where the results are stored.
-- More than one profile in the same installation.
 - Minimum score of the analytics, chosen on a single profile.
