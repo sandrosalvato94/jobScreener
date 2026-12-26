@@ -1,14 +1,13 @@
 """Read and write the personal profile: the skills to look for and the filters."""
 
-import json
 import math
 import re
 from dataclasses import dataclass, field
 from pathlib import Path
 
-from jobscreener.problems import Problem
+from jobscreener.problems import Problem, ProblemsError
 from jobscreener.searches import COUNTRIES
-from jobscreener.toml_file import read_toml
+from jobscreener.toml_file import read_toml, toml_value
 
 # First line of the files written by the program.
 HEADER = "# Written by the profile form: comments added here are lost when it saves again."
@@ -52,7 +51,10 @@ def read_profile(path: Path) -> Profile:
     content = read_toml(path)
     problems = profile_problems(content)
     if problems:
-        raise ValueError("\n".join(f"{path.name}: {problem}" for problem in problems))
+        raise ProblemsError(
+            Problem("in_file", "{file}: {problem}", file=path.name, problem=problem)
+            for problem in problems
+        )
 
     skills = content["skill"]
     accept = content.get("accept", {})
@@ -80,7 +82,7 @@ def write_profile(path: Path, content: dict) -> Path | None:
     """
     problems = profile_problems(content)
     if problems:
-        raise ValueError("\n".join(problems))
+        raise ProblemsError(problems)
 
     backup = None
     if path.exists() and not path.read_bytes().startswith(HEADER.encode()):
@@ -117,7 +119,7 @@ def _to_toml(content: dict) -> str:
     lines = [HEADER, *_toml_lists("search", content)]
     for skill in content["skill"]:
         lines += ["", "[[skill]]"]
-        lines += [f"{key} = {_toml_value(skill[key])}" for key in SKILL_FIELDS]
+        lines += [f"{key} = {toml_value(skill[key])}" for key in SKILL_FIELDS]
     for name in ("accept", "exclude", "analytics"):
         lines += _toml_lists(name, content)
     return "\n".join(lines) + "\n"
@@ -125,14 +127,8 @@ def _to_toml(content: dict) -> str:
 
 def _toml_lists(name: str, content: dict) -> list[str]:
     lists = {key: words for key, words in content.get(name, {}).items() if words}
-    lines = [f"{key} = {_toml_value(words)}" for key, words in lists.items()]
+    lines = [f"{key} = {toml_value(words)}" for key, words in lists.items()]
     return ["", f"[{name}]", *lines] if lines else []
-
-
-def _toml_value(value: str | float | list[str]) -> str:
-    # Strings, numbers and lists of strings have the same form in JSON and in TOML, except
-    # for one control character.
-    return json.dumps(value, ensure_ascii=False).replace("\x7f", "\\u007f")
 
 
 def _search_problems(search: object) -> list[str]:

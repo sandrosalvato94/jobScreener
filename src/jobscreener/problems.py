@@ -1,5 +1,6 @@
 """Problems to show also in other languages."""
 
+from collections.abc import Iterable
 from typing import Self
 
 
@@ -14,3 +15,11 @@ class Problem(str):
         problem.key = key
         problem.values = values
         return problem
+
+
+class ProblemsError(ValueError):
+    """More problems found together. Its text has one of them for each line."""
+
+    def __init__(self, problems: Iterable[str]) -> None:
+        self.problems = list(problems)
+        super().__init__("\n".join(self.problems))
