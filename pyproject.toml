@@ -10,7 +10,13 @@ readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"
 license-files = ["LICENSE"]
-dependencies = ["ipywidgets>=8.1", "plotly>=7", "reportlab>=5.2", "requests>=2.32"]
+dependencies = [
+    "ipywidgets>=8.1",
+    "nicegui[native]>=4.2,<5",
+    "plotly>=7",
+    "reportlab>=5.2",
+    "requests>=2.32",
+]
 
 [project.urls]
 Repository = "https://github.com/sandrosalvato94/jobScreener"
@@ -20,6 +26,7 @@ where = ["src"]
 
 [tool.setuptools.package-data]
 jobscreener = ["zones.csv", "fonts/*"]
+"jobscreener.app.texts" = ["*.toml"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

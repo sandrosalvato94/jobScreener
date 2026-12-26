@@ -1,0 +1,31 @@
+# Texts of the app in Italian. Every key must also be in the other languages.
+
+welcome = "Benvenuto in jobScreener"
+welcome_help = "Bastano due scelte per iniziare. Potrai cambiarle in seguito nelle impostazioni."
+language = "Lingua"
+folder = "Cartella dei dati"
+folder_help = "Qui l'app conserva i profili, gli annunci scaricati e le brochure. I dati restano sul tuo computer."
+browse = "Sfoglia"
+continue = "Continua"
+save = "Salva"
+saved = "Impostazioni salvate."
+not_saved = "Le impostazioni non sono state salvate: {error}"
+
+home = "Inizio"
+settings = "Impostazioni"
+home_ready = "L'app è pronta."
+home_help = "I dati sono nella cartella {folder}"
+change_help = "Se cambi cartella, i dati già presenti restano in quella precedente: l'app non li sposta."
+
+lost = "La cartella dei dati non si trova"
+lost_help = "Non trovo più {folder}. Forse è stata spostata o eliminata, oppure il suo disco non è collegato."
+lost_choice = "Ricollega il disco e premi Riprova, oppure indica dove si trova ora la cartella."
+retry = "Riprova"
+
+folder_not_absolute = "Scrivi il percorso completo della cartella, per esempio {example}"
+folder_is_file = "Questo è un file, non una cartella."
+folder_missing = "Questa cartella non esiste."
+folder_parent_missing = "La cartella che dovrebbe contenerla non esiste: controlla il percorso."
+folder_not_writable = "Non è possibile salvare dati in questa cartella: scegline un'altra."
+folder_synchronized = "Questa cartella è in OneDrive: il profilo e gli annunci verrebbero copiati online."
+folder_profiles = "Profili già presenti, che verranno usati: {names}"

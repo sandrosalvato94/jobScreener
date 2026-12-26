@@ -1,0 +1,31 @@
+# Texts of the app in English. Every key must also be in the other languages.
+
+welcome = "Welcome to jobScreener"
+welcome_help = "Two choices are enough to start. You can change them later in the settings."
+language = "Language"
+folder = "Data folder"
+folder_help = "Here the app keeps the profiles, the downloaded postings and the brochures. The data stay on your computer."
+browse = "Browse"
+continue = "Continue"
+save = "Save"
+saved = "Settings saved."
+not_saved = "The settings were not saved: {error}"
+
+home = "Home"
+settings = "Settings"
+home_ready = "The app is ready."
+home_help = "The data are in the folder {folder}"
+change_help = "If you change the folder, the data already there stay in the previous one: the app does not move them."
+
+lost = "The data folder cannot be found"
+lost_help = "{folder} is not there any more. Perhaps it was moved or deleted, or its disk is not connected."
+lost_choice = "Connect the disk again and press Try again, or tell where the folder is now."
+retry = "Try again"
+
+folder_not_absolute = "Write the full path of the folder, for example {example}"
+folder_is_file = "This is a file, not a folder."
+folder_missing = "This folder does not exist."
+folder_parent_missing = "The folder that should hold it does not exist: check the path."
+folder_not_writable = "Data cannot be saved in this folder: choose another one."
+folder_synchronized = "This folder is in OneDrive: the profile and the postings would be copied online."
+folder_profiles = "Profiles already there, which will be used: {names}"
