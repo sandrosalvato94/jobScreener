@@ -4,22 +4,35 @@
       "id": 1001,
       "title": "Firmware Engineer",
       "company_name": "Example One",
-      "location": {"name": "Turin, Italy"},
+      "location": {
+        "name": "Turin, Italy"
+      },
       "first_published": "2026-12-01T09:00:00-05:00",
       "updated_at": "2026-12-10T09:00:00-05:00",
       "absolute_url": "https://job-boards.greenhouse.io/example-one/jobs/1001",
-      "content": "&lt;p&gt;Develop firmware in C.&lt;/p&gt;"
+      "content": "&lt;p&gt;Develop &lt;strong&gt;firmware&lt;/strong&gt; in C &amp;amp; C++.&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;FreeRTOS&lt;/li&gt;\n&lt;li&gt;English&lt;/li&gt;\n&lt;/ul&gt;",
+      "language": "en",
+      "departments": [
+        {
+          "id": 1,
+          "name": "Engineering"
+        }
+      ]
     },
     {
       "id": 1002,
       "title": "Responsabile qualità",
       "company_name": "Example One",
-      "location": {"name": "Milan, Italy"},
+      "location": null,
       "first_published": "2026-12-02T09:00:00-05:00",
       "updated_at": "2026-12-11T09:00:00-05:00",
       "absolute_url": "https://job-boards.greenhouse.io/example-one/jobs/1002",
-      "content": "&lt;p&gt;Gestire la qualità.&lt;/p&gt;"
+      "content": "",
+      "language": null,
+      "departments": []
     }
   ],
-  "meta": {"total": 2}
+  "meta": {
+    "total": 2
+  }
 }
