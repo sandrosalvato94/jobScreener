@@ -177,9 +177,11 @@ avoided on the development machine.
 
 ### Desktop app
 
-A desktop app is being written, to use jobScreener without notebooks. For now it only asks the
-language and the folder of the data, and lets them be changed. After the installation above,
-start it with:
+A desktop app is being written, to use jobScreener without notebooks. For now it asks the
+language and the folder of the data, and has the page of the profiles: it creates them, chooses
+the active one and writes its content, with the check of the words, as `notebooks/profile.ipynb`
+does. The app and the notebooks can use the same folder. After the installation above, start it
+with:
 
 ```powershell
 .venv\Scripts\python -m jobscreener.app

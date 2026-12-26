@@ -88,6 +88,8 @@ searches that are chosen, not the whole job market. The results must say so.
 | D-041 | 2026-12-26 | The app is in Italian and in English, chosen by the user. The report follows this choice too: replaces D-032 for its language, once the app writes it. The texts of the postings are not translated. |
 | D-042 | 2026-12-26 | The notebooks are removed when the app covers all their functions, and work until then. The removal will replace D-006 and D-026, and D-005 and D-036 for the notebooks. |
 | D-043 | 2026-12-26 | The app is in the same package, in `src/jobscreener/app/`. It uses the other modules, which never import it: a test checks it. Downloads, calculations and rules stay outside the app. |
+| D-044 | 2026-12-26 | The other modules keep describing the problems in English. A problem that the app shows also has a key and its values: the app translates it with them, and shows it in English when it has no key. The problems of a profile, of its name and of a profile with nothing to look for have one. |
+| D-045 | 2026-12-26 | The app asks before leaving a profile with changes not saved yet, for another page or another profile. It does not ask when the window is closed. |
 
 ## Deferred
 
