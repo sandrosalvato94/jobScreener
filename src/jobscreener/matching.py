@@ -9,6 +9,7 @@ from functools import cache
 
 from jobscreener.model import Posting
 from jobscreener.profile import Profile
+from jobscreener.salaries import describe
 
 
 @dataclass(frozen=True)
@@ -61,6 +62,8 @@ def ranking(matches: list[Match], limit: int) -> str:
             f"published: {posting.published}, locations: {'; '.join(posting.locations) or '?'}",
             posting.url,
         ]
+        if posting.salary:
+            lines.append(f"salary: {describe(posting.salary)}")
         details = {
             "found": match.found,
             "missing": match.missing,

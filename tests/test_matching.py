@@ -10,7 +10,7 @@ from jobscreener.matching import (
     rejection_summary,
     select_postings,
 )
-from jobscreener.model import Posting
+from jobscreener.model import Posting, Salary
 from jobscreener.profile import Profile, Skill
 
 FIRMWARE = Skill("Firmware", 5, ("firmware", "embedded"))
@@ -129,6 +129,11 @@ def test_ranking():
     )
     assert "more postings" not in ranking(matches, limit=3)
     assert ranking([], limit=1) == "no posting accepted"
+
+
+def test_ranking_shows_the_salary():
+    matches, _ = select_postings([posting(salary=Salary(30000, 35000, "EUR", "year"))], PROFILE)
+    assert "     salary: 30000-35000 EUR, year\n" in ranking(matches, limit=1)
 
 
 def test_rejection_summary():

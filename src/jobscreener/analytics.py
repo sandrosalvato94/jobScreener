@@ -12,6 +12,7 @@ from jobscreener.matching import Match, contains, select_postings
 from jobscreener.model import Posting
 from jobscreener.postings import download_files, read_file
 from jobscreener.profile import Profile
+from jobscreener.salaries import describe
 
 # Names with the number of postings, from the most common.
 Counts = list[tuple[str, int]]
@@ -24,6 +25,17 @@ class Ages:
     median: float
     oldest: int
     over_a_year: int
+
+
+@dataclass(frozen=True)
+class SalaryRange:
+    """Yearly salaries in one currency. The medians are None when no posting gives the value."""
+
+    currency: str | None
+    postings: int
+    from_text: int
+    median_minimum: float | None
+    median_maximum: float | None
 
 
 @dataclass(frozen=True)
@@ -85,6 +97,27 @@ def ages(matches: Iterable[Match], day: date) -> Ages | None:
     return Ages(median(days), max(days), sum(1 for age in days if age > 365))
 
 
+def salaries(matches: Iterable[Match]) -> list[SalaryRange]:
+    """Return the yearly salaries of each currency, from the most common. Nothing is converted."""
+    groups = {}
+    for match in matches:
+        salary = match.posting.salary
+        # The sources write the period as "YEAR", "1 YEAR" or "per-year-salary".
+        if salary and "year" in (salary.period or "").lower():
+            groups.setdefault(salary.currency, []).append(salary)
+    result = [
+        SalaryRange(
+            currency=currency,
+            postings=len(group),
+            from_text=sum(1 for salary in group if salary.quote),
+            median_minimum=_median(salary.minimum for salary in group),
+            median_maximum=_median(salary.maximum for salary in group),
+        )
+        for currency, group in groups.items()
+    ]
+    return sorted(result, key=lambda item: (-item.postings, item.currency or ""))
+
+
 def last_day(followed: Iterable[Company], directory: Path) -> date | None:
     """Return the day of the most recent download."""
     files = [file for company in followed for file in download_files(company, directory)]
@@ -138,6 +171,29 @@ def ages_summary(result: Ages | None) -> str:
     )
 
 
+def salaries_summary(matches: Iterable[Match]) -> str:
+    """Describe the salaries: the medians of each currency, then every posting that has one."""
+    matches = [match for match in matches if match.posting.salary]
+    if not matches:
+        return "Salaries\n  nothing to show"
+    lines = ["Yearly salaries, by currency"]
+    for item in salaries(matches):
+        medians = " - ".join(
+            "?" if value is None else f"{value:.0f}"
+            for value in (item.median_minimum, item.median_maximum)
+        )
+        lines.append(
+            f"  {item.currency or 'not declared'}: median {medians}, "
+            f"{item.postings} postings, {item.from_text} read in the text"
+        )
+    lines.append("Postings with a salary")
+    for match in matches:
+        posting = match.posting
+        lines.append(f"  {posting.title} - {posting.company}")
+        lines.append(f"    {describe(posting.salary)}")
+    return "\n".join(lines)
+
+
 def changes_summary(result: list[Change]) -> str:
     """Describe the postings opened and closed, one company after the other."""
     if not result:
@@ -163,6 +219,10 @@ def _only_in(
     known = {posting.id for posting in others}
     matches, _ = select_postings([p for p in postings if p.id not in known], profile)
     return tuple(match.posting for match in relevant(matches, minimum))
+
+
+def _median(values: Iterable[float | None]) -> float | None:
+    return median(known) if (known := [value for value in values if value is not None]) else None
 
 
 def _day(file: Path) -> date:
