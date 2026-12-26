@@ -6,6 +6,7 @@ from collections.abc import Iterable
 from dataclasses import dataclass
 
 from jobscreener.model import Posting
+from jobscreener.problems import Problem
 from jobscreener.profile import Profile
 from jobscreener.salaries import describe
 from jobscreener.words import contains
@@ -83,14 +84,14 @@ def rejection_summary(rejections: list[Rejection]) -> str:
 
 def _rejection_reasons(posting: Posting, profile: Profile) -> tuple[str, ...]:
     reasons = [
-        f"'{word}' in the title"
+        Problem("title_word", "'{word}' in the title", word=word)
         for word in profile.exclude_title_words
         if contains(posting.title, word)
     ]
     for field, words in profile.accept.items():
         values = _values(posting, field)
         if values and not any(contains(value, word) for value in values for word in words):
-            reasons.append(f"{field} not accepted")
+            reasons.append(Problem("not_accepted", "{field} not accepted", field=field))
     return tuple(reasons)
 
 
