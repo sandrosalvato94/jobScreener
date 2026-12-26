@@ -66,6 +66,21 @@ searches that are chosen, not the whole job market. The results must say so.
 | D-023 | 2026-12-26 | The statistics include the yearly salaries, by currency and without conversions. Replaces D-021 for the salary only. |
 | D-024 | 2026-12-26 | The charts are interactive and use Plotly, the second dependency of the package. They cover skills, companies, salaries and ages. Places stay in a table, because they overlap: Munich is also in Germany. The button of Plotly that uploads a chart to its cloud is disabled. |
 
+## Report
+
+| ID    | Date       | Decision |
+|-------|------------|----------|
+| D-031 | 2026-12-26 | The report is a PDF made with ReportLab, the fourth dependency of the package. LaTeX was compared on the same report and left out, because everyone would have to install it. |
+| D-032 | 2026-12-26 | The report is a landscape brochure in Italian, to be pleasant to look at: full colors, large numbers, charts and little text. The five best postings have a page and their whole text at the end, the others a card. The postings with a score of zero are only counted. |
+| D-033 | 2026-12-26 | In the report, the postings with the same title, company, places and text appear once. The other statistics do not change. |
+| D-034 | 2026-12-26 | The report uses the Lato fonts, under the SIL Open Font License, which are part of the package: they have the letters of every country of EURES and the result is the same on every computer. |
+
+## Deferred
+
+- Comparison of the postings month after month, with a chart of the trend and an automatic
+  monthly download on GitHub. It needs a decision that replaces D-019, and a private place
+  for the profile and the postings, because the repository is public.
+
 ## Open
 
 - Companies to follow.

@@ -6,7 +6,12 @@ from functools import cache
 
 def contains(text: str, word: str) -> bool:
     """Tell if a text contains a whole word or phrase, in upper or lower case."""
-    return _pattern(word).search(text) is not None
+    return find(text, word) is not None
+
+
+def find(text: str, word: str) -> re.Match[str] | None:
+    """Return the first place where a text contains a whole word or phrase."""
+    return _pattern(word).search(text)
 
 
 @cache
