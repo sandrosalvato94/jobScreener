@@ -26,6 +26,7 @@ def test_reads_the_example():
             "workplace": ("remote", "hybrid"),
         },
         exclude_title_words=("senior manager", "stage"),
+        analytics_words=("C++", "Linux", "Rust", "CAN bus"),
     )
 
 
@@ -60,6 +61,7 @@ def test_the_filters_are_optional(tmp_path):
         (VALID + '[accept]\ncities = ["Turin"]\n', "accept: unknown list 'cities'"),
         (VALID + '[accept]\nlocations = "Turin"\n', "accept: 'locations' must be a list"),
         (VALID + "[exclude]\ntitle_words = [1]\n", "exclude: 'title_words' must be a list"),
+        (VALID + "[analytics]\nwords = 1\n", "analytics: 'words' must be a list"),
     ],
 )
 def test_invalid_files(tmp_path, text, message):

@@ -39,6 +39,7 @@ followed, not the whole Italian market. The results must say so.
 | D-010 | 2026-12-26 | The requests use the `requests` library, the first dependency of the package. |
 | D-011 | 2026-12-26 | The companies to follow are in `data/companies.toml`, which is not versioned because the repository is public. `companies.example.toml` documents the format. |
 | D-018 | 2026-12-26 | Rippling needs a request for each posting: its file is a list with the original replies of the postings of a board. Completes D-009. |
+| D-019 | 2026-12-26 | The postings are downloaded only on command, never on a schedule. |
 | D-012 | 2026-12-26 | Every posting is converted to one model with the fields common to the sources and some optional ones. An optional value is filled only when the source declares it, and is never deduced from the text. |
 
 ## Selection
@@ -49,10 +50,16 @@ followed, not the whole Italian market. The results must say so.
 | D-014 | 2026-12-26 | The score, from 0 to 100, is the part of the total weight of the skills found. Each skill counts once. Values that the source does not declare never reject a posting: they are shown as not declared. |
 | D-015 | 2026-12-26 | The profile is in `data/profile.toml`, which is not versioned. `profile.example.toml` documents the format. |
 
+## Analytics
+
+| ID    | Date       | Decision |
+|-------|------------|----------|
+| D-020 | 2026-12-26 | The statistics are computed by the package, and the notebook only shows them. They cover the postings accepted by the filters, from a minimum score that can be changed. |
+| D-021 | 2026-12-26 | They are: skills of the profile, other words chosen by the user, companies, places, age, and postings opened and closed between two downloads. Salary, contract and workplace are left out, because few sources declare them. |
+
 ## Open
 
 - Companies to follow.
-- Metrics of the market analysis.
 - Architecture of the package.
 - Where the results are stored.
-- How often the postings are downloaded.
+- Charts.

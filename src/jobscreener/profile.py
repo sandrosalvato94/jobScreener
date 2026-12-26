@@ -34,6 +34,7 @@ class Profile:
     skills: tuple[Skill, ...]
     accept: dict[str, tuple[str, ...]] = field(default_factory=dict)
     exclude_title_words: tuple[str, ...] = ()
+    analytics_words: tuple[str, ...] = ()
 
 
 def read_profile(path: Path) -> Profile:
@@ -42,15 +43,16 @@ def read_profile(path: Path) -> Profile:
     The whole file is checked first: a ValueError lists every problem found.
     """
     content = read_toml(path)
-    problems = [
-        f"unknown key '{key}'" for key in content if key not in {"skill", "accept", "exclude"}
-    ]
+    known = {"skill", "accept", "exclude", "analytics"}
+    problems = [f"unknown key '{key}'" for key in content if key not in known]
     skills = content.get("skill", [])
     problems += _skill_problems(skills)
     accept = content.get("accept", {})
-    problems += _filter_problems("accept", accept, ACCEPT_FIELDS)
+    problems += _list_problems("accept", accept, ACCEPT_FIELDS)
     exclude = content.get("exclude", {})
-    problems += _filter_problems("exclude", exclude, ("title_words",))
+    problems += _list_problems("exclude", exclude, ("title_words",))
+    analytics = content.get("analytics", {})
+    problems += _list_problems("analytics", analytics, ("words",))
     if problems:
         raise ValueError("\n".join(f"{path.name}: {problem}" for problem in problems))
 
@@ -61,6 +63,7 @@ def read_profile(path: Path) -> Profile:
         # An empty list is the same as no list.
         accept={ACCEPT_FIELDS[key]: tuple(words) for key, words in accept.items() if words},
         exclude_title_words=tuple(exclude.get("title_words", ())),
+        analytics_words=tuple(dict.fromkeys(analytics.get("words", ()))),
     )
 
 
@@ -89,9 +92,9 @@ def _skill_problems(skills: object) -> list[str]:
     return problems
 
 
-def _filter_problems(name: str, filters: object, known: object) -> list[str]:
+def _list_problems(name: str, filters: object, known: object) -> list[str]:
     if not isinstance(filters, dict):
-        return [f"the filters must be written under [{name}]"]
+        return [f"the lists must be written under [{name}]"]
     problems = [f"{name}: unknown list '{key}'" for key in filters if key not in known]
     problems += [
         f"{name}: '{key}' must be a list of words"
