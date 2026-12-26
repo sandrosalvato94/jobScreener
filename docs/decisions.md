@@ -50,6 +50,8 @@ followed, not the whole Italian market. The results must say so.
 | D-013 | 2026-12-26 | The postings are compared with the profile by rules and weights, on the computer. No language model and no external service is used. |
 | D-014 | 2026-12-26 | The score, from 0 to 100, is the part of the total weight of the skills found. Each skill counts once. Values that the source does not declare never reject a posting: they are shown as not declared. |
 | D-015 | 2026-12-26 | The profile is in `data/profile.toml`, which is not versioned. `profile.example.toml` documents the format. |
+| D-025 | 2026-12-26 | The project is for anyone and for any job, not for one person or one analysis: code, notebooks and examples hold nothing that depends on a profile. |
+| D-026 | 2026-12-26 | The profile is written in a form, in a notebook, made with `ipywidgets`, the third dependency of the package. The TOML file stays the saved format and can still be written by hand. |
 
 ## Analytics
 
@@ -65,3 +67,6 @@ followed, not the whole Italian market. The results must say so.
 - Companies to follow.
 - Architecture of the package.
 - Where the results are stored.
+- Check of the words of a profile on the downloaded postings.
+- More than one profile in the same installation.
+- Minimum score of the analytics, chosen on a single profile.
