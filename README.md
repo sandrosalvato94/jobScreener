@@ -87,6 +87,16 @@ The form saves the profile in `data/profile.toml`, which can also be written by 
 `profile.example.toml` explains its format. The form keeps no comments: before it replaces a
 file written by hand, it copies it to `data/profile.backup.toml`.
 
+## Check the words of the profile
+
+Only the words written in the profile are found: *nurse* does not find *nurses*. After the
+first download, open the form again and press **Check my words**. It tells which words are
+never found, perhaps for a typing error, and which similar words of the postings would find
+others. Choose the ones to add, then save.
+
+The check compares only how the words are written: it does not know synonyms and
+translations, and some suggestions have a different meaning.
+
 ## Development
 
 The project is developed on Windows with Python 3.13. Once for each clone, in PowerShell:
