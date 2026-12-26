@@ -18,6 +18,9 @@ Repository = "https://github.com/sandrosalvato94/jobScreener"
 [tool.setuptools.packages.find]
 where = ["src"]
 
+[tool.setuptools.package-data]
+jobscreener = ["zones.csv"]
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 addopts = ["--cov", "--cov-report=term-missing"]

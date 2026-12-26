@@ -8,11 +8,13 @@ from pathlib import Path
 from statistics import median
 
 from jobscreener.companies import Company
-from jobscreener.matching import Match, contains, select_postings
+from jobscreener.matching import Match, select_postings
 from jobscreener.model import Posting
 from jobscreener.postings import download_files, read_file
 from jobscreener.profile import Profile
 from jobscreener.salaries import describe
+from jobscreener.searches import Search
+from jobscreener.words import contains
 
 # Names with the number of postings, from the most common.
 Counts = list[tuple[str, int]]
@@ -118,18 +120,23 @@ def salaries(matches: Iterable[Match]) -> list[SalaryRange]:
     return sorted(result, key=lambda item: (-item.postings, item.currency or ""))
 
 
-def last_day(followed: Iterable[Company], directory: Path) -> date | None:
+def last_day(targets: Iterable[Company | Search], directory: Path) -> date | None:
     """Return the day of the most recent download."""
-    files = [file for company in followed for file in download_files(company, directory)]
+    files = [file for target in targets for file in download_files(target, directory)]
     return max((_day(file) for file in files), default=None)
 
 
 def changes(
-    followed: Iterable[Company], directory: Path, profile: Profile, minimum: int
+    targets: Iterable[Company | Search], directory: Path, profile: Profile, minimum: int
 ) -> list[Change]:
-    """Compare the last two downloads of each company that has at least two."""
+    """Compare the last two downloads of each company that has at least two.
+
+    The searches are left out: they read only the best results, which change every time.
+    """
     result = []
-    for company in followed:
+    for company in targets:
+        if isinstance(company, Search):
+            continue
         files = download_files(company, directory)[-2:]
         if len(files) < 2:
             continue

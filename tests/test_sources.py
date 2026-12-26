@@ -13,14 +13,14 @@ def reply(monkeypatch, content=b"", status=200):
     """Replace the network with a fixed reply and return the list of the requested URLs."""
     urls = []
 
-    def get(self, url, timeout):
+    def get(self, method, url, timeout):
         urls.append(url)
         response = requests.Response()
         response.status_code = status
         response._content = content
         return response
 
-    monkeypatch.setattr(requests.Session, "get", get)
+    monkeypatch.setattr(requests.Session, "request", get)
     return urls
 
 
@@ -85,10 +85,10 @@ def test_invalid_replies(monkeypatch, source, content, status, message):
 
 
 def test_no_reply(monkeypatch):
-    def get(self, url, timeout):
+    def get(self, method, url, timeout):
         raise requests.Timeout
 
-    monkeypatch.setattr(requests.Session, "get", get)
+    monkeypatch.setattr(requests.Session, "request", get)
     with pytest.raises(SourceError, match=r"no reply \(Timeout\)"):
         fetch_postings("lever", "example")
 
@@ -96,14 +96,14 @@ def test_no_reply(monkeypatch):
 def rippling(monkeypatch, replies):
     """Replace the network with the replies of a Rippling board, by the end of the URL."""
 
-    def get(self, url, timeout):
+    def get(self, method, url, timeout):
         response = requests.Response()
         content = replies.get(url.rpartition("/")[2])
         response.status_code = 404 if content is None else 200
         response._content = content or b""
         return response
 
-    monkeypatch.setattr(requests.Session, "get", get)
+    monkeypatch.setattr(requests.Session, "request", get)
 
 
 def test_rippling_asks_each_posting_once(monkeypatch):

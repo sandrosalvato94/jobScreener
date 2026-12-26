@@ -1,7 +1,8 @@
-"""Read the public job boards. This is the only module that uses the network."""
+"""Read the public job boards and EURES. This is the only module that uses the network."""
 
 import json
 import ssl
+import time
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import quote
 
@@ -23,8 +24,17 @@ TIMEOUT = 30  # seconds, to connect and between two parts of the reply
 PARALLEL_REQUESTS = 4  # only for the sources that need a request for each posting
 
 
+# Search service of EURES, the European network of the employment services. It is the one
+# used by its site, not a documented interface: the requests are few and slow.
+EURES = "https://europa.eu/eures/api/jv-searchengine/public/jv-search/search"
+EURES_PAGE = 50  # postings for each request, the most that the site asks for
+EURES_PAGES = 2  # for each search, from the best results
+EURES_PAUSE = 3  # seconds before each request
+EURES_RETRY = 15  # seconds before the only new attempt, when the service is busy
+
+
 class SourceError(Exception):
-    """A job board did not return its postings."""
+    """A source did not return its postings."""
 
 
 class SystemCertificatesAdapter(HTTPAdapter):
@@ -53,6 +63,80 @@ def fetch_postings(source: str, board: str) -> tuple[bytes, int]:
     return content, len(postings)
 
 
+def search_eures(position: str, country: str) -> tuple[bytes, int, int]:
+    """Search a position in a country.
+
+    Return a list with the original replies, the number of postings in it and how many the
+    service has. Only the best results are read.
+    """
+    pages = []
+    found = 0
+    with requests.Session() as session:
+        session.mount("https://", SystemCertificatesAdapter())
+        for page in range(1, EURES_PAGES + 1):
+            try:
+                content = _ask_eures(session, _eures_query(position, country, page))
+            except SourceError:
+                if pages:
+                    break  # the pages already read are good
+                raise
+            reply = _decode(content)
+            try:
+                postings, total = eures_page(reply), reply["numberRecords"]
+            except (ValueError, KeyError) as error:
+                raise SourceError("the reply has no list of postings") from error
+            pages.append(content)
+            found += len(postings)
+            if not postings or found >= total:
+                break
+    return b"[" + b",\n".join(pages) + b"]", found, total
+
+
+def _ask_eures(session: requests.Session, query: dict) -> bytes:
+    time.sleep(EURES_PAUSE)
+    try:
+        return _request(session, "POST", EURES, json=query)
+    except SourceError:
+        # A busy service answers with the status 400, as for a wrong request.
+        time.sleep(EURES_RETRY)
+        return _request(session, "POST", EURES, json=query)
+
+
+def eures_page(reply: object) -> list:
+    """Return the postings of a page of EURES, or raise a ValueError."""
+    postings = reply.get("jvs") if isinstance(reply, dict) else None
+    if isinstance(postings, list):
+        return postings
+    raise ValueError("no list of postings")
+
+
+def _eures_query(position: str, country: str, page: int) -> dict:
+    # The service refuses a request without one of these fields.
+    empty = (
+        "occupationUris",
+        "skillUris",
+        "requiredExperienceCodes",
+        "positionScheduleCodes",
+        "sectorCodes",
+        "educationAndQualificationLevelCodes",
+        "positionOfferingCodes",
+        "euresFlagCodes",
+        "otherBenefitsCodes",
+        "requiredLanguages",
+    )
+    return {key: [] for key in empty} | {
+        "keywords": [{"keyword": position, "specificSearchCode": "EVERYWHERE"}],
+        "locationCodes": [country.lower()],
+        "page": page,
+        "resultsPerPage": EURES_PAGE,
+        "sortSearch": "BEST_MATCH",
+        "publicationPeriod": None,
+        "minNumberPost": None,
+        "requestLanguage": "en",
+        "sessionId": "jobscreener",
+    }
+
+
 def posting_list(source: str, reply: object) -> list:
     """Return the postings of a decoded reply, or raise a ValueError."""
     if source in LIST_FIELDS:
@@ -63,23 +147,31 @@ def posting_list(source: str, reply: object) -> list:
 
 
 def _get(session: requests.Session, url: str) -> bytes:
+    return _request(session, "GET", url)
+
+
+def _request(session: requests.Session, method: str, url: str, **options: object) -> bytes:
     try:
-        response = session.get(url, timeout=TIMEOUT)
+        response = session.request(method, url, timeout=TIMEOUT, **options)
     except requests.RequestException as error:
         raise SourceError(f"no reply ({type(error).__name__})") from error
 
     if response.status_code == 404:
-        raise SourceError("board not found")
+        raise SourceError("board not found" if method == "GET" else "service not found")
     if response.status_code != 200:
         raise SourceError(f"HTTP status {response.status_code}")
     return response.content
 
 
-def _parse(source: str, content: bytes) -> list:
+def _decode(content: bytes) -> object:
     try:
-        reply = json.loads(content)
+        return json.loads(content)
     except ValueError as error:
         raise SourceError("the reply is not valid JSON") from error
+
+
+def _parse(source: str, content: bytes) -> list:
+    reply = _decode(content)
     # The JSON Feed format allows more pages: a partial list must not look complete.
     if source == "teamtailor" and isinstance(reply, dict) and reply.get("next_url"):
         raise SourceError("the list has more pages, which are not supported")

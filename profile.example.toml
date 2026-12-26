@@ -9,6 +9,13 @@
 # Only whole words are found, in upper or lower case: "account" is not in "accountant", and
 # the programming language "C" is not in "C++".
 
+# Positions to search on EURES, the European network of the employment services, without
+# choosing any company. Every position is searched in every country, among the postings
+# that have all its words. The countries are written with their codes: Greece is EL.
+[search]
+positions = ["contabile", "accountant"]
+countries = ["IT", "IE"]
+
 [[skill]]
 name = "Accounting"
 weight = 5

@@ -24,6 +24,8 @@ def test_reads_the_example():
         accept={"locations": ("Milano", "Milan"), "workplace": ("remote", "hybrid")},
         exclude_title_words=("internship", "stage"),
         analytics_words=("SAP", "Power BI", "IFRS"),
+        positions=("contabile", "accountant"),
+        countries=("IT", "IE"),
     )
 
 
@@ -58,6 +60,10 @@ def test_the_filters_are_optional(tmp_path):
         (VALID + '[accept]\ncities = ["Turin"]\n', "accept: unknown list 'cities'"),
         (VALID + '[accept]\nlocations = "Turin"\n', "accept: 'locations' must be a list"),
         (VALID + "[exclude]\ntitle_words = [1]\n", "exclude: 'title_words' must be a list"),
+        (VALID + "[search]\npositions = 1\n", "search: 'positions' must be a list"),
+        (VALID + '[search]\npositions = ["a"]\n', "a position needs at least one country"),
+        (VALID + '[search]\ncountries = ["IT"]\n', "a country needs at least one position"),
+        (VALID + '[search]\npositions = ["a"]\ncountries = ["Italy"]\n', "country 'Italy', use"),
         (VALID + "[analytics]\nwords = 1\n", "analytics: 'words' must be a list"),
     ],
 )

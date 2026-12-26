@@ -6,6 +6,7 @@ import re
 from dataclasses import dataclass, field
 from pathlib import Path
 
+from jobscreener.searches import COUNTRIES
 from jobscreener.toml_file import read_toml
 
 # First line of the files written by the program.
@@ -38,6 +39,8 @@ class Profile:
     accept: dict[str, tuple[str, ...]] = field(default_factory=dict)
     exclude_title_words: tuple[str, ...] = ()
     analytics_words: tuple[str, ...] = ()
+    positions: tuple[str, ...] = ()
+    countries: tuple[str, ...] = ()
 
 
 def read_profile(path: Path) -> Profile:
@@ -54,6 +57,7 @@ def read_profile(path: Path) -> Profile:
     accept = content.get("accept", {})
     exclude = content.get("exclude", {})
     analytics = content.get("analytics", {})
+    search = content.get("search", {})
     return Profile(
         skills=tuple(
             Skill(skill["name"], skill["weight"], tuple(skill["words"])) for skill in skills
@@ -62,6 +66,8 @@ def read_profile(path: Path) -> Profile:
         accept={ACCEPT_FIELDS[key]: tuple(words) for key, words in accept.items() if words},
         exclude_title_words=tuple(exclude.get("title_words", ())),
         analytics_words=tuple(dict.fromkeys(analytics.get("words", ()))),
+        positions=tuple(dict.fromkeys(search.get("positions", ()))),
+        countries=tuple(dict.fromkeys(search.get("countries", ()))),
     )
 
 
@@ -88,7 +94,7 @@ def write_profile(path: Path, content: dict) -> Path | None:
 
 def profile_problems(content: dict) -> list[str]:
     """Return every problem in the content of a profile file."""
-    known = {"skill", "accept", "exclude", "analytics"}
+    known = {"search", "skill", "accept", "exclude", "analytics"}
     problems = [f"unknown key '{key}'" for key in content if key not in known]
     skills = content.get("skill", [])
     problems += _skill_problems(skills)
@@ -98,26 +104,46 @@ def profile_problems(content: dict) -> list[str]:
     problems += _list_problems("exclude", exclude, ("title_words",))
     analytics = content.get("analytics", {})
     problems += _list_problems("analytics", analytics, ("words",))
+    problems += _search_problems(content.get("search", {}))
     return problems
 
 
 def _to_toml(content: dict) -> str:
-    lines = [HEADER]
+    lines = [HEADER, *_toml_lists("search", content)]
     for skill in content["skill"]:
         lines += ["", "[[skill]]"]
         lines += [f"{key} = {_toml_value(skill[key])}" for key in SKILL_FIELDS]
     for name in ("accept", "exclude", "analytics"):
-        lists = {key: words for key, words in content.get(name, {}).items() if words}
-        if lists:
-            lines += ["", f"[{name}]"]
-            lines += [f"{key} = {_toml_value(words)}" for key, words in lists.items()]
+        lines += _toml_lists(name, content)
     return "\n".join(lines) + "\n"
+
+
+def _toml_lists(name: str, content: dict) -> list[str]:
+    lists = {key: words for key, words in content.get(name, {}).items() if words}
+    lines = [f"{key} = {_toml_value(words)}" for key, words in lists.items()]
+    return ["", f"[{name}]", *lines] if lines else []
 
 
 def _toml_value(value: str | float | list[str]) -> str:
     # Strings, numbers and lists of strings have the same form in JSON and in TOML, except
     # for one control character.
     return json.dumps(value, ensure_ascii=False).replace("\x7f", "\\u007f")
+
+
+def _search_problems(search: object) -> list[str]:
+    problems = _list_problems("search", search, ("positions", "countries"))
+    if problems:
+        return problems
+    positions, countries = search.get("positions"), search.get("countries")
+    unknown = [code for code in countries or () if code not in COUNTRIES]
+    if unknown:
+        codes = ", ".join(COUNTRIES)
+        problems.append(f"search: unknown country '{unknown[0]}', use some of: {codes}")
+    if positions and not countries:
+        problems.append("search: a position needs at least one country")
+    if countries and not positions:
+        problems.append("search: a country needs at least one position")
+    return problems
 
 
 def _skill_problems(skills: object) -> list[str]:
