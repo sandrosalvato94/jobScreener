@@ -4,9 +4,11 @@ from pathlib import Path
 
 from nicegui import app, ui
 
-from jobscreener.app import data_folder
+from jobscreener.app import data_folder, parts
+from jobscreener.app.profile_page import ProfilePage
 from jobscreener.app.settings import Settings, read_settings, system_language, write_settings
-from jobscreener.app.texts import LANGUAGES, text
+from jobscreener.app.texts import LANGUAGES, problem_text, text
+from jobscreener.profiles import active_name
 
 BLUE = "#257de0"  # the same of the charts
 
@@ -19,6 +21,7 @@ class Window:
         self.settings = read_settings(file)
         self.language = self.settings.language if self.settings else system_language()
         self.page = "home"
+        self.unsaved = False  # changes of the page that would be lost by leaving it
         self.first_folder = str(data_folder.default_folder())
 
     @ui.refreshable_method
@@ -31,13 +34,19 @@ class Window:
         else:
             self._main()
 
-    def text(self, key: str, **values: object) -> str:
+    def text(self, key: str, /, **values: object) -> str:
         """Return a text in the language in use."""
         return text(self.language, key, **values)
 
+    def problem(self, problem: object) -> str:
+        """Return a problem, or the reason of an error, in the language in use."""
+        if isinstance(problem, Exception):
+            problem = problem.args[0] if problem.args else ""
+        return problem_text(self.language, problem if isinstance(problem, str) else str(problem))
+
     def _welcome(self) -> None:
         with _card():
-            _title(self.text("welcome"))
+            parts.title(self.text("welcome"))
             ui.label(self.text("welcome_help"))
             choice = self._language_choice()
             field = _FolderField(self, self.first_folder)
@@ -51,7 +60,7 @@ class Window:
 
     def _lost(self) -> None:
         with _card():
-            _title(self.text("lost"))
+            parts.title(self.text("lost"))
             ui.label(self.text("lost_help", folder=self.settings.data)).classes("break-all")
             ui.label(self.text("lost_choice"))
             ui.button(self.text("retry"), on_click=lambda: self.show.refresh()).props("outline")
@@ -63,9 +72,15 @@ class Window:
             )
 
     def _main(self) -> None:
-        pages = {"home": ("home", self._home), "settings": ("settings", self._settings)}
+        pages = {
+            "home": ("home", self._home),
+            "profile": ("person", lambda: ProfilePage(self)),
+            "settings": ("settings", self._settings),
+        }
         with ui.row(wrap=False).classes("w-full min-h-screen gap-0 items-stretch"):
-            with ui.column().classes("w-56 shrink-0 p-4 gap-1 bg-gray-100"):
+            with ui.column().classes(
+                "w-56 shrink-0 p-4 gap-1 bg-gray-100 sticky top-0 h-screen self-start"
+            ):
                 ui.label("jobScreener").classes("text-xl font-bold px-3 pb-4")
                 for page, (icon, _) in pages.items():
                     color = "primary" if page == self.page else "grey-9"
@@ -75,16 +90,25 @@ class Window:
             with ui.column().classes("grow p-8 gap-4 min-w-0"):
                 pages[self.page][1]()
 
-    def _open(self, page: str) -> None:
+    async def _open(self, page: str) -> None:
+        if self.unsaved and not await parts.may_leave(self.text):
+            return
+        self.unsaved = False
         self.page = page
         self.show.refresh()
 
     def _home(self) -> None:
-        _title(self.text("home_ready"))
+        parts.title(self.text("home_ready"))
         ui.label(self.text("home_help", folder=self.settings.data)).classes("break-all")
+        name = active_name(self.settings.folder)
+        if name:
+            ui.label(self.text("home_profile", name=name))
+        else:
+            ui.label(self.text("home_no_profile"))
+            ui.button(self.text("home_profiles"), on_click=lambda: self._open("profile"))
 
     def _settings(self) -> None:
-        _title(self.text("settings"))
+        parts.title(self.text("settings"))
         choice = self._language_choice()
         field = _FolderField(self, self.settings.data)
         ui.label(self.text("change_help")).classes("text-gray-600")
@@ -162,7 +186,3 @@ def show_window(file: Path) -> None:
 
 def _card() -> ui.card:
     return ui.card().classes("w-full max-w-2xl mx-auto mt-12 p-8 gap-4")
-
-
-def _title(title: str) -> None:
-    ui.label(title).classes("text-2xl font-bold")

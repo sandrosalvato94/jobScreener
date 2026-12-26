@@ -6,6 +6,7 @@ import re
 from dataclasses import dataclass, field
 from pathlib import Path
 
+from jobscreener.problems import Problem
 from jobscreener.searches import COUNTRIES
 from jobscreener.toml_file import read_toml
 
@@ -95,7 +96,11 @@ def write_profile(path: Path, content: dict) -> Path | None:
 def profile_problems(content: dict) -> list[str]:
     """Return every problem in the content of a profile file."""
     known = {"search", "skill", "accept", "exclude", "analytics"}
-    problems = [f"unknown key '{key}'" for key in content if key not in known]
+    problems = [
+        Problem("unknown_key", "unknown key '{key}'", key=key)
+        for key in content
+        if key not in known
+    ]
     skills = content.get("skill", [])
     problems += _skill_problems(skills)
     accept = content.get("accept", {})
@@ -137,46 +142,69 @@ def _search_problems(search: object) -> list[str]:
     positions, countries = search.get("positions"), search.get("countries")
     unknown = [code for code in countries or () if code not in COUNTRIES]
     if unknown:
-        codes = ", ".join(COUNTRIES)
-        problems.append(f"search: unknown country '{unknown[0]}', use some of: {codes}")
+        problems.append(
+            Problem(
+                "unknown_country",
+                "search: unknown country '{country}', use some of: {codes}",
+                country=unknown[0],
+                codes=", ".join(COUNTRIES),
+            )
+        )
     if positions and not countries:
-        problems.append("search: a position needs at least one country")
+        text = "search: a position needs at least one country"
+        problems.append(Problem("position_needs_country", text))
     if countries and not positions:
-        problems.append("search: a country needs at least one position")
+        text = "search: a country needs at least one position"
+        problems.append(Problem("country_needs_position", text))
     return problems
 
 
 def _skill_problems(skills: object) -> list[str]:
     if not isinstance(skills, list) or not all(isinstance(skill, dict) for skill in skills):
-        return ["the skills must be written as [[skill]]"]
+        return [Problem("skills_format", "the skills must be written as [[skill]]")]
     if not skills:
-        return ["no skill"]
+        return [Problem("no_skill", "no skill")]
 
     problems = []
     positions = {}
     for position, skill in enumerate(skills, start=1):
-        found = [f"unknown field '{key}'" for key in skill if key not in SKILL_FIELDS]
-        found += [f"missing field '{key}'" for key in SKILL_FIELDS if key not in skill]
+        found = [
+            Problem("unknown_field", "unknown field '{key}'", key=key)
+            for key in skill
+            if key not in SKILL_FIELDS
+        ]
+        found += [
+            Problem("missing_field", "missing field '{key}'", key=key)
+            for key in SKILL_FIELDS
+            if key not in skill
+        ]
         if "name" in skill:
             name = skill["name"]
             if not isinstance(name, str) or not name.strip():
-                found.append("'name' must be a non-empty text")
+                found.append(Problem("name_empty", "'name' must be a non-empty text"))
             elif (first := positions.setdefault(name.casefold(), position)) != position:
-                found.append(f"same name as skill {first}")
+                found.append(Problem("same_name", "same name as skill {first}", first=first))
         if "weight" in skill and not _is_weight(skill["weight"]):
-            found.append("'weight' must be a number greater than 0")
+            found.append(Problem("weight", "'weight' must be a number greater than 0"))
         if "words" in skill and not (skill["words"] and _is_word_list(skill["words"])):
-            found.append("'words' must be a non-empty list of words")
-        problems += [f"skill {position}: {problem}" for problem in found]
+            found.append(Problem("words", "'words' must be a non-empty list of words"))
+        problems += [
+            Problem("in_skill", "skill {position}: {problem}", position=position, problem=problem)
+            for problem in found
+        ]
     return problems
 
 
 def _list_problems(name: str, filters: object, known: object) -> list[str]:
     if not isinstance(filters, dict):
-        return [f"the lists must be written under [{name}]"]
-    problems = [f"{name}: unknown list '{key}'" for key in filters if key not in known]
+        return [Problem("lists_format", "the lists must be written under [{name}]", name=name)]
+    problems = [
+        Problem("unknown_list", "{name}: unknown list '{key}'", name=name, key=key)
+        for key in filters
+        if key not in known
+    ]
     problems += [
-        f"{name}: '{key}' must be a list of words"
+        Problem("list_words", "{name}: '{key}' must be a list of words", name=name, key=key)
         for key, words in filters.items()
         if key in known and not _is_word_list(words)
     ]

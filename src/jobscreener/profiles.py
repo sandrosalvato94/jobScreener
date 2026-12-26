@@ -6,6 +6,8 @@ A directory of the data is a profile when it holds profile.toml.
 import re
 from pathlib import Path
 
+from jobscreener.problems import Problem
+
 ACTIVE_FILE = "active.txt"
 # Windows does not allow them as names of directories.
 _RESERVED = {"con", "prn", "aux", "nul"} | {
@@ -24,14 +26,19 @@ def new_name(data: Path, name: str) -> str:
     """Return the name for a new profile without the spaces around it, or raise a ValueError."""
     name = name.strip()
     if not re.fullmatch(r"[\w -]+", name):
-        raise ValueError("write a name with only letters, digits, spaces, '-' and '_'")
+        text = "write a name with only letters, digits, spaces, '-' and '_'"
+        raise ValueError(Problem("name_chars", text))
     if len(name) > 50:
-        raise ValueError("write a name of at most 50 characters")
+        raise ValueError(Problem("name_long", "write a name of at most 50 characters"))
     if name.casefold() in _RESERVED:
-        raise ValueError(f"{name!r} is a name reserved by Windows")
+        raise ValueError(
+            Problem("name_reserved", "{name!r} is a name reserved by Windows", name=name)
+        )
     existing = _find(data, name)
     if existing:
-        raise ValueError(f"the profile {existing!r} already exists")
+        raise ValueError(
+            Problem("name_exists", "the profile {name!r} already exists", name=existing)
+        )
     return name
 
 

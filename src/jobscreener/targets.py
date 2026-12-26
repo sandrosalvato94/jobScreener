@@ -3,6 +3,7 @@
 from pathlib import Path
 
 from jobscreener.companies import Company, read_companies
+from jobscreener.problems import Problem
 from jobscreener.profile import read_profile
 from jobscreener.searches import Search
 
@@ -24,7 +25,10 @@ def read_targets(directory: Path) -> list[Search | Company]:
         targets += read_companies(directory / "companies.toml")
     if not targets:
         raise ValueError(
-            "nothing to look for: write a position and a country in the profile, "
-            "or the companies to follow in companies.toml"
+            Problem(
+                "nothing_to_look_for",
+                "nothing to look for: write a position and a country in the profile, "
+                "or the companies to follow in companies.toml",
+            )
         )
     return targets
