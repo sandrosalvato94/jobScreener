@@ -49,16 +49,31 @@ def read_postings(
     return list(postings.values()), missing
 
 
+def read_texts(targets: Iterable[Company | Search], directory: Path) -> list[str]:
+    """Return the titles and texts of the last downloads, also of the postings left out."""
+    texts = {}
+    for target in targets:
+        for file in download_files(target, directory)[-1:]:
+            for posting in read_file(file, target, every=True):
+                texts[posting.url] = _text(posting)
+    return list(texts.values())
+
+
+def _text(posting: Posting) -> str:
+    return f"{posting.title}\n{posting.text}"
+
+
 def download_files(company: Company | Search, directory: Path) -> list[Path]:
     """Return the downloads of a company, from the oldest. Their names are the days."""
     files = (directory / company.source / company.board).glob("????-??-??.json")
     return sorted(files, key=lambda file: file.name)
 
 
-def read_file(path: Path, company: Company | Search) -> list[Posting]:
+def read_file(path: Path, company: Company | Search, *, every: bool = False) -> list[Posting]:
     """Convert one downloaded file. An invalid posting is an error, never skipped.
 
-    Of a search, only the postings with the words of the position are returned.
+    Of a search, only the postings with the words of the position are returned, or every one
+    if asked.
     """
     try:
         reply = json.loads(path.read_bytes())
@@ -76,7 +91,8 @@ def read_file(path: Path, company: Company | Search) -> list[Posting]:
             posting = convert(item, company)
         except (ValueError, KeyError, TypeError, AttributeError, OverflowError, OSError) as error:
             raise PostingsError(f"{path}: posting {position} is not valid ({error!r})") from error
-        if isinstance(company, Search) and not company.is_in(f"{posting.title}\n{posting.text}"):
+        is_other = isinstance(company, Search) and not company.is_in(_text(posting))
+        if is_other and not every:
             continue
         if posting.id in postings:
             # Workable repeats a posting for each of its places.

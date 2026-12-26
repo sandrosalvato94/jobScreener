@@ -5,8 +5,11 @@ from pathlib import Path
 
 import ipywidgets as widgets
 
+from jobscreener.postings import PostingsError, read_texts
 from jobscreener.profile import ACCEPT_FIELDS, Profile, Skill, read_profile, write_profile
 from jobscreener.searches import COUNTRIES
+from jobscreener.similar_words import PostingWords, WordCheck
+from jobscreener.targets import read_targets
 
 WEIGHTS = {
     "1 - a small plus": 1,
@@ -55,6 +58,12 @@ ANALYTICS_TITLE = """
 <p>Optional. Words that are not among your skills: the analytics tell how many postings ask
 for them.</p>
 """
+CHECK_TITLE = """
+<h3>Similar words</h3>
+<p>Only the words that you write are found: <i>nurse</i> does not find <i>nurses</i>. After
+the first download, press the button to know which words are never found, and which similar
+words of the postings you could add.</p>
+"""
 _BOX = widgets.Layout(width="230px", height="110px")
 
 
@@ -76,6 +85,10 @@ class ProfileForm:
         self.add_button = widgets.Button(description="Add a skill", icon="plus")
         self.save_button = widgets.Button(description="Save", icon="check", button_style="primary")
         self.status = widgets.HTML()
+        self.check_button = widgets.Button(description="Check my words", icon="search")
+        self.check_button.on_click(lambda _: self.check_words())
+        self.check_results = widgets.VBox()
+        self.suggestions: list[_Suggestion] = []
         self._rows_box = widgets.VBox()
         self.add_button.on_click(lambda _: self.add_skill())
         self.save_button.on_click(lambda _: self.save())
@@ -113,6 +126,10 @@ class ProfileForm:
                 self.exclude,
                 widgets.HTML(ANALYTICS_TITLE),
                 self.analytics,
+                widgets.HTML(CHECK_TITLE),
+                self.check_button,
+                self.check_results,
+                widgets.HTML("<h3>Save</h3>"),
                 self.save_button,
                 self.status,
             ]
@@ -165,6 +182,70 @@ class ProfileForm:
         copy = f" The previous file is in <code>{escape(backup.name)}</code>." if backup else ""
         self.status.value = f"<p><b>Saved</b> in <code>{escape(self.path.name)}</code>.{copy}</p>"
 
+    def check_words(self) -> None:
+        """Show the words never found, and the similar ones that can be added."""
+        self.suggestions = []
+        self._show_check([widgets.HTML("<p>Checking, it can take some seconds...</p>")])
+        try:
+            directory = self.path.parent
+            words = PostingWords(read_texts(read_targets(directory), directory / "postings"))
+        except (ValueError, PostingsError) as error:
+            self._show_check([widgets.HTML(f"<p>Nothing to check yet:</p>{_list(str(error))}")])
+            return
+        if not len(words):
+            text = "<p>There are no postings: save the profile and download them first.</p>"
+            self._show_check([widgets.HTML(text)])
+            return
+
+        lines = self._check_lines(
+            "Positions", self.positions, words.check_positions(_lines(self.positions))
+        )
+        for row in self.rows:
+            name = row.name.value.strip() or "Skill without a name"
+            lines += self._check_lines(name, row.words, words.check_skill(_lines(row.words)))
+        if not lines:
+            lines = [widgets.HTML("<p>Every word is found, and there is nothing to add.</p>")]
+        elif self.suggestions:
+            button = widgets.Button(description="Add the chosen words", icon="plus")
+            button.layout.width = "200px"
+            button.on_click(lambda _: self.add_suggestions())
+            lines.append(button)
+        self._show_check([widgets.HTML(f"<p>{_count(len(words))} checked.</p>"), *lines])
+
+    def add_suggestions(self) -> None:
+        """Add the chosen words to their boxes. The profile must still be saved."""
+        chosen = [item for item in self.suggestions if item.checkbox.value]
+        for item in chosen:
+            item.box.value = "\n".join([*_lines(item.box), item.word])
+        if not chosen:
+            text = "<p>No word was chosen.</p>"
+        else:
+            text = f"<p><b>{len(chosen)} added.</b> Press <b>Save</b> to keep them.</p>"
+            if any(item.box is self.positions for item in chosen):
+                text += "<p>Then download again: there is a new position to search.</p>"
+        self.suggestions = []
+        self._show_check([widgets.HTML(text)])
+
+    def _check_lines(
+        self, title: str, box: widgets.Textarea, checks: list[WordCheck]
+    ) -> list[widgets.Widget]:
+        lines = []
+        for check in checks:
+            word = f"<b>{escape(check.word)}</b>"
+            if check.suggestions:
+                found = f"is in {_count(check.postings)}" if check.postings else "is never found"
+                lines.append(widgets.HTML(f"{word} {found}. Add a similar word?"))
+            elif not check.postings:
+                lines.append(widgets.HTML(f"{word} is never found."))
+            for similar, postings in check.suggestions:
+                item = _Suggestion(similar, postings, box)
+                self.suggestions.append(item)
+                lines.append(item.checkbox)
+        return [widgets.HTML(f"<h4>{escape(title)}</h4>"), *lines] if lines else []
+
+    def _show_check(self, lines: list[widgets.Widget]) -> None:
+        self.check_results.children = lines
+
     def _load(self, profile: Profile) -> None:
         for skill in profile.skills:
             self.add_skill(skill)
@@ -184,6 +265,18 @@ class ProfileForm:
     def _changed(self, _: object = None) -> None:
         # "Saved" must not stay there after a change.
         self.status.value = ""
+
+
+class _Suggestion:
+    def __init__(self, word: str, postings: int, box: widgets.Textarea) -> None:
+        self.word = word
+        self.box = box
+        self.checkbox = widgets.Checkbox(
+            value=False,
+            description=f"{word}: {_count(postings, 'more ')}",
+            indent=False,
+            layout=widgets.Layout(width="500px"),
+        )
 
 
 class _SkillRow:
@@ -228,6 +321,10 @@ def _words_box(label: str, example: str) -> widgets.Textarea:
 
 def _titled(title: str, field: widgets.Widget) -> widgets.VBox:
     return widgets.VBox([widgets.HTML(title), field])
+
+
+def _count(postings: int, adjective: str = "") -> str:
+    return f"{postings} {adjective}posting{'' if postings == 1 else 's'}"
 
 
 def _lines(box: widgets.Textarea) -> list[str]:
