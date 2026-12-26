@@ -46,7 +46,8 @@ def download_postings(
                 _write(path, content)
                 results.append(Result(company, postings=postings))
         except (SourceError, PostingsError) as error:
-            results.append(Result(company, error=str(error)))
+            # The reason itself, which can have a key to translate it.
+            results.append(Result(company, error=error.args[0]))
     return results
 
 

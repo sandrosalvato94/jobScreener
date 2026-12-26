@@ -6,6 +6,7 @@ from nicegui import app, ui
 
 from jobscreener.app import data_folder, parts
 from jobscreener.app.companies_page import CompaniesPage
+from jobscreener.app.download_page import DownloadPage
 from jobscreener.app.profile_page import ProfilePage
 from jobscreener.app.settings import Settings, read_settings, system_language, write_settings
 from jobscreener.app.texts import LANGUAGES, problem_text, text
@@ -23,6 +24,7 @@ class Window:
         self.language = self.settings.language if self.settings else system_language()
         self.page = "home"
         self.unsaved = False  # changes of the page that would be lost by leaving it
+        self.busy: str | None = None  # why the page cannot be left now
         self.first_folder = str(data_folder.default_folder())
 
     @ui.refreshable_method
@@ -79,6 +81,7 @@ class Window:
             "home": ("home", self._home),
             "profile": ("person", lambda: ProfilePage(self)),
             "companies": ("business", lambda: CompaniesPage(self)),
+            "download": ("download", lambda: DownloadPage(self)),
             "settings": ("settings", self._settings),
         }
         with ui.row(wrap=False).classes("w-full min-h-screen gap-0 items-stretch"):
@@ -95,7 +98,10 @@ class Window:
                 pages[self.page][1]()
 
     async def open(self, page: str) -> None:
-        """Show another page, unless the changes not saved must be kept."""
+        """Show another page, unless the present one is busy or its changes must be kept."""
+        if self.busy:
+            ui.notify(self.busy, type="warning")
+            return
         if self.unsaved and not await parts.may_leave(self.text):
             return
         self.unsaved = False

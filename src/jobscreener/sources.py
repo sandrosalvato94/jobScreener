@@ -9,6 +9,8 @@ from urllib.parse import quote
 import requests
 from requests.adapters import HTTPAdapter
 
+from jobscreener.problems import Problem
+
 SOURCES = {
     "ashby": "https://api.ashbyhq.com/posting-api/job-board/{board}?includeCompensation=true",
     "greenhouse": "https://boards-api.greenhouse.io/v1/boards/{board}/jobs?content=true",
@@ -163,12 +165,16 @@ def _request(session: requests.Session, method: str, url: str, **options: object
     try:
         response = session.request(method, url, timeout=TIMEOUT, **options)
     except requests.RequestException as error:
-        raise SourceError(f"no reply ({type(error).__name__})") from error
+        kind = type(error).__name__
+        raise SourceError(Problem("no_reply", "no reply ({kind})", kind=kind)) from error
 
     if response.status_code == 404:
-        raise SourceError("board not found" if method == "GET" else "service not found")
+        if method == "GET":
+            raise SourceError(Problem("board_not_found", "board not found"))
+        raise SourceError(Problem("service_not_found", "service not found"))
     if response.status_code != 200:
-        raise SourceError(f"HTTP status {response.status_code}")
+        status = response.status_code
+        raise SourceError(Problem("http_status", "HTTP status {status}", status=status))
     return response.content
 
 
