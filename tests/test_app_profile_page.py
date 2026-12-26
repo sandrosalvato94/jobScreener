@@ -443,3 +443,8 @@ def test_every_country_has_a_name():
     for code, name in COUNTRIES.items():
         assert text("en", f"country_{code}") == name
         assert text("it", f"country_{code}")
+
+
+def test_only_the_titles_of_the_boxes_replace_the_names_of_the_file():
+    (problem,) = profile_problems({"skill": [{"name": "a", "weight": 1}]})
+    assert problem_text("it", problem) == "Competenza 1: manca il campo «words»"
