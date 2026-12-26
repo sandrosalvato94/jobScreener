@@ -1,0 +1,166 @@
+import json
+from datetime import date
+from pathlib import Path
+
+import pytest
+
+from jobscreener.companies import Company
+from jobscreener.postings import (
+    Posting,
+    PostingsError,
+    Salary,
+    html_to_text,
+    read_file,
+    read_postings,
+    summary,
+)
+
+DATA = Path(__file__).parent / "data"
+ONE = Company("One", "greenhouse", "one")
+TWO = Company("Two", "lever", "two")
+
+
+def save(directory, company, day, content):
+    path = directory / company.source / company.board / f"{day}.json"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(content)
+    return path
+
+
+def change(tmp_path, company, **fields):
+    """Save the fake reply of a source with some fields of the first posting changed."""
+    reply = json.loads((DATA / f"{company.source}.json").read_bytes())
+    item = (reply["jobs"] if company is ONE else reply)[0]
+    for field, value in fields.items():
+        if value is KeyError:
+            del item[field]
+        else:
+            item[field] = value
+    return save(tmp_path, company, "2026-12-26", json.dumps(reply).encode())
+
+
+def test_greenhouse():
+    assert read_file(DATA / "greenhouse.json", ONE) == [
+        Posting(
+            source="greenhouse",
+            board="one",
+            id="1001",
+            company="One",
+            title="Firmware Engineer",
+            url="https://job-boards.greenhouse.io/example-one/jobs/1001",
+            published=date(2026, 12, 1),
+            text="Develop firmware in C & C++.\n- FreeRTOS\n- English",
+            locations=("Turin, Italy",),
+            department="Engineering",
+            language="en",
+        ),
+        Posting(
+            source="greenhouse",
+            board="one",
+            id="1002",
+            company="One",
+            title="Responsabile qualità",
+            url="https://job-boards.greenhouse.io/example-one/jobs/1002",
+            published=date(2026, 12, 2),
+            text="",
+        ),
+    ]
+
+
+def test_lever():
+    first, second = read_file(DATA / "lever.json", TWO)
+    assert first == Posting(
+        source="lever",
+        board="two",
+        id="00000000-0000-0000-0000-000000000001",
+        company="Two",
+        title="Data Analyst",
+        url="https://jobs.lever.co/example-two/00000000-0000-0000-0000-000000000001",
+        published=date(2026, 12, 1),
+        text="Analyze data with Python.\nRequirements\n- SQL\n- Statistics\n"
+        "Plus a yearly bonus.\nHybrid work.",
+        locations=("Rome", "Milan"),
+        department="IT",
+        country="IT",
+        contract="Full Time",
+        workplace="hybrid",
+        salary=Salary(35000, 45000, "EUR", "per-year-salary"),
+    )
+    assert second.locations == ("Turin",)
+    assert second.text == ""
+    assert [second.country, second.contract, second.workplace, second.salary] == [None] * 4
+
+
+@pytest.mark.parametrize(
+    ("html", "text"),
+    [
+        ("", ""),
+        ("plain", "plain"),
+        ("<p>one\n two</p><p>three</p>", "one two\nthree"),
+        ("a<br>b<br/>c", "a\nb\nc"),
+        ("<ul><li><p>one</p></li><li></li></ul>", "one"),
+        ("caf&eacute; &lt;3", "café <3"),
+        ("a\xa0b", "a b"),
+        ("<style>p {}</style>text<script>x()</script>", "text"),
+        ("<b>not closed", "not closed"),
+        ("C < D", "C < D"),
+    ],
+)
+def test_html_to_text(html, text):
+    assert html_to_text(html) == text
+
+
+@pytest.mark.parametrize(
+    ("company", "fields", "message"),
+    [
+        (ONE, {"title": KeyError}, "posting 1 is not valid .*title"),
+        (ONE, {"title": " "}, "'title' is empty"),
+        (ONE, {"id": KeyError}, "posting 1 is not valid .*id"),
+        (ONE, {"first_published": "yesterday"}, "posting 1 is not valid"),
+        (ONE, {"first_published": None}, "'first_published' is empty"),
+        (ONE, {"location": "Turin"}, "posting 1 is not valid"),
+        (TWO, {"createdAt": "yesterday"}, "posting 1 is not valid"),
+        (TWO, {"createdAt": 10**30}, "posting 1 is not valid"),
+        (TWO, {"country": 39}, "posting 1 is not valid"),
+        (TWO, {"hostedUrl": None}, "'hostedUrl' is empty"),
+    ],
+)
+def test_invalid_postings(tmp_path, company, fields, message):
+    path = change(tmp_path, company, **fields)
+    with pytest.raises(PostingsError, match=message) as error:
+        read_file(path, company)
+    assert str(path) in str(error.value)
+
+
+@pytest.mark.parametrize(
+    ("company", "content"),
+    [(TWO, b"{"), (TWO, b'{"jobs": []}'), (ONE, b"[]"), (ONE, b"{}"), (ONE, b'{"jobs": 1}')],
+)
+def test_invalid_files(tmp_path, company, content):
+    path = save(tmp_path, company, "2026-12-26", content)
+    with pytest.raises(PostingsError, match="not a valid download"):
+        read_file(path, company)
+
+
+def test_reads_the_last_download_of_each_company(tmp_path):
+    save(tmp_path, TWO, "2026-12-26", (DATA / "lever.json").read_bytes())
+    save(tmp_path, TWO, "2026-12-25", b"[]")
+    save(tmp_path, TWO, "notes", b"not a download")
+    postings, missing = read_postings([ONE, TWO], tmp_path)
+    assert [posting.title for posting in postings] == ["Data Analyst", "Office Manager"]
+    assert missing == [ONE]
+
+
+def test_summary():
+    assert summary(read_file(DATA / "lever.json", TWO), [ONE]).splitlines() == [
+        "2 postings",
+        "  with text: 1",
+        "  with locations: 2",
+        "  with department: 1",
+        "  with language: 0",
+        "  with country: 1",
+        "  with contract: 1",
+        "  with workplace: 1",
+        "  with salary: 1",
+        "One: never downloaded",
+    ]

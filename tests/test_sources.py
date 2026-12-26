@@ -33,8 +33,8 @@ def reply(monkeypatch, content=b"", status=200):
             2,
             "https://boards-api.greenhouse.io/v1/boards/example/jobs?content=true",
         ),
-        ("lever", "lever.json", 1, "https://api.lever.co/v0/postings/example?mode=json"),
-        ("lever-eu", "lever.json", 1, "https://api.eu.lever.co/v0/postings/example?mode=json"),
+        ("lever", "lever.json", 2, "https://api.lever.co/v0/postings/example?mode=json"),
+        ("lever-eu", "lever.json", 2, "https://api.eu.lever.co/v0/postings/example?mode=json"),
     ],
 )
 def test_returns_the_original_reply(monkeypatch, source, file, count, url):
