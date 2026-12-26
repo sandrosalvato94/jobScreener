@@ -6,17 +6,24 @@ from datetime import date
 
 @dataclass(frozen=True)
 class Salary:
-    """Salary declared by the source, with the period as the source writes it."""
+    """Salary of a posting, with the period as the source writes it.
+
+    The quote is the piece of text where it was read, or None when it comes from a field.
+    """
 
     minimum: float | None
     maximum: float | None
     currency: str | None
     period: str | None
+    quote: str | None = None
 
 
 @dataclass(frozen=True)
 class Posting:
-    """A job posting. None means that the source does not declare the value."""
+    """A job posting. None means that the source does not declare the value.
+
+    Only the salary is read also in the text, when the source has no field for it.
+    """
 
     source: str
     board: str

@@ -4,10 +4,10 @@ from datetime import date
 import pytest
 
 from jobscreener import analytics
-from jobscreener.analytics import Ages, Change
+from jobscreener.analytics import Ages, Change, SalaryRange
 from jobscreener.companies import Company
 from jobscreener.matching import select_postings
-from jobscreener.model import Posting
+from jobscreener.model import Posting, Salary
 from jobscreener.profile import Profile, Skill
 
 ONE = Company("One", "lever", "one")
@@ -20,7 +20,7 @@ PROFILE = Profile(
 DAY = date(2026, 12, 26)
 
 
-def match(title, company="One", locations=(), published=DAY, profile=PROFILE):
+def match(title, company="One", locations=(), published=DAY, salary=None):
     posting = Posting(
         source="lever",
         board="one",
@@ -31,8 +31,9 @@ def match(title, company="One", locations=(), published=DAY, profile=PROFILE):
         published=published,
         text="",
         locations=locations,
+        salary=salary,
     )
-    (result,), _ = select_postings([posting], profile)
+    (result,), _ = select_postings([posting], PROFILE)
     return result
 
 
@@ -83,6 +84,35 @@ def test_ages():
     ]
     assert analytics.ages([], DAY) is None
     assert "nothing to show" in analytics.ages_summary(None)
+
+
+def test_salaries():
+    items = [
+        match("Firmware A", salary=Salary(30000, 40000, "EUR", "YEAR")),
+        match("Firmware B", salary=Salary(50000, None, "EUR", "year", "from 50.000 EUR")),
+        match("Firmware C", salary=Salary(None, 90000, None, "1 YEAR")),
+        match("Firmware D", salary=Salary(20, 30, "EUR", "per-hour-wage")),
+        match("Firmware E"),
+    ]
+    assert analytics.salaries(items) == [
+        SalaryRange("EUR", 2, 1, 40000, 40000),
+        SalaryRange(None, 1, 0, None, 90000),
+    ]
+    assert analytics.salaries_summary(items).splitlines() == [
+        "Yearly salaries, by currency",
+        "  EUR: median 40000 - 40000, 2 postings, 1 read in the text",
+        "  not declared: median ? - 90000, 1 postings, 0 read in the text",
+        "Postings with a salary",
+        "  Firmware A - One",
+        "    30000-40000 EUR, YEAR",
+        "  Firmware B - One",
+        '    from 50000 EUR, year, read in the text: "from 50.000 EUR"',
+        "  Firmware C - One",
+        "    up to 90000 (currency not declared), 1 YEAR",
+        "  Firmware D - One",
+        "    20-30 EUR, per-hour-wage",
+    ]
+    assert analytics.salaries_summary(items[-1:]) == "Salaries\n  nothing to show"
 
 
 def test_table():

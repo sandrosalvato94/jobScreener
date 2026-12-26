@@ -32,8 +32,12 @@ computer.
 
 The notebook `notebooks/postings.ipynb` reads the last download of each company and
 converts the postings of every source to the same fields. Contract, workplace, country,
-salary and the other optional values are filled only when the source declares them: nothing
-is deduced from the text. The notebook shows how many postings have each value.
+salary and the other optional values are filled only when the source declares them.
+
+Only the salary is also read in the text, when the source has no field for it. The rules are
+strict and leave out every doubtful amount: the salary must be yearly, follow a word such as
+"Salary" or "RAL" and be the only one in the text. It is always shown with the piece of text
+where it was read, to check it.
 
 ## Select the postings
 
@@ -56,6 +60,7 @@ filters of the profile, from a minimum score that can be changed at its beginnin
   `[analytics]` in `data/profile.toml`;
 - how many each company and each place has;
 - how old they are;
+- the yearly salaries, by currency and without conversions;
 - which ones were opened and closed between the last two downloads of each company.
 
 The statistics describe only the companies that are followed, not the whole job market. The

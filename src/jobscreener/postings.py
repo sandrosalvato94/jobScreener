@@ -8,6 +8,7 @@ from pathlib import Path
 from jobscreener.companies import Company
 from jobscreener.converters import CONVERTERS
 from jobscreener.model import Posting
+from jobscreener.salaries import salary_from_text
 from jobscreener.sources import posting_list
 
 OPTIONAL_FIELDS = (
@@ -69,6 +70,8 @@ def read_file(path: Path, company: Company) -> list[Posting]:
             first = postings[posting.id]
             places = dict.fromkeys(first.locations + posting.locations)
             posting = replace(first, locations=tuple(places))
+        elif posting.salary is None:
+            posting = replace(posting, salary=salary_from_text(posting.text))
         postings[posting.id] = posting
     return list(postings.values())
 
@@ -81,5 +84,7 @@ def summary(postings: Iterable[Posting], missing: Iterable[Company]) -> str:
         f"  with {field}: {sum(1 for posting in postings if getattr(posting, field))}"
         for field in OPTIONAL_FIELDS
     ]
+    from_text = sum(1 for posting in postings if posting.salary and posting.salary.quote)
+    lines.append(f"  with salary read in the text: {from_text}")
     lines += [f"{company.name}: never downloaded" for company in missing]
     return "\n".join(lines)

@@ -86,6 +86,16 @@ def test_lever():
     assert [second.country, second.contract, second.workplace, second.salary] == [None] * 4
 
 
+def test_the_salary_is_read_in_the_text_only_without_a_field(tmp_path):
+    text = "<p>Salary: 30.000 - 35.000 EUR</p>"
+    (first, second) = read_file(change(tmp_path, TWO, description=text), TWO)
+    assert first.salary == Salary(35000, 45000, "EUR", "per-year-salary")
+    assert second.salary is None
+    (first, _) = read_file(change(tmp_path, TWO, description=text, salaryRange=None), TWO)
+    assert first.salary == Salary(30000, 35000, "EUR", "year", "Salary: 30.000 - 35.000 EUR")
+    assert "with salary read in the text: 1" in summary([first], [])
+
+
 def test_every_source_has_a_converter():
     assert CONVERTERS.keys() == SOURCES.keys()
 
@@ -245,5 +255,6 @@ def test_summary():
         "  with contract: 1",
         "  with workplace: 1",
         "  with salary: 1",
+        "  with salary read in the text: 0",
         "One: never downloaded",
     ]
