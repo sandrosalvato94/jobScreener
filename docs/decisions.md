@@ -38,10 +38,17 @@ followed, not the whole Italian market. The results must say so.
 | D-011 | 2026-12-26 | The companies to follow are in `data/companies.toml`, which is not versioned because the repository is public. `companies.example.toml` documents the format. |
 | D-012 | 2026-12-26 | Every posting is converted to one model with the fields common to the sources and some optional ones. An optional value is filled only when the source declares it, and is never deduced from the text. |
 
+## Selection
+
+| ID    | Date       | Decision |
+|-------|------------|----------|
+| D-013 | 2026-12-26 | The postings are compared with the profile by rules and weights, on the computer. No language model and no external service is used. |
+| D-014 | 2026-12-26 | The score, from 0 to 100, is the part of the total weight of the skills found. Each skill counts once. Values that the source does not declare never reject a posting: they are shown as not declared. |
+| D-015 | 2026-12-26 | The profile is in `data/profile.toml`, which is not versioned. `profile.example.toml` documents the format. |
+
 ## Open
 
 - Companies to follow.
-- Personal profile and selection criteria.
 - Metrics of the market analysis.
 - Architecture of the package.
 - Where the results are stored.

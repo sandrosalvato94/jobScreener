@@ -4,7 +4,7 @@ jobScreener is a project to select job postings that match a personal profile an
 analyze the job market of the companies that are followed.
 
 > **Status:** early development, no release yet. jobScreener downloads the postings and
-> converts them to a common form, but does not select or analyze them yet. The scripts
+> selects those that match a profile, but does not analyze the job market yet. The scripts
 > written in 2022 are in the `archive` branch.
 
 The decisions taken so far are in [docs/decisions.md](docs/decisions.md).
@@ -22,7 +22,8 @@ No registration or key is needed. After the installation described below:
 The original replies are saved in `data/postings/<source>/<board>/<date>.json`. The boards
 show only the open postings, so the history is made of the files downloaded over time.
 
-Git ignores the `data/` directory: the companies and the postings stay on the computer.
+Git ignores the `data/` directory: the companies, the postings and the profile stay on the
+computer.
 
 ## Read the postings
 
@@ -30,6 +31,18 @@ The notebook `notebooks/postings.ipynb` reads the last download of each company 
 converts the postings of every source to the same fields. Contract, workplace, country,
 salary and the other optional values are filled only when the source declares them: nothing
 is deduced from the text. The notebook shows how many postings have each value.
+
+## Select the postings
+
+1. Copy `profile.example.toml` to `data/profile.toml` and write there your skills, each one
+   with a weight and the words to look for, and the filters. The example explains them.
+2. Run the notebook `notebooks/selection.ipynb`. It shows the best postings, with the skills
+   found and missing, and how many postings each filter rejected.
+
+The score, from 0 to 100, is the part of the total weight of the skills found in the title
+and in the text. Only the words written in the profile are found: synonyms and translations
+must be listed. A posting that does not declare a value used by a filter is kept, and the
+value is shown as not declared.
 
 ## Development
 

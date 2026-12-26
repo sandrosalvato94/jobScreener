@@ -1,11 +1,11 @@
 """Read the list of the companies to follow."""
 
 import re
-import tomllib
 from dataclasses import dataclass
 from pathlib import Path
 
 from jobscreener.sources import SOURCES
+from jobscreener.toml_file import read_toml
 
 FIELDS = ("name", "source", "board")
 # The board becomes part of a URL and of a path.
@@ -26,12 +26,7 @@ def read_companies(path: Path) -> list[Company]:
 
     The whole file is checked first: a ValueError lists every problem found.
     """
-    try:
-        # utf-8-sig accepts also the files saved by Windows editors with a BOM.
-        content = tomllib.loads(path.read_text(encoding="utf-8-sig"))
-    except ValueError as error:
-        raise ValueError(f"{path.name}: not a valid TOML file: {error}") from error
-
+    content = read_toml(path)
     problems = [f"unknown key '{key}'" for key in content if key != "company"]
     entries = content.get("company", [])
     if not isinstance(entries, list) or not all(isinstance(entry, dict) for entry in entries):

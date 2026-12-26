@@ -1,0 +1,113 @@
+"""Read the personal profile: the skills to look for and the filters."""
+
+import math
+import re
+from dataclasses import dataclass, field
+from pathlib import Path
+
+from jobscreener.toml_file import read_toml
+
+SKILL_FIELDS = ("name", "weight", "words")
+# Lists of [accept] and the field of the posting that each one filters.
+ACCEPT_FIELDS = {
+    "locations": "locations",
+    "countries": "country",
+    "contracts": "contract",
+    "workplaces": "workplace",
+    "languages": "language",
+}
+
+
+@dataclass(frozen=True)
+class Skill:
+    """A skill, found in a posting when at least one of its words is there."""
+
+    name: str
+    weight: float
+    words: tuple[str, ...]
+
+
+@dataclass(frozen=True)
+class Profile:
+    """What to look for. The keys of accept are the fields of the posting."""
+
+    skills: tuple[Skill, ...]
+    accept: dict[str, tuple[str, ...]] = field(default_factory=dict)
+    exclude_title_words: tuple[str, ...] = ()
+
+
+def read_profile(path: Path) -> Profile:
+    """Read the profile from a TOML file.
+
+    The whole file is checked first: a ValueError lists every problem found.
+    """
+    content = read_toml(path)
+    problems = [
+        f"unknown key '{key}'" for key in content if key not in {"skill", "accept", "exclude"}
+    ]
+    skills = content.get("skill", [])
+    problems += _skill_problems(skills)
+    accept = content.get("accept", {})
+    problems += _filter_problems("accept", accept, ACCEPT_FIELDS)
+    exclude = content.get("exclude", {})
+    problems += _filter_problems("exclude", exclude, ("title_words",))
+    if problems:
+        raise ValueError("\n".join(f"{path.name}: {problem}" for problem in problems))
+
+    return Profile(
+        skills=tuple(
+            Skill(skill["name"], skill["weight"], tuple(skill["words"])) for skill in skills
+        ),
+        # An empty list is the same as no list.
+        accept={ACCEPT_FIELDS[key]: tuple(words) for key, words in accept.items() if words},
+        exclude_title_words=tuple(exclude.get("title_words", ())),
+    )
+
+
+def _skill_problems(skills: object) -> list[str]:
+    if not isinstance(skills, list) or not all(isinstance(skill, dict) for skill in skills):
+        return ["the skills must be written as [[skill]]"]
+    if not skills:
+        return ["no skill"]
+
+    problems = []
+    positions = {}
+    for position, skill in enumerate(skills, start=1):
+        found = [f"unknown field '{key}'" for key in skill if key not in SKILL_FIELDS]
+        found += [f"missing field '{key}'" for key in SKILL_FIELDS if key not in skill]
+        if "name" in skill:
+            name = skill["name"]
+            if not isinstance(name, str) or not name.strip():
+                found.append("'name' must be a non-empty text")
+            elif (first := positions.setdefault(name.casefold(), position)) != position:
+                found.append(f"same name as skill {first}")
+        if "weight" in skill and not _is_weight(skill["weight"]):
+            found.append("'weight' must be a number greater than 0")
+        if "words" in skill and not (skill["words"] and _is_word_list(skill["words"])):
+            found.append("'words' must be a non-empty list of words")
+        problems += [f"skill {position}: {problem}" for problem in found]
+    return problems
+
+
+def _filter_problems(name: str, filters: object, known: object) -> list[str]:
+    if not isinstance(filters, dict):
+        return [f"the filters must be written under [{name}]"]
+    problems = [f"{name}: unknown list '{key}'" for key in filters if key not in known]
+    problems += [
+        f"{name}: '{key}' must be a list of words"
+        for key, words in filters.items()
+        if key in known and not _is_word_list(words)
+    ]
+    return problems
+
+
+def _is_weight(value: object) -> bool:
+    is_number = isinstance(value, int | float) and not isinstance(value, bool)
+    return is_number and math.isfinite(value) and value > 0
+
+
+def _is_word_list(value: object) -> bool:
+    # A word without letters or digits could never be found.
+    return isinstance(value, list) and all(
+        isinstance(word, str) and re.search(r"\w", word) for word in value
+    )
