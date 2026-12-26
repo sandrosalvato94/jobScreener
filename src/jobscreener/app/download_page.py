@@ -103,7 +103,7 @@ class DownloadPage:
 
     def count(self, postings: int) -> str:
         """Return a number of postings in words."""
-        return self.text("postings_one" if postings == 1 else "postings_many", count=postings)
+        return parts.count(self.text, postings)
 
 
 class _TargetRow:
