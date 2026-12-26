@@ -20,6 +20,7 @@ where = ["src"]
 
 [tool.setuptools.package-data]
 jobscreener = ["zones.csv", "fonts/*"]
+"jobscreener.app.texts" = ["*.toml"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
