@@ -3,9 +3,9 @@
 jobScreener is a project to select job postings that match a personal profile and to
 analyze the job market of the companies that are followed.
 
-> **Status:** early development, no release yet. jobScreener downloads the postings, but
-> does not select or analyze them yet. The scripts written in 2022 are in the `archive`
-> branch.
+> **Status:** early development, no release yet. jobScreener downloads the postings and
+> converts them to a common form, but does not select or analyze them yet. The scripts
+> written in 2022 are in the `archive` branch.
 
 The decisions taken so far are in [docs/decisions.md](docs/decisions.md).
 
@@ -23,6 +23,13 @@ The original replies are saved in `data/postings/<source>/<board>/<date>.json`. 
 show only the open postings, so the history is made of the files downloaded over time.
 
 Git ignores the `data/` directory: the companies and the postings stay on the computer.
+
+## Read the postings
+
+The notebook `notebooks/postings.ipynb` reads the last download of each company and
+converts the postings of every source to the same fields. Contract, workplace, country,
+salary and the other optional values are filled only when the source declares them: nothing
+is deduced from the text. The notebook shows how many postings have each value.
 
 ## Development
 
