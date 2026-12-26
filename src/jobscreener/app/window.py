@@ -7,6 +7,7 @@ from nicegui import app, ui
 from jobscreener.app import data_folder, parts
 from jobscreener.app.companies_page import CompaniesPage
 from jobscreener.app.download_page import DownloadPage
+from jobscreener.app.postings_page import PostingsPage
 from jobscreener.app.profile_page import ProfilePage
 from jobscreener.app.settings import Settings, read_settings, system_language, write_settings
 from jobscreener.app.texts import LANGUAGES, problem_text, text
@@ -82,6 +83,7 @@ class Window:
             "profile": ("person", lambda: ProfilePage(self)),
             "companies": ("business", lambda: CompaniesPage(self)),
             "download": ("download", lambda: DownloadPage(self)),
+            "postings": ("work", lambda: PostingsPage(self)),
             "settings": ("settings", self._settings),
         }
         with ui.row(wrap=False).classes("w-full min-h-screen gap-0 items-stretch"):

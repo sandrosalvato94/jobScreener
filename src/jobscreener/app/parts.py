@@ -16,6 +16,11 @@ def section(text: str, help_text: str) -> None:
     ui.label(help_text).classes("text-gray-600")
 
 
+def count(text: Callable[..., str], postings: int) -> str:
+    """Return a number of postings in words."""
+    return text("postings_one" if postings == 1 else "postings_many", count=postings)
+
+
 async def may_leave(text: Callable[..., str]) -> bool:
     """Ask if the changes not saved yet can be lost."""
     with ui.dialog().props("persistent") as dialog, ui.card().classes("p-6 gap-4"):

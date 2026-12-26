@@ -178,14 +178,16 @@ avoided on the development machine.
 ### Desktop app
 
 A desktop app is being written, to use jobScreener without notebooks. For now it asks the
-language and the folder of the data, and has three pages:
+language and the folder of the data, and has four pages:
 
 - the profiles: it creates them, chooses the active one and writes its content, with the check
   of the words, as `notebooks/profile.ipynb` does;
 - the companies to follow of the active profile: it writes `companies.toml`, and reads the
   source and the board of a company in the address of its job board;
 - the download: it downloads the searches and the companies of the active profile one after the
-  other, shows the result of each one and can be stopped between two of them.
+  other, shows the result of each one and can be stopped between two of them;
+- the postings: it shows the best ones for the active profile, as `notebooks/selection.ipynb`
+  does, with the skills found and missing, the link, the text and the reasons of the rejections.
 
 The app and the notebooks can use the same folder. After the installation above, start it with:
 

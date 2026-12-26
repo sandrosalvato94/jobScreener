@@ -1,3 +1,5 @@
+import re
+import sys
 from datetime import date
 
 import pytest
@@ -11,7 +13,7 @@ from jobscreener.matching import (
 )
 from jobscreener.model import Posting, Salary
 from jobscreener.profile import Profile, Skill
-from jobscreener.words import contains
+from jobscreener.words import contains, fold
 
 FIRMWARE = Skill("Firmware", 5, ("firmware", "embedded"))
 C = Skill("C", 3, ("C", "C99"))
@@ -51,6 +53,7 @@ def posting(title="Engineer", text="Some text", day=1, **fields):
 )
 def test_contains(text, word):
     assert contains(text, word)
+    assert contains(text, word, fold(text))
 
 
 @pytest.mark.parametrize(
@@ -68,6 +71,33 @@ def test_contains(text, word):
 )
 def test_does_not_contain(text, word):
     assert not contains(text, word)
+    assert not contains(text, word, fold(text))
+
+
+@pytest.mark.parametrize(
+    ("text", "word"),
+    [
+        ("PYTHON K\u0130T", "kit"),
+        ("f\u0131rmware", "Firmware"),
+        ("\u212aubernetes", "kubernetes"),
+        ("te\u017ft", "TEST"),
+        ("STRASSE", "straße"),
+        ("Qualit\u00c0 totale", "qualità totale"),
+        ("FULL -\n TIME", "full time"),
+    ],
+)
+def test_the_folded_text_gives_the_same_answer(text, word):
+    assert contains(text, word, fold(text)) == contains(text, word)
+
+
+def test_every_character_taken_for_an_ascii_one_is_folded_to_it():
+    # Otherwise a word found by its pattern could be left out before it.
+    letters = re.compile("[a-z0-9]", re.IGNORECASE)
+    others = [chr(code) for code in range(128, sys.maxunicode + 1) if letters.fullmatch(chr(code))]
+    assert others
+    for character in others:
+        assert re.fullmatch(fold(character), character, re.IGNORECASE), hex(ord(character))
+        assert fold(character).isascii()
 
 
 def test_score():

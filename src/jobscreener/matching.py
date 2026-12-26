@@ -6,9 +6,10 @@ from collections.abc import Iterable
 from dataclasses import dataclass
 
 from jobscreener.model import Posting
+from jobscreener.problems import Problem
 from jobscreener.profile import Profile
 from jobscreener.salaries import describe
-from jobscreener.words import contains
+from jobscreener.words import contains, fold
 
 
 @dataclass(frozen=True)
@@ -83,20 +84,25 @@ def rejection_summary(rejections: list[Rejection]) -> str:
 
 def _rejection_reasons(posting: Posting, profile: Profile) -> tuple[str, ...]:
     reasons = [
-        f"'{word}' in the title"
+        Problem("title_word", "'{word}' in the title", word=word)
         for word in profile.exclude_title_words
         if contains(posting.title, word)
     ]
     for field, words in profile.accept.items():
         values = _values(posting, field)
         if values and not any(contains(value, word) for value in values for word in words):
-            reasons.append(f"{field} not accepted")
+            reasons.append(Problem("not_accepted", "{field} not accepted", field=field))
     return tuple(reasons)
 
 
 def _match(posting: Posting, profile: Profile) -> Match:
     text = f"{posting.title}\n{posting.text}"
-    found = [skill for skill in profile.skills if any(contains(text, w) for w in skill.words)]
+    folded = fold(text)  # the words of a profile are many, and most are not in a posting
+    found = [
+        skill
+        for skill in profile.skills
+        if any(contains(text, word, folded) for word in skill.words)
+    ]
     total = sum(skill.weight for skill in profile.skills)
     ratio = sum(skill.weight for skill in found) / total
     # Without the text the score depends only on the title.
