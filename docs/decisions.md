@@ -54,6 +54,7 @@ searches that are chosen, not the whole job market. The results must say so.
 | D-015 | 2026-12-26 | The profile is in `data/profile.toml`, which is not versioned. `profile.example.toml` documents the format. |
 | D-025 | 2026-12-26 | The project is for anyone and for any job, not for one person or one analysis: code, notebooks and examples hold nothing that depends on a profile. |
 | D-026 | 2026-12-26 | The profile is written in a form, in a notebook, made with `ipywidgets`, the third dependency of the package. The TOML file stays the saved format and can still be written by hand. |
+| D-029 | 2026-12-26 | The form checks the words on the downloaded postings, also on those left out by a search: it tells the words never found and suggests the similar ones that would find others. It compares only how they are written, on the computer. Nothing is added without a choice of the user. |
 
 ## Analytics
 
@@ -69,6 +70,5 @@ searches that are chosen, not the whole job market. The results must say so.
 - Companies to follow.
 - Architecture of the package.
 - Where the results are stored.
-- Check of the words of a profile on the downloaded postings.
 - More than one profile in the same installation.
 - Minimum score of the analytics, chosen on a single profile.

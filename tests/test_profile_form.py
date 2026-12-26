@@ -1,3 +1,5 @@
+import json
+
 import pytest
 
 from jobscreener.profile import Profile, Skill, read_profile
@@ -110,3 +112,86 @@ def test_a_file_that_cannot_be_written(path):
     path.parent.write_text("a file in place of the directory", encoding="utf-8")
     form.save()
     assert "Not saved" in form.status.value
+
+
+def shown(form):
+    """Return the texts of the check of the words."""
+    lines = form.check_results.children
+    return [line.value for line in lines if hasattr(line, "value") and line.value is not False]
+
+
+def save_search(path, position, *texts):
+    """Save a download of EURES for a position in Italy."""
+    items = [
+        {
+            "id": str(number),
+            "title": "Posting",
+            "description": text,
+            "creationDate": 0,
+            "locationMap": {},
+        }
+        for number, text in enumerate(texts)
+    ]
+    file = path.parent / f"postings/eures/it-{position}/2026-12-26.json"
+    file.parent.mkdir(parents=True)
+    page = {"numberRecords": len(items), "jvs": items}
+    file.write_text(json.dumps([page]), encoding="utf-8")
+
+
+def test_similar_words_are_added_only_if_chosen(path):
+    form = ProfileForm(path)
+    form.positions.value, form.countries.value = "infermiere", ("IT",)
+    fill(form.rows[0], "<Nursing>", 4, "infermiere\nzzzz")
+    form.save()
+    save_search(path, "infermiere", "un infermiere", "due infermieri", "corsi infermieristici")
+    form.check_button.click()
+    texts = "".join(shown(form))
+    assert "3 postings checked" in texts
+    assert "&lt;Nursing&gt;" in texts
+    assert "<b>zzzz</b> is never found." in texts
+    assert [(item.word, item.checkbox.description) for item in form.suggestions] == [
+        ("infermieri", "infermieri: 1 more posting"),
+        ("infermieristici", "infermieristici: 1 more posting"),
+    ] * 2
+    # One for the positions and one for the skill.
+    form.suggestions[0].checkbox.value = True
+    form.suggestions[3].checkbox.value = True
+    form.check_results.children[-1].click()
+    assert "2 added" in shown(form)[0]
+    assert "download again" in shown(form)[0]
+    assert form.positions.value == "infermiere\ninfermieri"
+    assert form.rows[0].words.value == "infermiere\nzzzz\ninfermieristici"
+    fill(form.rows[0], "Nursing", 4, "infermiere\ninfermieristici")
+    form.check_words()
+    suggestion = form.suggestions[-1]  # the last box is the one of the skill
+    suggestion.checkbox.value = True
+    form.add_suggestions()
+    assert "download again" not in shown(form)[0]
+    # Nothing is saved without pressing the button.
+    assert read_profile(path).positions == ("infermiere",)
+
+
+def test_no_word_chosen(path):
+    form = ProfileForm(path)
+    form.add_suggestions()
+    assert "No word was chosen" in shown(form)[0]
+
+
+def test_every_word_is_found(path):
+    form = ProfileForm(path)
+    form.positions.value, form.countries.value = "infermiere", ("IT",)
+    fill(form.rows[0], "", 4, "infermiere")
+    form.check_words()
+    assert "Nothing to check yet" in shown(form)[0]
+    form.rows[0].name.value = "Nursing"
+    form.save()
+    form.check_words()
+    assert "There are no postings" in shown(form)[0]
+    save_search(path, "infermiere", "un infermiere")
+    form.check_words()
+    assert "1 posting checked" in shown(form)[0]
+    assert "Every word is found" in shown(form)[1]
+    fill(form.rows[0], "Nursing", 4, "zzzz")
+    form.check_words()
+    assert form.suggestions == []
+    assert "never found" in shown(form)[-1]
