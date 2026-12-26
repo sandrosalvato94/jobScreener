@@ -77,6 +77,18 @@ searches that are chosen, not the whole job market. The results must say so.
 | D-033 | 2026-12-26 | In the report, the postings with the same title, company, places and text appear once. The other statistics do not change. |
 | D-034 | 2026-12-26 | The report uses the Lato fonts, under the SIL Open Font License, which are part of the package: they have the letters of every country of EURES and the result is the same on every computer. |
 
+## Desktop app
+
+| ID    | Date       | Decision |
+|-------|------------|----------|
+| D-037 | 2026-12-26 | A desktop app, mainly for Windows, makes the project usable without code and notebooks. Its interface is made with NiceGUI, the fifth dependency of the package, in its own window. PySide6, Flask, Streamlit, Tauri and Electron were compared and left out. |
+| D-038 | 2026-12-26 | The app reaches the users as an installer, `setup.exe`, for a single user and without administrator rights. The executable is made only after every function of the app. |
+| D-039 | 2026-12-26 | The first version of the app has every function of the notebooks, and also manages the companies to follow. |
+| D-040 | 2026-12-26 | The user chooses the folder of the data at the first start. Inside it the structure is the one of D-035. The app remembers the folder and the language in `%LOCALAPPDATA%\jobScreener\settings.json`. A folder that is not there any more is asked again, never created empty in its place. |
+| D-041 | 2026-12-26 | The app is in Italian and in English, chosen by the user. The report follows this choice too: replaces D-032 for its language, once the app writes it. The texts of the postings are not translated. |
+| D-042 | 2026-12-26 | The notebooks are removed when the app covers all their functions, and work until then. The removal will replace D-006 and D-026, and D-005 and D-036 for the notebooks. |
+| D-043 | 2026-12-26 | The app is in the same package, in `src/jobscreener/app/`. It uses the other modules, which never import it: a test checks it. Downloads, calculations and rules stay outside the app. |
+
 ## Deferred
 
 - Comparison of the postings month after month, with a chart of the trend and an automatic

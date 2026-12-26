@@ -175,6 +175,20 @@ Open the notebooks of `notebooks/` with JupyterLab:
 The terminals of JupyterLab are disabled because they start a new executable, which is
 avoided on the development machine.
 
+### Desktop app
+
+A desktop app is being written, to use jobScreener without notebooks. For now it only asks the
+language and the folder of the data, and lets them be changed. After the installation above,
+start it with:
+
+```powershell
+.venv\Scripts\python -m jobscreener.app
+```
+
+On Windows its window needs the Microsoft Edge WebView2 Runtime, which is usually already there.
+The language and the folder are saved in `%LOCALAPPDATA%\jobScreener\settings.json`: delete this
+file to see the first start again.
+
 ## Sources of the data
 
 - Postings found by position: EURES, European Labour Authority.
