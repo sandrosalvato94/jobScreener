@@ -1,0 +1,22 @@
+# Copy this file to data/companies.toml and write there the companies to follow.
+#
+# source: greenhouse, lever or lever-eu (Lever boards hosted in Europe)
+# board:  last part of the address of the job board, for example "example" in
+#         https://job-boards.greenhouse.io/example
+#         https://jobs.lever.co/example
+#         https://jobs.eu.lever.co/example
+
+[[company]]
+name = "Example One"
+source = "greenhouse"
+board = "example-one"
+
+[[company]]
+name = "Example Two"
+source = "lever"
+board = "example-two"
+
+[[company]]
+name = "Example Three"
+source = "lever-eu"
+board = "example-three"

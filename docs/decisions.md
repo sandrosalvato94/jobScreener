@@ -29,10 +29,19 @@ followed, not the whole Italian market. The results must say so.
 | D-006 | 2026-12-25 | The notebooks are standard Jupyter files (`.ipynb`) in `notebooks/`, opened with JupyterLab. Their results are never versioned: the Git filter of nbstripout removes them at every commit, and `scripts/check.py` fails if a notebook still holds them. |
 | D-007 | 2026-12-25 | The Python package is named `jobscreener`. The repository keeps the name `jobScreener`. |
 
+## Data
+
+| ID    | Date       | Decision |
+|-------|------------|----------|
+| D-009 | 2026-12-25 | The original JSON replies of the sources are kept in `data/`, which Git ignores, with one file for each company and day. There is no database for now: it can be built later from the original files. |
+| D-010 | 2026-12-26 | The requests use the `requests` library, the first dependency of the package. |
+| D-011 | 2026-12-26 | The companies to follow are in `data/companies.toml`, which is not versioned because the repository is public. `companies.example.toml` documents the format. |
+
 ## Open
 
 - Companies to follow.
 - Personal profile and selection criteria.
 - Metrics of the market analysis.
 - Architecture of the package.
-- Where the downloaded postings and the results are stored.
+- Where the results are stored.
+- How often the postings are downloaded.
