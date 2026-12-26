@@ -94,6 +94,9 @@ searches that are chosen, not the whole job market. The results must say so.
 | D-047 | 2026-12-26 | A company can be added from the address of its job board: the source and the board are read in it, on the computer and without any request. An address that is not recognized adds nothing. The app does not check on the network that the board exists: the download tells it. |
 | D-048 | 2026-12-26 | The app downloads the searches and the companies one at a time, to show each result as soon as it is there and to stop between two of them. A download that is stopped keeps the files already saved. The page cannot be left during a download. D-019 does not change: the app downloads only on command. |
 | D-049 | 2026-12-26 | The reasons of a failed download that a user can act on have a key (D-044): no reply, board not found, service not found and HTTP status. The others are shown in English. |
+| D-050 | 2026-12-26 | The app shows the postings accepted by the filters from the best, twenty at a time, with a minimum score and a search in the title, the company and the places. These two change only what is shown, never the profile or the score. The reasons of the rejections have a key (D-044). |
+| D-051 | 2026-12-26 | The address of a posting comes from the downloaded files: the app makes a link only of a web address, and opens it outside its window. |
+| D-052 | 2026-12-26 | The app keeps in memory the postings of the last profile read, compared with it, until its profile, its companies or one of its downloads changes: reading thousands of postings takes many seconds. Nothing is saved on the disk. To compare a posting with many words, a word whose letters are not in it is left out before its pattern is tried: the result does not change. |
 
 ## Deferred
 
