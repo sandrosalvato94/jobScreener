@@ -1,20 +1,23 @@
-# Copy this file to data/profile.toml and write there your profile.
+# The notebook notebooks/profile.ipynb writes this file with a form. To write it by hand,
+# copy this example to data/profile.toml: it is the profile of an accountant.
 #
 # Each skill counts once, with its weight, when at least one of its words is in the title or
 # in the text of a posting. The score is the part of the total weight that was found, from
-# 0 to 100. Write the words in every language used by the postings.
+# 0 to 100. Write the words in every language used by the postings, with synonyms and
+# abbreviations.
 #
-# Only whole words are found, in upper or lower case: "C" is not in "C++" or in "CAD".
+# Only whole words are found, in upper or lower case: "account" is not in "accountant", and
+# the programming language "C" is not in "C++".
 
 [[skill]]
-name = "Firmware"
+name = "Accounting"
 weight = 5
-words = ["firmware", "embedded", "sistemi embedded"]
+words = ["accounting", "accountant", "contabilità", "contabile"]
 
 [[skill]]
-name = "C"
+name = "Excel"
 weight = 3
-words = ["C", "C99"]
+words = ["Excel", "spreadsheets", "fogli di calcolo"]
 
 [[skill]]
 name = "English"
@@ -27,14 +30,14 @@ words = ["English", "inglese"]
 # as each source writes them: for example Teamtailor writes "Lomazzo, Lombardia, IT" and
 # FULL_TIME, Ashby writes FullTime.
 [accept]
-locations = ["Torino", "Turin", "Italy", "Italia"]
+locations = ["Milano", "Milan"]
 workplaces = ["remote", "hybrid"]
 
 # A posting with one of these words in the title is rejected.
 [exclude]
-title_words = ["senior manager", "stage"]
+title_words = ["internship", "stage"]
 
 # Words that are not in your profile, to know how many postings ask for them. Avoid the
-# words with other meanings: "CAN" is found in every "you can".
+# words with other meanings: "SAP" is fine, "access" is found in every "access to".
 [analytics]
-words = ["C++", "Linux", "Rust", "CAN bus"]
+words = ["SAP", "Power BI", "IFRS"]

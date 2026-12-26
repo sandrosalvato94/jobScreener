@@ -41,8 +41,9 @@ where it was read, to check it.
 
 ## Select the postings
 
-1. Copy `profile.example.toml` to `data/profile.toml` and write there your skills, each one
-   with a weight and the words to look for, and the filters. The example explains them.
+1. Run the notebook `notebooks/profile.ipynb` and write your profile in its form: the
+   skills, each one with its importance and the words to look for, and the filters. It can be
+   for any job. Run it again to change the profile.
 2. Run the notebook `notebooks/selection.ipynb`. It shows the best postings, with the skills
    found and missing, and how many postings each filter rejected.
 
@@ -69,6 +70,12 @@ each bar appear when the mouse is on it.
 The statistics describe only the companies that are followed, not the whole job market. The
 postings are downloaded only on command: one that opens and closes between two downloads is
 never seen.
+
+## Write the profile by hand
+
+The form saves the profile in `data/profile.toml`, which can also be written by hand:
+`profile.example.toml` explains its format. The form keeps no comments: before it replaces a
+file written by hand, it copies it to `data/profile.backup.toml`.
 
 ## Development
 
