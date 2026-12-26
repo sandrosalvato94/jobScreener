@@ -58,10 +58,10 @@ followed, not the whole Italian market. The results must say so.
 | D-020 | 2026-12-26 | The statistics are computed by the package, and the notebook only shows them. They cover the postings accepted by the filters, from a minimum score that can be changed. |
 | D-021 | 2026-12-26 | They are: skills of the profile, other words chosen by the user, companies, places, age, and postings opened and closed between two downloads. Salary, contract and workplace are left out, because few sources declare them. |
 | D-023 | 2026-12-26 | The statistics include the yearly salaries, by currency and without conversions. Replaces D-021 for the salary only. |
+| D-024 | 2026-12-26 | The charts are interactive and use Plotly, the second dependency of the package. They cover skills, companies, salaries and ages. Places stay in a table, because they overlap: Munich is also in Germany. The button of Plotly that uploads a chart to its cloud is disabled. |
 
 ## Open
 
 - Companies to follow.
 - Architecture of the package.
 - Where the results are stored.
-- Charts.

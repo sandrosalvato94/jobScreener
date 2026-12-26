@@ -63,6 +63,9 @@ filters of the profile, from a minimum score that can be changed at its beginnin
 - the yearly salaries, by currency and without conversions;
 - which ones were opened and closed between the last two downloads of each company.
 
+Skills, companies, salaries and ages also have an interactive chart: the postings behind
+each bar appear when the mouse is on it.
+
 The statistics describe only the companies that are followed, not the whole job market. The
 postings are downloaded only on command: one that opens and closes between two downloads is
 never seen.
