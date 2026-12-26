@@ -1,0 +1,49 @@
+[
+  {
+    "id": "00000000-0000-0000-0000-000000000001",
+    "text": "Data Analyst",
+    "country": "IT",
+    "workplaceType": "hybrid",
+    "categories": {
+      "commitment": "Full Time",
+      "department": "IT",
+      "location": "Rome",
+      "team": "Data",
+      "allLocations": [
+        "Rome",
+        "Milan"
+      ]
+    },
+    "createdAt": 1796083200000,
+    "hostedUrl": "https://jobs.lever.co/example-two/00000000-0000-0000-0000-000000000001",
+    "description": "<div>Analyze data with Python.</div>",
+    "lists": [
+      {
+        "text": "Requirements",
+        "content": "<li>SQL</li><li>Statistics</li>"
+      }
+    ],
+    "salaryDescription": "<div>Plus a yearly bonus.</div>",
+    "additional": "<div>Hybrid work.</div>",
+    "salaryRange": {
+      "min": 35000,
+      "max": 45000,
+      "currency": "EUR",
+      "interval": "per-year-salary"
+    }
+  },
+  {
+    "id": "00000000-0000-0000-0000-000000000002",
+    "text": "Office Manager",
+    "country": null,
+    "workplaceType": "unspecified",
+    "categories": {
+      "location": "Turin"
+    },
+    "createdAt": 1796169600000,
+    "description": "",
+    "lists": [],
+    "additional": "",
+    "hostedUrl": "https://jobs.lever.co/example-two/00000000-0000-0000-0000-000000000002"
+  }
+]

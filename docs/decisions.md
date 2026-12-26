@@ -10,22 +10,82 @@ explicitly replaces it.
 | D-001 | 2026-12-25 | The project has two purposes: selecting the postings that match a personal profile, and analyzing the job market. |
 | D-002 | 2026-12-25 | The project restarts from scratch in the same repository, with a new history: `main` and `develop` start from a new initial commit. |
 | D-003 | 2026-12-25 | The files of 2022 are kept in the `archive` branch, in a single commit without the browser driver log, which held personal data. The previous history is no longer in any branch. |
+| D-008 | 2026-12-25 | The code is released under the MIT license. |
 
 ## Sources
 
 | ID    | Date       | Decision |
 |-------|------------|----------|
 | D-004 | 2026-12-25 | Postings come only from the public job boards of the companies, on Greenhouse and Lever. The Adzuna API is not used, because it requires a registration. |
+| D-016 | 2026-12-26 | The sources are Ashby, Greenhouse, Lever, Rippling, Teamtailor and Workable. Replaces D-004 for the list of the sources: they are still only public job boards of the companies. |
+| D-017 | 2026-12-26 | Indeed, LinkedIn and Glassdoor are not read, because the terms that could be checked forbid automated access. Their postings are not imported by hand either. |
+| D-027 | 2026-12-26 | Postings are also searched by position on EURES, the European network of the employment services, for any job and without choosing companies. Completes D-016. Its service is not documented: the requests are few, slow and only on command, and EURES is named as the source. |
+| D-028 | 2026-12-26 | Of a search, the postings without all the words of the position are left out, because EURES returns many that have nothing to do with it. Their number is shown. |
+| D-030 | 2026-12-26 | Oracle Recruiting is a source too, for the portals of the companies that use it. Completes D-016. Its service is not documented and needs a request for each posting: as for Rippling (D-018), the file is a list with the original replies. |
 
-As a consequence of D-004, the market analysis describes only the companies that are
-followed, not the whole Italian market. The results must say so.
+As a consequence of D-016, D-027 and D-030, the analysis describes only the companies and the
+searches that are chosen, not the whole job market. The results must say so.
+
+## Notebooks and package
+
+| ID    | Date       | Decision |
+|-------|------------|----------|
+| D-005 | 2026-12-25 | The results are explored in notebooks. Downloads, calculations and rules stay in the Python package, which the notebooks only call. |
+| D-006 | 2026-12-25 | The notebooks are standard Jupyter files (`.ipynb`) in `notebooks/`, opened with JupyterLab. Their results are never versioned: the Git filter of nbstripout removes them at every commit, and `scripts/check.py` fails if a notebook still holds them. |
+| D-007 | 2026-12-25 | The Python package is named `jobscreener`. The repository keeps the name `jobScreener`. |
+
+## Data
+
+| ID    | Date       | Decision |
+|-------|------------|----------|
+| D-009 | 2026-12-25 | The original JSON replies of the sources are kept in `data/`, which Git ignores, with one file for each company and day. There is no database for now: it can be built later from the original files. |
+| D-010 | 2026-12-26 | The requests use the `requests` library, the first dependency of the package. |
+| D-011 | 2026-12-26 | The companies to follow are in `data/companies.toml`, which is not versioned because the repository is public. `companies.example.toml` documents the format. |
+| D-018 | 2026-12-26 | Rippling needs a request for each posting: its file is a list with the original replies of the postings of a board. Completes D-009. |
+| D-019 | 2026-12-26 | The postings are downloaded only on command, never on a schedule. |
+| D-012 | 2026-12-26 | Every posting is converted to one model with the fields common to the sources and some optional ones. An optional value is filled only when the source declares it, and is never deduced from the text. |
+| D-022 | 2026-12-26 | The yearly salary is read also in the text, when the source has no field for it. The rules are strict: in doubt nothing is recorded. The piece of text is kept and shown. Replaces D-012 for the salary only. |
+| D-035 | 2026-12-26 | The same installation can hold more than one profile. Each one has its own directory `data/<name>/`, with `profile.toml`, `companies.toml`, `postings/` and `reports/`. The profiles share nothing: sharing the postings was compared and left out, so two equal searches are downloaded twice. Replaces the paths of D-009, D-011 and D-015. |
+| D-036 | 2026-12-26 | One profile is active, chosen once in `notebooks/profile.ipynb` and written in `data/active.txt`. The other notebooks use it and show its name. A variable in each notebook was left out, because the names of the profiles could reach the public repository. Profiles are deleted only by hand, with their directory. |
+
+## Selection
+
+| ID    | Date       | Decision |
+|-------|------------|----------|
+| D-013 | 2026-12-26 | The postings are compared with the profile by rules and weights, on the computer. No language model and no external service is used. |
+| D-014 | 2026-12-26 | The score, from 0 to 100, is the part of the total weight of the skills found. Each skill counts once. Values that the source does not declare never reject a posting: they are shown as not declared. |
+| D-015 | 2026-12-26 | The profile is in `data/profile.toml`, which is not versioned. `profile.example.toml` documents the format. |
+| D-025 | 2026-12-26 | The project is for anyone and for any job, not for one person or one analysis: code, notebooks and examples hold nothing that depends on a profile. |
+| D-026 | 2026-12-26 | The profile is written in a form, in a notebook, made with `ipywidgets`, the third dependency of the package. The TOML file stays the saved format and can still be written by hand. |
+| D-029 | 2026-12-26 | The form checks the words on the downloaded postings, also on those left out by a search: it tells the words never found and suggests the similar ones that would find others. It compares only how they are written, on the computer. Nothing is added without a choice of the user. |
+
+## Analytics
+
+| ID    | Date       | Decision |
+|-------|------------|----------|
+| D-020 | 2026-12-26 | The statistics are computed by the package, and the notebook only shows them. They cover the postings accepted by the filters, from a minimum score that can be changed. |
+| D-021 | 2026-12-26 | They are: skills of the profile, other words chosen by the user, companies, places, age, and postings opened and closed between two downloads. Salary, contract and workplace are left out, because few sources declare them. |
+| D-023 | 2026-12-26 | The statistics include the yearly salaries, by currency and without conversions. Replaces D-021 for the salary only. |
+| D-024 | 2026-12-26 | The charts are interactive and use Plotly, the second dependency of the package. They cover skills, companies, salaries and ages. Places stay in a table, because they overlap: Munich is also in Germany. The button of Plotly that uploads a chart to its cloud is disabled. |
+
+## Report
+
+| ID    | Date       | Decision |
+|-------|------------|----------|
+| D-031 | 2026-12-26 | The report is a PDF made with ReportLab, the fourth dependency of the package. LaTeX was compared on the same report and left out, because everyone would have to install it. |
+| D-032 | 2026-12-26 | The report is a landscape brochure in Italian, to be pleasant to look at: full colors, large numbers, charts and little text. The five best postings have a page and their whole text at the end, the others a card. The postings with a score of zero are only counted. |
+| D-033 | 2026-12-26 | In the report, the postings with the same title, company, places and text appear once. The other statistics do not change. |
+| D-034 | 2026-12-26 | The report uses the Lato fonts, under the SIL Open Font License, which are part of the package: they have the letters of every country of EURES and the result is the same on every computer. |
+
+## Deferred
+
+- Comparison of the postings month after month, with a chart of the trend and an automatic
+  monthly download on GitHub. It needs a decision that replaces D-019, and a private place
+  for the profile and the postings, because the repository is public.
 
 ## Open
 
 - Companies to follow.
-- Personal profile and selection criteria.
-- Metrics of the market analysis.
-- Architecture and package structure.
-- Where the downloaded postings and the results are stored.
-- Form of the results and user interface.
-- License.
+- Architecture of the package.
+- Where the results are stored.
+- Minimum score of the analytics, chosen on a single profile.

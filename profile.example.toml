@@ -1,0 +1,50 @@
+# The notebook notebooks/profile.ipynb writes this file with a form. To write it by hand,
+# copy this example to data/<name>/profile.toml: it is the profile of an accountant.
+#
+# Each skill counts once, with its weight, when at least one of its words is in the title or
+# in the text of a posting. The score is the part of the total weight that was found, from
+# 0 to 100. Write the words in every language used by the postings, with synonyms and
+# abbreviations.
+#
+# Only whole words are found, in upper or lower case: "account" is not in "accountant", and
+# the programming language "C" is not in "C++".
+
+# Positions to search on EURES, the European network of the employment services, without
+# choosing any company. Every position is searched in every country, among the postings
+# that have all its words. The countries are written with their codes: Greece is EL.
+[search]
+positions = ["contabile", "accountant"]
+countries = ["IT", "IE"]
+
+[[skill]]
+name = "Accounting"
+weight = 5
+words = ["accounting", "accountant", "contabilità", "contabile"]
+
+[[skill]]
+name = "Excel"
+weight = 3
+words = ["Excel", "spreadsheets", "fogli di calcolo"]
+
+[[skill]]
+name = "English"
+weight = 1
+words = ["English", "inglese"]
+
+# A posting must match at least one word of each list written here. The lists are all
+# optional: locations, countries, contracts, workplaces, languages. A posting that does not
+# declare the value is kept, and the value is shown as not declared. The values are compared
+# as each source writes them: for example Teamtailor writes "Lomazzo, Lombardia, IT" and
+# FULL_TIME, Ashby writes FullTime.
+[accept]
+locations = ["Milano", "Milan"]
+workplaces = ["remote", "hybrid"]
+
+# A posting with one of these words in the title is rejected.
+[exclude]
+title_words = ["internship", "stage"]
+
+# Words that are not in your profile, to know how many postings ask for them. Avoid the
+# words with other meanings: "SAP" is fine, "access" is found in every "access to".
+[analytics]
+words = ["SAP", "Power BI", "IFRS"]

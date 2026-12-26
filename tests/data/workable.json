@@ -1,0 +1,57 @@
+{
+  "name": "Example",
+  "description": null,
+  "jobs": [
+    {
+      "shortcode": "AAAA000001",
+      "title": "Firmware Engineer",
+      "url": "https://apply.workable.com/j/AAAA000001",
+      "published_on": "2026-12-01",
+      "employment_type": "Full-time",
+      "telecommuting": false,
+      "department": "R&D",
+      "description": "<p>Develop firmware.</p><ul><li>C</li></ul>",
+      "city": "Padua",
+      "locations": [
+        {
+          "country": "Italy",
+          "countryCode": "IT",
+          "city": "Padua",
+          "region": "Veneto",
+          "hidden": false
+        }
+      ]
+    },
+    {
+      "shortcode": "AAAA000001",
+      "title": "Firmware Engineer",
+      "url": "https://apply.workable.com/j/AAAA000001",
+      "published_on": "2026-12-01",
+      "employment_type": "Full-time",
+      "telecommuting": false,
+      "department": "R&D",
+      "description": "<p>Develop firmware.</p><ul><li>C</li></ul>",
+      "city": "Verona",
+      "locations": [
+        {
+          "country": "Italy",
+          "countryCode": "IT",
+          "city": "Verona",
+          "region": "Veneto",
+          "hidden": false
+        }
+      ]
+    },
+    {
+      "shortcode": "AAAA000002",
+      "title": "Buyer",
+      "url": "https://apply.workable.com/j/AAAA000002",
+      "published_on": "2026-12-02",
+      "employment_type": "",
+      "telecommuting": true,
+      "department": null,
+      "description": "",
+      "locations": []
+    }
+  ]
+}
