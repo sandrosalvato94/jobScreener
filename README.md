@@ -19,7 +19,7 @@ The postings come from two kinds of sources. No registration or key is needed.
   depends on the country: Germany and France have many, Italy few and mostly from agencies.
 - **Companies to follow.** Optional. Copy `companies.example.toml` to `data/companies.toml`
   and write there the companies. They must have a public job board on Ashby, Greenhouse,
-  Lever, Rippling, Teamtailor or Workable.
+  Lever, Oracle Recruiting, Rippling, Teamtailor or Workable.
 
 After the installation described below and the profile, run the notebook
 `notebooks/download.ipynb`. It prints how many postings each search and company has and
@@ -29,7 +29,9 @@ A search reads at most the best 100 results, slowly, not to burden the service. 
 do with the position: those without all its words are left out, and their number is printed.
 Its search service is the one used by its site and is not documented, so it could change.
 
-Rippling is slower than the others, because it needs a request for each posting.
+Oracle and Rippling are slower than the others, because they need a request for each posting.
+The service of Oracle is the one used by the portals of the companies and is not documented, so
+it could change.
 
 The original replies are saved in `data/postings/<source>/<board>/<date>.json`. The boards
 show only the open postings, so the history is made of the files downloaded over time.
