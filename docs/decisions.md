@@ -41,6 +41,7 @@ followed, not the whole Italian market. The results must say so.
 | D-018 | 2026-12-26 | Rippling needs a request for each posting: its file is a list with the original replies of the postings of a board. Completes D-009. |
 | D-019 | 2026-12-26 | The postings are downloaded only on command, never on a schedule. |
 | D-012 | 2026-12-26 | Every posting is converted to one model with the fields common to the sources and some optional ones. An optional value is filled only when the source declares it, and is never deduced from the text. |
+| D-022 | 2026-12-26 | The yearly salary is read also in the text, when the source has no field for it. The rules are strict: in doubt nothing is recorded. The piece of text is kept and shown. Replaces D-012 for the salary only. |
 
 ## Selection
 
@@ -56,6 +57,7 @@ followed, not the whole Italian market. The results must say so.
 |-------|------------|----------|
 | D-020 | 2026-12-26 | The statistics are computed by the package, and the notebook only shows them. They cover the postings accepted by the filters, from a minimum score that can be changed. |
 | D-021 | 2026-12-26 | They are: skills of the profile, other words chosen by the user, companies, places, age, and postings opened and closed between two downloads. Salary, contract and workplace are left out, because few sources declare them. |
+| D-023 | 2026-12-26 | The statistics include the yearly salaries, by currency and without conversions. Replaces D-021 for the salary only. |
 
 ## Open
 
