@@ -33,6 +33,19 @@ def reply(monkeypatch, content=b"", status=200):
             2,
             "https://boards-api.greenhouse.io/v1/boards/example/jobs?content=true",
         ),
+        (
+            "ashby",
+            "ashby.json",
+            2,
+            "https://api.ashbyhq.com/posting-api/job-board/example?includeCompensation=true",
+        ),
+        (
+            "workable",
+            "workable.json",
+            2,
+            "https://apply.workable.com/api/v1/widget/accounts/example?details=true",
+        ),
+        ("teamtailor", "teamtailor.json", 2, "https://example.teamtailor.com/jobs.json"),
         ("lever", "lever.json", 2, "https://api.lever.co/v0/postings/example?mode=json"),
         ("lever-eu", "lever.json", 2, "https://api.eu.lever.co/v0/postings/example?mode=json"),
     ],
@@ -60,6 +73,9 @@ def test_a_board_without_postings_is_valid(monkeypatch):
         ("lever", b'{"ok": true}', 200, "no list of postings"),
         ("greenhouse", b"[]", 200, "no list of postings"),
         ("greenhouse", b'{"jobs": null}', 200, "no list of postings"),
+        ("teamtailor", b'{"items": [], "next_url": "x"}', 200, "more pages"),
+        ("rippling", b"[1]", 200, "a posting has no identifier"),
+        ("rippling", b"[{}]", 200, "a posting has no identifier"),
     ],
 )
 def test_invalid_replies(monkeypatch, source, content, status, message):
@@ -75,6 +91,40 @@ def test_no_reply(monkeypatch):
     monkeypatch.setattr(requests.Session, "get", get)
     with pytest.raises(SourceError, match=r"no reply \(Timeout\)"):
         fetch_postings("lever", "example")
+
+
+def rippling(monkeypatch, replies):
+    """Replace the network with the replies of a Rippling board, by the end of the URL."""
+
+    def get(self, url, timeout):
+        response = requests.Response()
+        content = replies.get(url.rpartition("/")[2])
+        response.status_code = 404 if content is None else 200
+        response._content = content or b""
+        return response
+
+    monkeypatch.setattr(requests.Session, "get", get)
+
+
+def test_rippling_asks_each_posting_once(monkeypatch):
+    # The board has an entry for each place of a posting.
+    entries = b'[{"uuid": "a"}, {"uuid": "b/c"}, {"uuid": "a"}]'
+    rippling(monkeypatch, {"jobs": entries, "a": b'{"n":  1}', "b%2Fc": b'{"n": 2}'})
+    assert fetch_postings("rippling", "example") == (b'[{"n":  1},\n{"n": 2}]', 2)
+
+
+def test_rippling_without_postings(monkeypatch):
+    rippling(monkeypatch, {"jobs": b"[]"})
+    assert fetch_postings("rippling", "example") == (b"[]", 0)
+
+
+def test_rippling_errors(monkeypatch):
+    rippling(monkeypatch, {})
+    with pytest.raises(SourceError, match="^board not found$"):
+        fetch_postings("rippling", "example")
+    rippling(monkeypatch, {"jobs": b'[{"uuid": "a"}]'})
+    with pytest.raises(SourceError, match="^posting a: not found$"):
+        fetch_postings("rippling", "example")
 
 
 def test_certificates_are_verified():

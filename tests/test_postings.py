@@ -5,15 +5,10 @@ from pathlib import Path
 import pytest
 
 from jobscreener.companies import Company
-from jobscreener.postings import (
-    Posting,
-    PostingsError,
-    Salary,
-    html_to_text,
-    read_file,
-    read_postings,
-    summary,
-)
+from jobscreener.converters import CONVERTERS, html_to_text
+from jobscreener.model import Posting, Salary
+from jobscreener.postings import PostingsError, read_file, read_postings, summary
+from jobscreener.sources import SOURCES
 
 DATA = Path(__file__).parent / "data"
 ONE = Company("One", "greenhouse", "one")
@@ -89,6 +84,94 @@ def test_lever():
     assert second.locations == ("Turin",)
     assert second.text == ""
     assert [second.country, second.contract, second.workplace, second.salary] == [None] * 4
+
+
+def test_every_source_has_a_converter():
+    assert CONVERTERS.keys() == SOURCES.keys()
+
+
+def read_example(source):
+    return read_file(DATA / f"{source}.json", Company("Example", source, "example"))
+
+
+def test_ashby():
+    first, second = read_example("ashby")
+    assert first == Posting(
+        source="ashby",
+        board="example",
+        id="00000000-0000-0000-0000-00000000000a",
+        company="Example",
+        title="Embedded Engineer",
+        url="https://jobs.ashbyhq.com/example/a",
+        published=date(2026, 12, 3),
+        text="Write drivers.",
+        locations=("Florence", "Italy (remote)"),
+        department="Hardware",
+        country="Italy",
+        contract="FullTime",
+        workplace="Hybrid",
+        salary=Salary(50000, 60000, "EUR", "1 YEAR"),
+    )
+    assert (second.text, second.locations, second.salary) == ("", (), None)
+
+
+def test_rippling():
+    first, second = read_example("rippling")
+    assert first == Posting(
+        source="rippling",
+        board="example",
+        id="00000000-0000-0000-0000-00000000000e",
+        company="Example",
+        title="Firmware Engineer (Italy)",
+        url="https://ats.rippling.com/example/jobs/e",
+        published=date(2026, 12, 7),
+        text="FreeRTOS and C.\nAbout us.",
+        locations=("Calderara Di Reno, Italy", "Parma, Italy"),
+        department="R&D",
+        contract="Full-Time",
+    )
+    assert (second.text, second.department, second.contract) == ("", None, None)
+
+
+def test_teamtailor():
+    first, second = read_example("teamtailor")
+    assert first == Posting(
+        source="teamtailor",
+        board="example",
+        id="00000000-0000-0000-0000-00000000000c",
+        company="Example",
+        title="RF Engineer",
+        url="https://example.teamtailor.com/jobs/1",
+        published=date(2026, 12, 5),
+        text="Design antennas.",
+        locations=("Lomazzo, Lombardia, IT", "Porto, PT"),
+        country="IT",
+        contract="FULL_TIME",
+        workplace="remote",
+        salary=Salary(40000, 50000, "EUR", "YEAR"),
+    )
+    assert (second.locations, second.country, second.workplace) == ((), None, None)
+    assert second.salary == Salary(2700, 2700, None, "MONTH")
+
+
+def test_workable_joins_the_places_of_a_posting():
+    first, second = read_example("workable")
+    assert first == Posting(
+        source="workable",
+        board="example",
+        id="AAAA000001",
+        company="Example",
+        title="Firmware Engineer",
+        url="https://apply.workable.com/j/AAAA000001",
+        published=date(2026, 12, 1),
+        text="Develop firmware.\n- C",
+        locations=("Padua, Veneto, Italy", "Verona, Veneto, Italy"),
+        department="R&D",
+        country="IT",
+        contract="Full-time",
+    )
+    assert (second.locations, second.country, second.contract) == ((), None, None)
+    assert second.workplace == "remote"
 
 
 @pytest.mark.parametrize(

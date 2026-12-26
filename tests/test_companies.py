@@ -44,7 +44,10 @@ def test_the_same_board_name_can_be_on_two_sources(tmp_path):
         (VALID + 'city = "Turin"\n', "company 1: unknown field 'city'"),
         (VALID.replace('"One"', '" "'), "'name' must be a non-empty text"),
         (VALID.replace('"one"', "1"), "'board' must be a non-empty text"),
-        (VALID.replace('"lever"', '"indeed"'), "unknown source 'indeed', use one of: greenhouse"),
+        (
+            VALID.replace('"lever"', '"indeed"'),
+            "unknown source 'indeed', use one of: ashby, greenhouse",
+        ),
         (VALID.replace('"one"', '"../one"'), "invalid board '../one'"),
         (VALID.replace('"one"', '"one?x=1"'), "invalid board"),
         (VALID + VALID.replace('"one"', '"ONE"'), "company 2: same board as company 1"),
