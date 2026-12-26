@@ -36,13 +36,18 @@ def read_postings(
     postings = []
     missing = []
     for company in companies:
-        files = (directory / company.source / company.board).glob("????-??-??.json")
-        last = max(files, key=lambda file: file.name, default=None)
-        if last is None:
-            missing.append(company)
+        files = download_files(company, directory)
+        if files:
+            postings += read_file(files[-1], company)
         else:
-            postings += read_file(last, company)
+            missing.append(company)
     return postings, missing
+
+
+def download_files(company: Company, directory: Path) -> list[Path]:
+    """Return the downloads of a company, from the oldest. Their names are the days."""
+    files = (directory / company.source / company.board).glob("????-??-??.json")
+    return sorted(files, key=lambda file: file.name)
 
 
 def read_file(path: Path, company: Company) -> list[Posting]:

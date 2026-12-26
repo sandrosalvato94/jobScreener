@@ -33,3 +33,8 @@ workplaces = ["remote", "hybrid"]
 # A posting with one of these words in the title is rejected.
 [exclude]
 title_words = ["senior manager", "stage"]
+
+# Words that are not in your profile, to know how many postings ask for them. Avoid the
+# words with other meanings: "CAN" is found in every "you can".
+[analytics]
+words = ["C++", "Linux", "Rust", "CAN bus"]
