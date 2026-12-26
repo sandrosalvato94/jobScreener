@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"
 license-files = ["LICENSE"]
-dependencies = ["plotly>=7", "requests>=2.32"]
+dependencies = ["ipywidgets>=8.1", "plotly>=7", "requests>=2.32"]
 
 [project.urls]
 Repository = "https://github.com/sandrosalvato94/jobScreener"

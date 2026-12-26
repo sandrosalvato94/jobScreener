@@ -17,16 +17,13 @@ def write(tmp_path, text):
 def test_reads_the_example():
     assert read_profile(EXAMPLE) == Profile(
         skills=(
-            Skill("Firmware", 5, ("firmware", "embedded", "sistemi embedded")),
-            Skill("C", 3, ("C", "C99")),
+            Skill("Accounting", 5, ("accounting", "accountant", "contabilità", "contabile")),
+            Skill("Excel", 3, ("Excel", "spreadsheets", "fogli di calcolo")),
             Skill("English", 1, ("English", "inglese")),
         ),
-        accept={
-            "locations": ("Torino", "Turin", "Italy", "Italia"),
-            "workplace": ("remote", "hybrid"),
-        },
-        exclude_title_words=("senior manager", "stage"),
-        analytics_words=("C++", "Linux", "Rust", "CAN bus"),
+        accept={"locations": ("Milano", "Milan"), "workplace": ("remote", "hybrid")},
+        exclude_title_words=("internship", "stage"),
+        analytics_words=("SAP", "Power BI", "IFRS"),
     )
 
 

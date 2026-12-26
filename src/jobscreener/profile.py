@@ -1,5 +1,6 @@
-"""Read the personal profile: the skills to look for and the filters."""
+"""Read and write the personal profile: the skills to look for and the filters."""
 
+import json
 import math
 import re
 from dataclasses import dataclass, field
@@ -7,6 +8,8 @@ from pathlib import Path
 
 from jobscreener.toml_file import read_toml
 
+# First line of the files written by the program.
+HEADER = "# Written by the profile form: comments added here are lost when it saves again."
 SKILL_FIELDS = ("name", "weight", "words")
 # Lists of [accept] and the field of the posting that each one filters.
 ACCEPT_FIELDS = {
@@ -43,6 +46,48 @@ def read_profile(path: Path) -> Profile:
     The whole file is checked first: a ValueError lists every problem found.
     """
     content = read_toml(path)
+    problems = profile_problems(content)
+    if problems:
+        raise ValueError("\n".join(f"{path.name}: {problem}" for problem in problems))
+
+    skills = content["skill"]
+    accept = content.get("accept", {})
+    exclude = content.get("exclude", {})
+    analytics = content.get("analytics", {})
+    return Profile(
+        skills=tuple(
+            Skill(skill["name"], skill["weight"], tuple(skill["words"])) for skill in skills
+        ),
+        # An empty list is the same as no list.
+        accept={ACCEPT_FIELDS[key]: tuple(words) for key, words in accept.items() if words},
+        exclude_title_words=tuple(exclude.get("title_words", ())),
+        analytics_words=tuple(dict.fromkeys(analytics.get("words", ()))),
+    )
+
+
+def write_profile(path: Path, content: dict) -> Path | None:
+    """Write a profile, given as the content of its TOML file.
+
+    A ValueError lists every problem found, and then nothing is written. A file written by
+    hand can have comments: it is copied first, and the path of the copy is returned.
+    """
+    problems = profile_problems(content)
+    if problems:
+        raise ValueError("\n".join(problems))
+
+    backup = None
+    if path.exists() and not path.read_bytes().startswith(HEADER.encode()):
+        backup = path.with_name(f"{path.stem}.backup{path.suffix}")
+        backup.write_bytes(path.read_bytes())
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = path.with_suffix(".tmp")
+    temporary.write_text(_to_toml(content), encoding="utf-8", newline="\n")
+    temporary.replace(path)
+    return backup
+
+
+def profile_problems(content: dict) -> list[str]:
+    """Return every problem in the content of a profile file."""
     known = {"skill", "accept", "exclude", "analytics"}
     problems = [f"unknown key '{key}'" for key in content if key not in known]
     skills = content.get("skill", [])
@@ -53,18 +98,26 @@ def read_profile(path: Path) -> Profile:
     problems += _list_problems("exclude", exclude, ("title_words",))
     analytics = content.get("analytics", {})
     problems += _list_problems("analytics", analytics, ("words",))
-    if problems:
-        raise ValueError("\n".join(f"{path.name}: {problem}" for problem in problems))
+    return problems
 
-    return Profile(
-        skills=tuple(
-            Skill(skill["name"], skill["weight"], tuple(skill["words"])) for skill in skills
-        ),
-        # An empty list is the same as no list.
-        accept={ACCEPT_FIELDS[key]: tuple(words) for key, words in accept.items() if words},
-        exclude_title_words=tuple(exclude.get("title_words", ())),
-        analytics_words=tuple(dict.fromkeys(analytics.get("words", ()))),
-    )
+
+def _to_toml(content: dict) -> str:
+    lines = [HEADER]
+    for skill in content["skill"]:
+        lines += ["", "[[skill]]"]
+        lines += [f"{key} = {_toml_value(skill[key])}" for key in SKILL_FIELDS]
+    for name in ("accept", "exclude", "analytics"):
+        lists = {key: words for key, words in content.get(name, {}).items() if words}
+        if lists:
+            lines += ["", f"[{name}]"]
+            lines += [f"{key} = {_toml_value(words)}" for key, words in lists.items()]
+    return "\n".join(lines) + "\n"
+
+
+def _toml_value(value: str | float | list[str]) -> str:
+    # Strings, numbers and lists of strings have the same form in JSON and in TOML, except
+    # for one control character.
+    return json.dumps(value, ensure_ascii=False).replace("\x7f", "\\u007f")
 
 
 def _skill_problems(skills: object) -> list[str]:

@@ -1,0 +1,105 @@
+import pytest
+
+from jobscreener.profile import Profile, Skill, read_profile
+from jobscreener.profile_form import ProfileForm, edit
+
+
+@pytest.fixture
+def path(tmp_path):
+    # The directory of the data does not exist in a new clone.
+    return tmp_path / "data" / "profile.toml"
+
+
+def fill(row, name, weight, words):
+    row.name.value, row.weight.value, row.words.value = name, weight, words
+
+
+def test_a_new_profile(path):
+    form = ProfileForm(path)
+    fill(form.rows[0], " Accounting ", 5, "contabilità\n\n accountant \naccountant\n")
+    form.add_button.click()
+    fill(form.rows[1], 'The "C"', 2, "C, C++\nback\\slash")
+    form.accept["locations"].value = "Milan\nMilano"
+    form.accept["workplaces"].value = "remote"
+    form.exclude.value = "stage"
+    form.analytics.value = "Excel"
+    form.save_button.click()
+    assert "Saved" in form.status.value
+    assert read_profile(path) == Profile(
+        skills=(
+            Skill("Accounting", 5, ("contabilità", "accountant")),
+            Skill('The "C"', 2, ("C, C++", "back\\slash")),
+        ),
+        accept={"locations": ("Milan", "Milano"), "workplace": ("remote",)},
+        exclude_title_words=("stage",),
+        analytics_words=("Excel",),
+    )
+
+
+def test_an_existing_profile_is_loaded_and_not_changed(path):
+    form = ProfileForm(path)
+    fill(form.rows[0], "Nursing", 4, "nurse\ninfermiere")
+    form.accept["countries"].value = "IT"
+    form.save()
+    before = path.read_bytes()
+    form = ProfileForm(path)
+    assert form.rows[0].words.value == "nurse\ninfermiere"
+    form.save()
+    assert path.read_bytes() == before
+    # Only the files written by hand are copied.
+    assert [file.name for file in path.parent.iterdir()] == ["profile.toml"]
+
+
+def test_a_file_written_by_hand_is_copied(path):
+    text = '# My notes\n[[skill]]\nname = "Nursing"\nweight = 2.5\nwords = ["nurse"]\n'
+    path.parent.mkdir()
+    path.write_text(text, encoding="utf-8")
+    form = ProfileForm(path)
+    assert form.rows[0].weight.value == 2.5
+    form.save()
+    assert "profile.backup.toml" in form.status.value
+    assert (path.parent / "profile.backup.toml").read_text(encoding="utf-8") == text
+    assert read_profile(path).skills == (Skill("Nursing", 2.5, ("nurse",)),)
+    form.save()
+    assert (path.parent / "profile.backup.toml").read_text(encoding="utf-8") == text
+
+
+def test_nothing_is_saved_with_a_problem(path):
+    form = ProfileForm(path)
+    fill(form.rows[0], "Nursing", 4, "nurse")
+    form.add_skill()
+    form.save()
+    assert "Not saved" in form.status.value
+    assert "skill 2: &#x27;name&#x27; must be a non-empty text" in form.status.value
+    assert "skill 2: &#x27;words&#x27;" in form.status.value
+    assert not path.exists()
+    form.rows[1].remove_button.click()
+    assert form.status.value == ""
+    form.save()
+    assert len(read_profile(path).skills) == 1
+    form.rows[0].name.value = "Nurse"
+    assert form.status.value == ""
+
+
+def test_the_rows_are_numbered_again(path):
+    form = ProfileForm(path)
+    form.add_skill()
+    form.add_skill()
+    form.remove_skill(form.rows[0])
+    assert [row.number.value for row in form.rows] == ["<b>1</b>", "<b>2</b>"]
+
+
+def test_a_profile_with_errors_is_not_replaced(path):
+    path.parent.mkdir()
+    path.write_text("[[skill]]\nname = '<b>'\n", encoding="utf-8")
+    widget = edit(path)
+    assert "cannot be opened" in widget.value
+    assert "missing field" in widget.value
+
+
+def test_a_file_that_cannot_be_written(path):
+    form = ProfileForm(path)
+    fill(form.rows[0], "Nursing", 4, "nurse")
+    path.parent.write_text("a file in place of the directory", encoding="utf-8")
+    form.save()
+    assert "Not saved" in form.status.value
