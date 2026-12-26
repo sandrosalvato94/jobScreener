@@ -1,0 +1,25 @@
+{
+  "jobs": [
+    {
+      "id": 1001,
+      "title": "Firmware Engineer",
+      "company_name": "Example One",
+      "location": {"name": "Turin, Italy"},
+      "first_published": "2026-12-01T09:00:00-05:00",
+      "updated_at": "2026-12-10T09:00:00-05:00",
+      "absolute_url": "https://job-boards.greenhouse.io/example-one/jobs/1001",
+      "content": "&lt;p&gt;Develop firmware in C.&lt;/p&gt;"
+    },
+    {
+      "id": 1002,
+      "title": "Responsabile qualità",
+      "company_name": "Example One",
+      "location": {"name": "Milan, Italy"},
+      "first_published": "2026-12-02T09:00:00-05:00",
+      "updated_at": "2026-12-11T09:00:00-05:00",
+      "absolute_url": "https://job-boards.greenhouse.io/example-one/jobs/1002",
+      "content": "&lt;p&gt;Gestire la qualità.&lt;/p&gt;"
+    }
+  ],
+  "meta": {"total": 2}
+}

@@ -10,6 +10,7 @@ readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"
 license-files = ["LICENSE"]
+dependencies = ["requests>=2.32"]
 
 [project.urls]
 Repository = "https://github.com/sandrosalvato94/jobScreener"
