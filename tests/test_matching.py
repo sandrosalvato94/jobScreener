@@ -10,7 +10,7 @@ from jobscreener.matching import (
     rejection_summary,
     select_postings,
 )
-from jobscreener.postings import Posting
+from jobscreener.model import Posting
 from jobscreener.profile import Profile, Skill
 
 FIRMWARE = Skill("Firmware", 5, ("firmware", "embedded"))

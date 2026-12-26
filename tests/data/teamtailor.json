@@ -1,0 +1,57 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Example",
+  "items": [
+    {
+      "id": "00000000-0000-0000-0000-00000000000c",
+      "title": "RF Engineer",
+      "url": "https://example.teamtailor.com/jobs/1",
+      "date_published": "2026-12-05T12:46:49+02:00",
+      "content_html": "<p>Design antennas.</p>",
+      "_jobposting": {
+        "employmentType": "FULL_TIME",
+        "jobLocationType": "TELECOMMUTE",
+        "baseSalary": {
+          "currency": "EUR",
+          "value": {
+            "unitText": "YEAR",
+            "minValue": "40000",
+            "maxValue": "50000"
+          }
+        },
+        "jobLocation": [
+          {
+            "address": {
+              "addressLocality": "Lomazzo",
+              "addressRegion": "Lombardia",
+              "addressCountry": "IT"
+            }
+          },
+          {
+            "address": {
+              "addressLocality": "Porto",
+              "addressRegion": null,
+              "addressCountry": "PT"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000d",
+      "title": "Assistant",
+      "url": "https://example.teamtailor.com/jobs/2",
+      "date_published": "2026-12-06T12:00:00+01:00",
+      "content_html": null,
+      "_jobposting": {
+        "baseSalary": {
+          "currency": null,
+          "value": {
+            "unitText": "MONTH",
+            "value": "2700"
+          }
+        }
+      }
+    }
+  ]
+}

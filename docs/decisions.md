@@ -17,8 +17,10 @@ explicitly replaces it.
 | ID    | Date       | Decision |
 |-------|------------|----------|
 | D-004 | 2026-12-25 | Postings come only from the public job boards of the companies, on Greenhouse and Lever. The Adzuna API is not used, because it requires a registration. |
+| D-016 | 2026-12-26 | The sources are Ashby, Greenhouse, Lever, Rippling, Teamtailor and Workable. Replaces D-004 for the list of the sources: they are still only public job boards of the companies. |
+| D-017 | 2026-12-26 | Indeed, LinkedIn and Glassdoor are not read, because the terms that could be checked forbid automated access. Their postings are not imported by hand either. |
 
-As a consequence of D-004, the market analysis describes only the companies that are
+As a consequence of D-016, the market analysis describes only the companies that are
 followed, not the whole Italian market. The results must say so.
 
 ## Notebooks and package
@@ -36,6 +38,7 @@ followed, not the whole Italian market. The results must say so.
 | D-009 | 2026-12-25 | The original JSON replies of the sources are kept in `data/`, which Git ignores, with one file for each company and day. There is no database for now: it can be built later from the original files. |
 | D-010 | 2026-12-26 | The requests use the `requests` library, the first dependency of the package. |
 | D-011 | 2026-12-26 | The companies to follow are in `data/companies.toml`, which is not versioned because the repository is public. `companies.example.toml` documents the format. |
+| D-018 | 2026-12-26 | Rippling needs a request for each posting: its file is a list with the original replies of the postings of a board. Completes D-009. |
 | D-012 | 2026-12-26 | Every posting is converted to one model with the fields common to the sources and some optional ones. An optional value is filled only when the source declares it, and is never deduced from the text. |
 
 ## Selection

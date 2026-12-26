@@ -7,7 +7,7 @@ from collections.abc import Iterable
 from dataclasses import dataclass
 from functools import cache
 
-from jobscreener.postings import Posting
+from jobscreener.model import Posting
 from jobscreener.profile import Profile
 
 

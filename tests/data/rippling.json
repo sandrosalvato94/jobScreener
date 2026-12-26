@@ -1,0 +1,33 @@
+[
+  {
+    "uuid": "00000000-0000-0000-0000-00000000000e",
+    "name": "Firmware Engineer (Italy)",
+    "description": {
+      "company": "<p>About us.</p>",
+      "role": "<div><p>FreeRTOS and C.</p></div>"
+    },
+    "workLocations": [
+      "Calderara Di Reno, Italy",
+      "Parma, Italy"
+    ],
+    "department": {
+      "name": "R&D"
+    },
+    "employmentType": {
+      "label": "SALARIED_FT",
+      "id": "Full-Time"
+    },
+    "createdOn": "2026-12-07T01:18:29.551000-07:00",
+    "url": "https://ats.rippling.com/example/jobs/e"
+  },
+  {
+    "uuid": "00000000-0000-0000-0000-00000000000f",
+    "name": "Clerk",
+    "description": null,
+    "workLocations": [],
+    "department": null,
+    "employmentType": null,
+    "createdOn": "2026-12-08T01:00:00-07:00",
+    "url": "https://ats.rippling.com/example/jobs/f"
+  }
+]

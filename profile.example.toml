@@ -23,7 +23,9 @@ words = ["English", "inglese"]
 
 # A posting must match at least one word of each list written here. The lists are all
 # optional: locations, countries, contracts, workplaces, languages. A posting that does not
-# declare the value is kept, and the value is shown as not declared.
+# declare the value is kept, and the value is shown as not declared. The values are compared
+# as each source writes them: for example Teamtailor writes "Lomazzo, Lombardia, IT" and
+# FULL_TIME, Ashby writes FullTime.
 [accept]
 locations = ["Torino", "Turin", "Italy", "Italia"]
 workplaces = ["remote", "hybrid"]

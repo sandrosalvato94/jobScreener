@@ -1,0 +1,68 @@
+{
+  "jobs": [
+    {
+      "id": "00000000-0000-0000-0000-00000000000a",
+      "title": "Embedded Engineer",
+      "department": "Hardware",
+      "employmentType": "FullTime",
+      "location": "Florence",
+      "secondaryLocations": [
+        {
+          "location": "Italy (remote)"
+        },
+        {
+          "location": "Florence"
+        }
+      ],
+      "publishedAt": "2026-12-03T08:42:52.596+00:00",
+      "workplaceType": "Hybrid",
+      "address": {
+        "postalAddress": {
+          "addressCountry": "Italy"
+        }
+      },
+      "jobUrl": "https://jobs.ashbyhq.com/example/a",
+      "descriptionHtml": "<p>Write drivers.</p>",
+      "compensation": {
+        "summaryComponents": [
+          {
+            "compensationType": "EquityCashValue",
+            "interval": "1 YEAR",
+            "currencyCode": "EUR",
+            "minValue": null,
+            "maxValue": null
+          },
+          {
+            "compensationType": "Salary",
+            "interval": "1 YEAR",
+            "currencyCode": "EUR",
+            "minValue": 50000,
+            "maxValue": 60000
+          }
+        ]
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000b",
+      "title": "Accountant",
+      "department": null,
+      "employmentType": null,
+      "location": null,
+      "secondaryLocations": [],
+      "publishedAt": "2026-12-04T08:00:00+00:00",
+      "workplaceType": null,
+      "address": null,
+      "jobUrl": "https://jobs.ashbyhq.com/example/b",
+      "descriptionHtml": null,
+      "compensation": {
+        "summaryComponents": [
+          {
+            "compensationType": "Bonus",
+            "interval": "1 YEAR"
+          }
+        ]
+      }
+    }
+  ],
+  "apiVersion": "1"
+}

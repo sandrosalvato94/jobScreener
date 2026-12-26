@@ -11,13 +11,16 @@ The decisions taken so far are in [docs/decisions.md](docs/decisions.md).
 
 ## Download the postings
 
-The postings come from the public job boards that companies have on Greenhouse and Lever.
-No registration or key is needed. After the installation described below:
+The postings come from the public job boards that companies have on Ashby, Greenhouse,
+Lever, Rippling, Teamtailor and Workable. No registration or key is needed. After the
+installation described below:
 
 1. Copy `companies.example.toml` to `data/companies.toml` and write there the companies to
    follow. The example explains the fields.
 2. Run the notebook `notebooks/download.ipynb`. It prints how many postings each company
    has and which downloads failed.
+
+Rippling is slower than the others, because it needs a request for each posting.
 
 The original replies are saved in `data/postings/<source>/<board>/<date>.json`. The boards
 show only the open postings, so the history is made of the files downloaded over time.
