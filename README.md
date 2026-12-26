@@ -3,9 +3,9 @@
 jobScreener is a project to find the job postings that match a personal profile, for any
 job, and to analyze what they ask for.
 
-> **Status:** early development, no release yet. jobScreener downloads the postings,
-> selects those that match a profile and shows statistics on them. The scripts written in
-> 2022 are in the `archive` branch.
+> **Status:** early development. jobScreener downloads the postings, selects those that match
+> a profile, shows statistics on them and writes a report. The changes of each release are in
+> [CHANGELOG.md](CHANGELOG.md). The scripts written in 2022 are in the `archive` branch.
 
 The decisions taken so far are in [docs/decisions.md](docs/decisions.md).
 
