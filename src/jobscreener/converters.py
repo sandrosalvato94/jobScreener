@@ -177,6 +177,38 @@ def _lever_salary(salary: dict) -> Salary | None:
     )
 
 
+# Codes of Oracle, written like those of the other sources.
+ORACLE_WORKPLACES = {"ORA_ON_SITE": "on-site", "ORA_HYBRID": "hybrid", "ORA_REMOTE": "remote"}
+
+
+def _from_oracle(reply: dict, company: Company) -> Posting:
+    if not reply["items"]:
+        raise ValueError("the posting is no longer available")
+    item = reply["items"][0]
+    host, _, site = company.board.rpartition(".")
+    language = _optional(item.get("ContentLocale"))
+    portal = f"https://{host}.oraclecloud.com/hcmUI/CandidateExperience/{language or 'en'}"
+    parts = ("Description", "Responsibilities", "Qualifications")
+    texts = [item.get(f"External{part}Str") or "" for part in parts]
+    places = [item.get("PrimaryLocation")]
+    places += [place.get("Name") for place in item.get("secondaryLocations") or []]
+    workplace = _optional(item.get("WorkplaceTypeCode"))
+    return Posting(
+        **_origin(company),
+        id=_required(item, "Id"),
+        title=_required(item, "Title"),
+        url=f"{portal}/sites/{site}/job/{_required(item, 'Id')}",
+        published=_date(item, "ExternalPostedStartDate"),
+        text=html_to_text("<br>".join([*texts, item.get("CorporateDescriptionStr") or ""])),
+        locations=_texts(places),
+        department=_optional(item.get("Department")),
+        language=language,
+        country=_optional(item.get("PrimaryLocationCountry")),
+        contract=_optional(item.get("ContractType")) or _optional(item.get("JobSchedule")),
+        workplace=ORACLE_WORKPLACES.get(workplace, workplace),
+    )
+
+
 def _from_rippling(item: dict, company: Company) -> Posting:
     description = item.get("description") or {}
     return Posting(
@@ -292,6 +324,7 @@ CONVERTERS: dict[str, Callable[[dict, Company | Search], Posting]] = {
     "greenhouse": _from_greenhouse,
     "lever": _from_lever,
     "lever-eu": _from_lever,
+    "oracle": _from_oracle,
     "rippling": _from_rippling,
     "teamtailor": _from_teamtailor,
     "workable": _from_workable,

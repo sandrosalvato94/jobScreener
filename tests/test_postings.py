@@ -125,6 +125,38 @@ def test_ashby():
     assert (second.text, second.locations, second.salary) == ("", (), None)
 
 
+def test_oracle():
+    company = Company("Example", "oracle", "example.fa.em2.CX")
+    first, second = read_file(DATA / "oracle.json", company)
+    portal = "https://example.fa.em2.oraclecloud.com/hcmUI/CandidateExperience"
+    assert first == Posting(
+        source="oracle",
+        board="example.fa.em2.CX",
+        id="2001",
+        company="Example",
+        title="Redattore",
+        url=f"{portal}/it/sites/CX/job/2001",
+        published=date(2026, 12, 9),
+        text="Edit the books.\n- Proofreading\nAbout us.",
+        locations=("MILANO, LOMBARDIA, Italy", "ROMA, LAZIO, Italy"),
+        department="Books",
+        language="it",
+        country="IT",
+        contract="Full time",
+        workplace="hybrid",
+    )
+    assert second.url == f"{portal}/en/sites/CX/job/2002"
+    assert (second.text, second.locations, second.contract) == ("", (), None)
+    assert (second.language, second.country, second.workplace) == (None, None, None)
+
+
+def test_oracle_posting_closed_during_the_download(tmp_path):
+    company = Company("Example", "oracle", "example.CX")
+    path = save(tmp_path, company, "2026-12-26", b'[{"items": []}]')
+    with pytest.raises(PostingsError, match="posting 1 is not valid .*no longer available"):
+        read_file(path, company)
+
+
 def test_rippling():
     first, second = read_example("rippling")
     assert first == Posting(

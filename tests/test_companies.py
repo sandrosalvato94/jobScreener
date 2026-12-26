@@ -50,6 +50,7 @@ def test_the_same_board_name_can_be_on_two_sources(tmp_path):
         ),
         (VALID.replace('"one"', '"../one"'), "invalid board '../one'"),
         (VALID.replace('"one"', '"one?x=1"'), "invalid board"),
+        (VALID.replace('"lever"', '"oracle"'), "invalid board 'one', write the host and the site"),
         (VALID + VALID.replace('"one"', '"ONE"'), "company 2: same board as company 1"),
     ],
 )

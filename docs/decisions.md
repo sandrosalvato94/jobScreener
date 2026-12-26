@@ -21,8 +21,9 @@ explicitly replaces it.
 | D-017 | 2026-12-26 | Indeed, LinkedIn and Glassdoor are not read, because the terms that could be checked forbid automated access. Their postings are not imported by hand either. |
 | D-027 | 2026-12-26 | Postings are also searched by position on EURES, the European network of the employment services, for any job and without choosing companies. Completes D-016. Its service is not documented: the requests are few, slow and only on command, and EURES is named as the source. |
 | D-028 | 2026-12-26 | Of a search, the postings without all the words of the position are left out, because EURES returns many that have nothing to do with it. Their number is shown. |
+| D-030 | 2026-12-26 | Oracle Recruiting is a source too, for the portals of the companies that use it. Completes D-016. Its service is not documented and needs a request for each posting: as for Rippling (D-018), the file is a list with the original replies. |
 
-As a consequence of D-016 and D-027, the analysis describes only the companies and the
+As a consequence of D-016, D-027 and D-030, the analysis describes only the companies and the
 searches that are chosen, not the whole job market. The results must say so.
 
 ## Notebooks and package

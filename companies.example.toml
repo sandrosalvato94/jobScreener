@@ -1,7 +1,7 @@
 # Copy this file to data/companies.toml and write there the companies to follow.
 #
-# source: ashby, greenhouse, lever, lever-eu (Lever boards hosted in Europe), rippling,
-#         teamtailor or workable
+# source: ashby, greenhouse, lever, lever-eu (Lever boards hosted in Europe), oracle,
+#         rippling, teamtailor or workable
 # board:  name of the company in the address of the job board, for example "example" in
 #         https://job-boards.greenhouse.io/example
 #         https://jobs.lever.co/example
@@ -10,6 +10,12 @@
 #         https://ats.rippling.com/example/jobs
 #         https://apply.workable.com/example
 #         https://example.teamtailor.com
+#
+# For oracle (Oracle Recruiting) the board is "example.fa.em2.CX", with the host and the
+# site found in the address of the portal:
+#         https://example.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX
+# Copy the site with care: when it is wrong the portal gives no error, and the postings can
+# be those of another site of the same company.
 
 [[company]]
 name = "Example One"
