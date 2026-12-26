@@ -3,9 +3,9 @@
 jobScreener is a project to select job postings that match a personal profile and to
 analyze the job market of the companies that are followed.
 
-> **Status:** early development, no release yet. jobScreener downloads the postings and
-> selects those that match a profile, but does not analyze the job market yet. The scripts
-> written in 2022 are in the `archive` branch.
+> **Status:** early development, no release yet. jobScreener downloads the postings,
+> selects those that match a profile and shows statistics on them. The scripts written in
+> 2022 are in the `archive` branch.
 
 The decisions taken so far are in [docs/decisions.md](docs/decisions.md).
 
@@ -46,6 +46,21 @@ The score, from 0 to 100, is the part of the total weight of the skills found in
 and in the text. Only the words written in the profile are found: synonyms and translations
 must be listed. A posting that does not declare a value used by a filter is kept, and the
 value is shown as not declared.
+
+## Analyze the relevant postings
+
+The notebook `notebooks/analytics.ipynb` shows statistics on the postings accepted by the
+filters of the profile, from a minimum score that can be changed at its beginning:
+
+- how many ask for each skill of the profile, and for the other words listed under
+  `[analytics]` in `data/profile.toml`;
+- how many each company and each place has;
+- how old they are;
+- which ones were opened and closed between the last two downloads of each company.
+
+The statistics describe only the companies that are followed, not the whole job market. The
+postings are downloaded only on command: one that opens and closes between two downloads is
+never seen.
 
 ## Development
 
