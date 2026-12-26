@@ -83,6 +83,20 @@ The statistics describe only the searches and the companies chosen, not the whol
 postings are downloaded only on command: one that opens and closes between two downloads is
 never seen.
 
+## Write the report
+
+The notebook `notebooks/report.ipynb` writes a brochure with the best postings,
+`data/reports/<date>.pdf`, in Italian. It has:
+
+- a page for each of the five best postings, with the skills found and the words of the
+  posting where they were found, and their whole texts at the end;
+- a card for each of the next 24 postings;
+- charts of the salaries, the places, the months of publication and the contracts.
+
+The postings without any skill of the profile are only counted, and a posting that a source
+repeats with the same text appears once. The months tell when the postings still open were
+published: they are not the trend of the market, because the closed ones are missing.
+
 ## Write the profile by hand
 
 The form saves the profile in `data/profile.toml`, which can also be written by hand:
@@ -149,4 +163,6 @@ avoided on the development machine.
 
 ## License
 
-jobScreener is released under the [MIT license](LICENSE).
+jobScreener is released under the [MIT license](LICENSE). The Lato fonts in
+`src/jobscreener/fonts/` are released under the
+[SIL Open Font License](src/jobscreener/fonts/OFL.txt).
