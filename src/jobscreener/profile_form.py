@@ -6,6 +6,7 @@ from pathlib import Path
 import ipywidgets as widgets
 
 from jobscreener.profile import ACCEPT_FIELDS, Profile, Skill, read_profile, write_profile
+from jobscreener.searches import COUNTRIES
 
 WEIGHTS = {
     "1 - a small plus": 1,
@@ -26,6 +27,13 @@ INTRODUCTION = """
 <h2>Your profile</h2>
 <p>Write what you look for, then press <b>Save</b>. In every box, write <b>one word or phrase
 for each line</b>: upper and lower case are the same, and only whole words are found.</p>
+"""
+SEARCH_TITLE = """
+<h3>Positions to search</h3>
+<p>The positions are searched among the postings of <b>EURES</b>, the European network of the
+employment services, without choosing any company. Write each position in the languages of the
+countries: for example <i>infermiere</i> for Italy and <i>Krankenpfleger</i> for Germany. Hold
+Ctrl to choose more countries. Leave both empty to use only the companies that you follow.</p>
 """
 SKILLS_HELP = """
 <h3>Skills</h3>
@@ -59,6 +67,10 @@ class ProfileForm:
         self.accept = {
             key: _words_box(title, example) for key, (title, example) in ACCEPT_HELP.items()
         }
+        self.positions = _words_box("Positions", "infermiere\nnurse")
+        self.countries = widgets.SelectMultiple(
+            options=sorted((name, code) for code, name in COUNTRIES.items()), layout=_BOX
+        )
         self.exclude = _words_box("Words in the title", "internship\nstage")
         self.analytics = _words_box("Words", "English\ndriving licence")
         self.add_button = widgets.Button(description="Add a skill", icon="plus")
@@ -67,7 +79,8 @@ class ProfileForm:
         self._rows_box = widgets.VBox()
         self.add_button.on_click(lambda _: self.add_skill())
         self.save_button.on_click(lambda _: self.save())
-        for box in (*self.accept.values(), self.exclude, self.analytics):
+        boxes = (self.positions, self.countries, self.exclude, self.analytics)
+        for box in (*self.accept.values(), *boxes):
             box.observe(self._changed, "value")
 
         try:
@@ -84,7 +97,11 @@ class ProfileForm:
             return
         self.widget = widgets.VBox(
             [
-                widgets.HTML(INTRODUCTION + SKILLS_HELP),
+                widgets.HTML(INTRODUCTION + SEARCH_TITLE),
+                widgets.HBox(
+                    [_titled("Positions", self.positions), _titled("Countries", self.countries)]
+                ),
+                widgets.HTML(SKILLS_HELP),
                 self._rows_box,
                 self.add_button,
                 widgets.HTML(ACCEPT_TITLE),
@@ -118,6 +135,10 @@ class ProfileForm:
     def content(self) -> dict:
         """Return the content of the form, as in the TOML file."""
         return {
+            "search": {
+                "positions": _lines(self.positions),
+                "countries": list(self.countries.value),
+            },
             "skill": [
                 {
                     "name": row.name.value.strip(),
@@ -149,6 +170,8 @@ class ProfileForm:
             self.add_skill(skill)
         for key, box in self.accept.items():
             box.value = "\n".join(profile.accept.get(ACCEPT_FIELDS[key], ()))
+        self.positions.value = "\n".join(profile.positions)
+        self.countries.value = profile.countries
         self.exclude.value = "\n".join(profile.exclude_title_words)
         self.analytics.value = "\n".join(profile.analytics_words)
 

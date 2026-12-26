@@ -19,9 +19,11 @@ explicitly replaces it.
 | D-004 | 2026-12-25 | Postings come only from the public job boards of the companies, on Greenhouse and Lever. The Adzuna API is not used, because it requires a registration. |
 | D-016 | 2026-12-26 | The sources are Ashby, Greenhouse, Lever, Rippling, Teamtailor and Workable. Replaces D-004 for the list of the sources: they are still only public job boards of the companies. |
 | D-017 | 2026-12-26 | Indeed, LinkedIn and Glassdoor are not read, because the terms that could be checked forbid automated access. Their postings are not imported by hand either. |
+| D-027 | 2026-12-26 | Postings are also searched by position on EURES, the European network of the employment services, for any job and without choosing companies. Completes D-016. Its service is not documented: the requests are few, slow and only on command, and EURES is named as the source. |
+| D-028 | 2026-12-26 | Of a search, the postings without all the words of the position are left out, because EURES returns many that have nothing to do with it. Their number is shown. |
 
-As a consequence of D-016, the market analysis describes only the companies that are
-followed, not the whole Italian market. The results must say so.
+As a consequence of D-016 and D-027, the analysis describes only the companies and the
+searches that are chosen, not the whole job market. The results must say so.
 
 ## Notebooks and package
 

@@ -62,6 +62,12 @@ def test_the_quote_is_the_line_of_the_amount():
     assert salary_from_text(text).quote == "We offer a RAL of 30.000 € for this role"
 
 
+def test_the_quote_has_no_words_cut():
+    text = "Responsibilities " * 5 + "RAL 30.000 € " + "responsibilities " * 5
+    quote = "Responsibilities Responsibilities RAL 30.000 € responsibilities responsibilities"
+    assert salary_from_text(text).quote == quote
+
+
 @pytest.mark.parametrize(
     ("salary", "text"),
     [

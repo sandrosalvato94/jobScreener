@@ -1,7 +1,7 @@
 # jobScreener
 
-jobScreener is a project to select job postings that match a personal profile and to
-analyze the job market of the companies that are followed.
+jobScreener is a project to find the job postings that match a personal profile, for any
+job, and to analyze what they ask for.
 
 > **Status:** early development, no release yet. jobScreener downloads the postings,
 > selects those that match a profile and shows statistics on them. The scripts written in
@@ -11,14 +11,23 @@ The decisions taken so far are in [docs/decisions.md](docs/decisions.md).
 
 ## Download the postings
 
-The postings come from the public job boards that companies have on Ashby, Greenhouse,
-Lever, Rippling, Teamtailor and Workable. No registration or key is needed. After the
-installation described below:
+The postings come from two kinds of sources. No registration or key is needed.
 
-1. Copy `companies.example.toml` to `data/companies.toml` and write there the companies to
-   follow. The example explains the fields.
-2. Run the notebook `notebooks/download.ipynb`. It prints how many postings each company
-   has and which downloads failed.
+- **Search by position.** Write in the profile the positions and the countries: they are
+  searched on [EURES](https://eures.europa.eu), the European network of the employment
+  services, for any job and without choosing any company. How many postings there are
+  depends on the country: Germany and France have many, Italy few and mostly from agencies.
+- **Companies to follow.** Optional. Copy `companies.example.toml` to `data/companies.toml`
+  and write there the companies. They must have a public job board on Ashby, Greenhouse,
+  Lever, Rippling, Teamtailor or Workable.
+
+After the installation described below and the profile, run the notebook
+`notebooks/download.ipynb`. It prints how many postings each search and company has and
+which downloads failed.
+
+A search reads at most the best 100 results, slowly, not to burden the service. EURES also returns postings that have nothing to
+do with the position: those without all its words are left out, and their number is printed.
+Its search service is the one used by its site and is not documented, so it could change.
 
 Rippling is slower than the others, because it needs a request for each posting.
 
@@ -62,12 +71,13 @@ filters of the profile, from a minimum score that can be changed at its beginnin
 - how many each company and each place has;
 - how old they are;
 - the yearly salaries, by currency and without conversions;
-- which ones were opened and closed between the last two downloads of each company.
+- which ones were opened and closed between the last two downloads of each company. The
+  searches are left out: their best results change every time.
 
 Skills, companies, salaries and ages also have an interactive chart: the postings behind
 each bar appear when the mouse is on it.
 
-The statistics describe only the companies that are followed, not the whole job market. The
+The statistics describe only the searches and the companies chosen, not the whole job market. The
 postings are downloaded only on command: one that opens and closes between two downloads is
 never seen.
 
@@ -119,6 +129,11 @@ Open the notebooks of `notebooks/` with JupyterLab:
 
 The terminals of JupyterLab are disabled because they start a new executable, which is
 avoided on the development machine.
+
+## Sources of the data
+
+- Postings found by position: EURES, European Labour Authority.
+- Names of the zones in `src/jobscreener/zones.csv`: Eurostat, NUTS 2021 and 2024.
 
 ## License
 

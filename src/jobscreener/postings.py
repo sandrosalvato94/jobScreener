@@ -9,7 +9,8 @@ from jobscreener.companies import Company
 from jobscreener.converters import CONVERTERS
 from jobscreener.model import Posting
 from jobscreener.salaries import salary_from_text
-from jobscreener.sources import posting_list
+from jobscreener.searches import Search
+from jobscreener.sources import eures_page, posting_list
 
 OPTIONAL_FIELDS = (
     "text",
@@ -28,34 +29,44 @@ class PostingsError(Exception):
 
 
 def read_postings(
-    companies: Iterable[Company], directory: Path
-) -> tuple[list[Posting], list[Company]]:
-    """Read the last download of each company.
+    targets: Iterable[Company | Search], directory: Path
+) -> tuple[list[Posting], list[Company | Search]]:
+    """Read the last download of each company and search.
 
-    Return the postings and the companies that were never downloaded.
+    Return the postings, and the companies and searches that were never downloaded.
     """
-    postings = []
+    postings = {}
     missing = []
-    for company in companies:
-        files = download_files(company, directory)
-        if files:
-            postings += read_file(files[-1], company)
-        else:
-            missing.append(company)
-    return postings, missing
+    for target in targets:
+        files = download_files(target, directory)
+        if not files:
+            missing.append(target)
+            continue
+        for posting in read_file(files[-1], target):
+            # Two searches can find the same posting.
+            board = None if isinstance(target, Search) else posting.board
+            postings.setdefault((posting.source, board, posting.id), posting)
+    return list(postings.values()), missing
 
 
-def download_files(company: Company, directory: Path) -> list[Path]:
+def download_files(company: Company | Search, directory: Path) -> list[Path]:
     """Return the downloads of a company, from the oldest. Their names are the days."""
     files = (directory / company.source / company.board).glob("????-??-??.json")
     return sorted(files, key=lambda file: file.name)
 
 
-def read_file(path: Path, company: Company) -> list[Posting]:
-    """Convert one downloaded file. An invalid posting is an error, never skipped."""
+def read_file(path: Path, company: Company | Search) -> list[Posting]:
+    """Convert one downloaded file. An invalid posting is an error, never skipped.
+
+    Of a search, only the postings with the words of the position are returned.
+    """
     try:
-        items = posting_list(company.source, json.loads(path.read_bytes()))
-    except ValueError as error:
+        reply = json.loads(path.read_bytes())
+        if isinstance(company, Search):
+            items = [item for page in posting_list("eures", reply) for item in eures_page(page)]
+        else:
+            items = posting_list(company.source, reply)
+    except (ValueError, TypeError) as error:
         raise PostingsError(f"{path}: not a valid download ({error})") from error
 
     convert = CONVERTERS[company.source]
@@ -65,6 +76,8 @@ def read_file(path: Path, company: Company) -> list[Posting]:
             posting = convert(item, company)
         except (ValueError, KeyError, TypeError, AttributeError, OverflowError, OSError) as error:
             raise PostingsError(f"{path}: posting {position} is not valid ({error!r})") from error
+        if isinstance(company, Search) and not company.is_in(f"{posting.title}\n{posting.text}"):
+            continue
         if posting.id in postings:
             # Workable repeats a posting for each of its places.
             first = postings[posting.id]

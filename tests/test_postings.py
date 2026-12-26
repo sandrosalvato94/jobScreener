@@ -97,7 +97,7 @@ def test_the_salary_is_read_in_the_text_only_without_a_field(tmp_path):
 
 
 def test_every_source_has_a_converter():
-    assert CONVERTERS.keys() == SOURCES.keys()
+    assert CONVERTERS.keys() == SOURCES.keys() | {"eures"}
 
 
 def read_example(source):

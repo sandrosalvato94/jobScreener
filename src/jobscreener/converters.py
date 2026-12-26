@@ -7,6 +7,7 @@ from html.parser import HTMLParser
 
 from jobscreener.companies import Company
 from jobscreener.model import Posting, Salary
+from jobscreener.searches import Search, place
 
 
 def html_to_text(html: str) -> str:
@@ -103,6 +104,25 @@ def _ashby_salary(compensation: dict) -> Salary | None:
                 component.get("interval"),
             )
     return None
+
+
+def _from_eures(item: dict, search: Search) -> Posting:
+    zones = item.get("locationMap") or {}
+    return Posting(
+        source=search.source,
+        board=search.board,
+        id=_required(item, "id"),
+        company=_optional((item.get("employer") or {}).get("name")) or "Company not declared",
+        title=_required(item, "title"),
+        url=f"https://europa.eu/eures/portal/jv-se/jv-details/{_required(item, 'id')}?lang=en",
+        published=datetime.fromtimestamp(item["creationDate"] / 1000, tz=UTC).date(),
+        text=html_to_text(item.get("description") or ""),
+        locations=_texts(
+            place(country, zone) for country, codes in zones.items() for zone in codes or [None]
+        ),
+        country=next(iter(zones), None),
+        contract=_optional(item.get("positionOfferingCode")),
+    )
 
 
 def _from_greenhouse(item: dict, company: Company) -> Posting:
@@ -266,8 +286,9 @@ def _salary(
     )
 
 
-CONVERTERS: dict[str, Callable[[dict, Company], Posting]] = {
+CONVERTERS: dict[str, Callable[[dict, Company | Search], Posting]] = {
     "ashby": _from_ashby,
+    "eures": _from_eures,
     "greenhouse": _from_greenhouse,
     "lever": _from_lever,
     "lever-eu": _from_lever,

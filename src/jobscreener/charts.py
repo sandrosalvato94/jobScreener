@@ -8,10 +8,11 @@ import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 
 from jobscreener import analytics
-from jobscreener.matching import Match, contains
+from jobscreener.matching import Match
 from jobscreener.model import Posting
 from jobscreener.profile import Profile
 from jobscreener.salaries import describe
+from jobscreener.words import contains
 
 # The two colors stay distinct also for color-blind readers.
 BLUE, ORANGE = "#257de0", "#f47230"

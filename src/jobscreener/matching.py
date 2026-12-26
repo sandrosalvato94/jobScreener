@@ -1,15 +1,14 @@
 """Compare the postings with the profile."""
 
 import math
-import re
 from collections import Counter
 from collections.abc import Iterable
 from dataclasses import dataclass
-from functools import cache
 
 from jobscreener.model import Posting
 from jobscreener.profile import Profile
 from jobscreener.salaries import describe
+from jobscreener.words import contains
 
 
 @dataclass(frozen=True)
@@ -47,11 +46,6 @@ def select_postings(
     return matches, rejections
 
 
-def contains(text: str, word: str) -> bool:
-    """Tell if a text contains a whole word or phrase, in upper or lower case."""
-    return _pattern(word).search(text) is not None
-
-
 def ranking(matches: list[Match], limit: int) -> str:
     """Describe the first postings, with the reasons of each score."""
     blocks = []
@@ -62,6 +56,8 @@ def ranking(matches: list[Match], limit: int) -> str:
             f"published: {posting.published}, locations: {'; '.join(posting.locations) or '?'}",
             posting.url,
         ]
+        if posting.source == "eures":
+            lines.append("source: EURES, European Labour Authority")
         if posting.salary:
             lines.append(f"salary: {describe(posting.salary)}")
         details = {
@@ -119,18 +115,3 @@ def _values(posting: Posting, field: str) -> tuple[str, ...]:
     if isinstance(value, tuple):
         return value
     return (value,) if value else ()
-
-
-@cache
-def _pattern(word: str) -> re.Pattern[str]:
-    word = word.strip()
-    # "full time" finds also "full-time".
-    body = r"[\s\-]+".join(re.escape(part) for part in re.split(r"[\s\-]+", word) if part)
-    before, after = r"\w&", r"\w&+#"
-    if len(word) == 1:
-        # The language C is not in "C-level", in "Objective-C" or in the Italian "c'è".
-        before += r"\-'’"
-        after += r"\-'’"
-    elif not word[-1].isalnum():
-        after = "+#"  # "C++" is in "C++17"
-    return re.compile(f"(?<![{before}]){body}(?![{after}])", re.IGNORECASE)

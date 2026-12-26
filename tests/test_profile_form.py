@@ -19,6 +19,8 @@ def test_a_new_profile(path):
     fill(form.rows[0], " Accounting ", 5, "contabilità\n\n accountant \naccountant\n")
     form.add_button.click()
     fill(form.rows[1], 'The "C"', 2, "C, C++\nback\\slash")
+    form.positions.value = "contabile\naccountant"
+    form.countries.value = ("IE", "IT")
     form.accept["locations"].value = "Milan\nMilano"
     form.accept["workplaces"].value = "remote"
     form.exclude.value = "stage"
@@ -33,6 +35,8 @@ def test_a_new_profile(path):
         accept={"locations": ("Milan", "Milano"), "workplace": ("remote",)},
         exclude_title_words=("stage",),
         analytics_words=("Excel",),
+        positions=("contabile", "accountant"),
+        countries=("IE", "IT"),
     )
 
 
@@ -40,10 +44,13 @@ def test_an_existing_profile_is_loaded_and_not_changed(path):
     form = ProfileForm(path)
     fill(form.rows[0], "Nursing", 4, "nurse\ninfermiere")
     form.accept["countries"].value = "IT"
+    form.positions.value = "infermiere"
+    form.countries.value = ("IT",)
     form.save()
     before = path.read_bytes()
     form = ProfileForm(path)
     assert form.rows[0].words.value == "nurse\ninfermiere"
+    assert (form.positions.value, form.countries.value) == ("infermiere", ("IT",))
     form.save()
     assert path.read_bytes() == before
     # Only the files written by hand are copied.

@@ -1,0 +1,38 @@
+[
+  {
+    "numberRecords": 3,
+    "jvs": [
+      {
+        "id": "MTAw",
+        "title": "infermiere professionale",
+        "description": "Cerchiamo un <b>INFERMIERE/A</b> per una clinica. RAL 28.000 - 32.000 €",
+        "creationDate": 1796083200000,
+        "locationMap": {"IT": ["ITC4C", "ITC11"]},
+        "positionOfferingCode": "temporary",
+        "employer": {"name": "Example Clinic"}
+      },
+      {
+        "id": "MTAx",
+        "title": "cuoco/cuoca",
+        "description": "Cucina di una clinica.",
+        "creationDate": 1796083200000,
+        "locationMap": {"IT": [null]},
+        "positionOfferingCode": null,
+        "employer": null
+      }
+    ]
+  },
+  {
+    "numberRecords": 3,
+    "jvs": [
+      {
+        "id": "MTAy",
+        "title": "Infermiere",
+        "description": null,
+        "creationDate": 1796169600000,
+        "locationMap": {"IT": null, "XX": ["XX999"]},
+        "employer": {"name": null}
+      }
+    ]
+  }
+]

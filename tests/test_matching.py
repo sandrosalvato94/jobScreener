@@ -5,13 +5,13 @@ import pytest
 from jobscreener.matching import (
     Match,
     Rejection,
-    contains,
     ranking,
     rejection_summary,
     select_postings,
 )
 from jobscreener.model import Posting, Salary
 from jobscreener.profile import Profile, Skill
+from jobscreener.words import contains
 
 FIRMWARE = Skill("Firmware", 5, ("firmware", "embedded"))
 C = Skill("C", 3, ("C", "C99"))

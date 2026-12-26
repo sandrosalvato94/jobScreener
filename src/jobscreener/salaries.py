@@ -121,6 +121,13 @@ def _number(text: str, thousands: str | None) -> float:
 
 def _quote(match: re.Match[str], text: str) -> str:
     start, end = max(0, match.start() - QUOTE_MARGIN), match.end() + QUOTE_MARGIN
-    before = text[start : match.start()].rpartition("\n")[2]
-    after = text[match.end() : end].partition("\n")[0]
+    before = text[start : match.start()]
+    after = text[match.end() : end]
+    # No words cut at the ends.
+    if start > 0 and not text[start - 1].isspace():
+        before = before.partition(" ")[2]
+    if end < len(text) and not text[end].isspace():
+        after = after.rpartition(" ")[0]
+    before = before.rpartition("\n")[2]
+    after = after.partition("\n")[0]
     return " ".join(f"{before}{match[0]}{after}".split())
