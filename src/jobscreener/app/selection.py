@@ -5,9 +5,11 @@ from datetime import date
 from pathlib import Path
 
 from jobscreener.analytics import last_day
+from jobscreener.companies import Company
 from jobscreener.matching import Match, Rejection, select_postings
 from jobscreener.postings import read_postings
-from jobscreener.profile import read_profile
+from jobscreener.profile import Profile, read_profile
+from jobscreener.searches import Search
 from jobscreener.targets import read_targets
 
 # The last selection, with the directory of its profile and the state of its files. Reading
@@ -19,6 +21,8 @@ _last: dict[Path, tuple[tuple, "Selection"]] = {}
 class Selection:
     """The last downloads of a profile: the postings accepted, from the best, and the others."""
 
+    profile: Profile
+    targets: list[Search | Company]
     matches: list[Match]
     rejections: list[Rejection]
     never: int  # searches and companies never downloaded
@@ -39,7 +43,7 @@ def select(directory: Path) -> Selection:
     postings, missing = read_postings(targets, directory / "postings")
     matches, rejections = select_postings(postings, profile)
     day = last_day(targets, directory / "postings")
-    selection = Selection(matches, rejections, len(missing), day)
+    selection = Selection(profile, targets, matches, rejections, len(missing), day)
     # Only one is kept: the postings of a profile can be many.
     _last.clear()
     _last[directory] = (state, selection)

@@ -10,6 +10,7 @@ from jobscreener.app.download_page import DownloadPage
 from jobscreener.app.postings_page import PostingsPage
 from jobscreener.app.profile_page import ProfilePage
 from jobscreener.app.settings import Settings, read_settings, system_language, write_settings
+from jobscreener.app.statistics_page import StatisticsPage
 from jobscreener.app.texts import LANGUAGES, problem_text, text
 from jobscreener.profiles import active_name
 
@@ -84,6 +85,7 @@ class Window:
             "companies": ("business", lambda: CompaniesPage(self)),
             "download": ("download", lambda: DownloadPage(self)),
             "postings": ("work", lambda: PostingsPage(self)),
+            "statistics": ("insights", lambda: StatisticsPage(self)),
             "settings": ("settings", self._settings),
         }
         with ui.row(wrap=False).classes("w-full min-h-screen gap-0 items-stretch"):

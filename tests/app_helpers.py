@@ -1,6 +1,7 @@
 """A simulated user of the app, without a window or a browser."""
 
 import asyncio
+import functools
 
 from nicegui import ui
 from nicegui.testing import user_simulation
@@ -20,9 +21,13 @@ def use(data, steps, page="profile"):
     async def run():
         async with user_simulation(lambda: show_window(data.parent / "settings.json")) as user:
             await user.open("/")
+            # The app reads its files in the background: a busy computer needs more than a moment.
+            user.should_see = functools.partial(user.should_see, retries=100)
             if page != "home":
                 click(user, t(page))
                 await user.should_see(t(f"{page}_help"))
+                # Some pages read the postings first, and their buttons come later.
+                await user.should_not_see(t("postings_reading"), retries=300)
             await steps(user)
 
     asyncio.run(run())
