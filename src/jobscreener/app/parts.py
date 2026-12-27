@@ -1,6 +1,10 @@
 """Parts used by more than one page."""
 
+import os
+import sys
+import webbrowser
 from collections.abc import Callable
+from pathlib import Path
 
 from nicegui import ui
 
@@ -19,6 +23,14 @@ def section(text: str, help_text: str) -> None:
 def count(text: Callable[..., str], postings: int) -> str:
     """Return a number of postings in words."""
     return text("postings_one" if postings == 1 else "postings_many", count=postings)
+
+
+def open_file(path: Path) -> None:
+    """Open a file with the program that the system uses for it, or raise an OSError."""
+    if sys.platform == "win32":
+        os.startfile(path)
+    else:
+        webbrowser.open(path.as_uri())
 
 
 async def may_leave(text: Callable[..., str]) -> bool:

@@ -1,4 +1,4 @@
-"""Write the brochure with the best postings, a PDF in Italian.
+"""Write the brochure with the best postings, a PDF in Italian or in English.
 
 Everything comes from the postings and from the profile: no text is written or summarized by
 a language model.
@@ -26,6 +26,7 @@ from jobscreener.companies import Company
 from jobscreener.matching import Match
 from jobscreener.model import Posting, Salary
 from jobscreener.profile import Profile
+from jobscreener.report_texts import MONTHS, TEXTS
 from jobscreener.searches import COUNTRIES, Search
 from jobscreener.words import find
 
@@ -48,24 +49,21 @@ THEMES = (
     (YELLOW, INK, BLUE, YELLOW_LIGHT),
     (INK, white, YELLOW, INK_LIGHT),
 )
-MONTHS = (
-    "gennaio",
-    "febbraio",
-    "marzo",
-    "aprile",
-    "maggio",
-    "giugno",
-    "luglio",
-    "agosto",
-    "settembre",
-    "ottobre",
-    "novembre",
-    "dicembre",
-)
-UNDECLARED = "non dichiarato"
-NO_PLACE = "Sede non indicata"
-
 Rows = list[tuple[str, int]]
+
+
+class _Texts:
+    """The texts of the brochure in a language. A call returns one, with its values in place."""
+
+    def __init__(self, language: str) -> None:
+        self.texts = TEXTS[language]
+        self.months = MONTHS[language]
+
+    def __call__(self, key: str, /, **values: object) -> str:
+        return self.texts[key].format(**values)
+
+
+_ITALIAN = _Texts("it")
 
 
 def distinct(matches: Iterable[Match]) -> list[Match]:
@@ -87,20 +85,24 @@ def write_report(
     targets: Iterable[Company | Search],
     day: date,
     subtitle: str = "",
+    language: str = "it",
 ) -> int:
     """Write the brochure and return the number of its pages.
 
     The matches are those of select_postings(), from the best. The day is the one of the last
-    download.
+    download. The language is one of those of TEXTS.
     """
+    texts = _Texts(language)  # an unknown language is an error before any file is written
     _register_fonts()
     path.parent.mkdir(parents=True, exist_ok=True)
     # An interrupted write must not damage the file already there.
     temporary = path.with_suffix(".tmp")
     canvas = Canvas(str(temporary), pagesize=(WIDTH, HEIGHT))
-    canvas.setTitle("Report delle offerte")
+    canvas.setTitle(texts("title"))
     canvas.setAuthor("jobScreener")
-    content = _Content(matches, distinct(matches), rejected, profile, tuple(targets), day, subtitle)
+    content = _Content(
+        matches, distinct(matches), rejected, profile, tuple(targets), day, subtitle, language
+    )
     pages = _Brochure(canvas, content).draw()
     canvas.save()
     temporary.replace(path)
@@ -116,6 +118,7 @@ class _Content:
     targets: tuple[Company | Search, ...]
     day: date
     subtitle: str
+    language: str = "it"
 
     @property
     def scored(self) -> list[Match]:
@@ -129,6 +132,7 @@ class _Brochure:
         self.canvas = canvas
         self.content = content
         self.page = 1
+        self.t = _Texts(content.language) if content else _ITALIAN
 
     def draw(self) -> int:
         best = self.content.scored[:BEST]
@@ -149,11 +153,11 @@ class _Brochure:
     # Pages
 
     def _cover(self) -> None:
-        self._bookmark("Copertina")
+        self._bookmark(self.t("cover"))
         self._box(0, 0, WIDTH, HEIGHT, BLUE)
         self._dots(WIDTH - 172 * mm, 6 * mm, 166 * mm, HEIGHT - 12 * mm)
         self._write(MARGIN, HEIGHT - 22 * mm, "jobScreener", BOLD, 12, white)
-        for position, line in enumerate(("Le", "offerte", "per te")):
+        for position, line in enumerate(self.t("cover_title").split("|")):
             color = YELLOW if position == 2 else white
             y = HEIGHT - (66 + position * 27) * mm
             self._write(MARGIN - 3, y, line, BLACK, 82, color)
@@ -162,9 +166,8 @@ class _Brochure:
             self._paragraph(
                 self.content.subtitle, MARGIN, 45 * mm, 100 * mm, height=16 * mm, **style
             )
-        self._write(MARGIN, 23 * mm, _day(self.content.day), REGULAR, 12, white)
-        note = "Ogni punto è un annuncio, dal più recente. In giallo quelli con punteggio."
-        self._write(MARGIN, 14 * mm, note, REGULAR, 8.5, white)
+        self._write(MARGIN, 23 * mm, _day(self.content.day, self.t), REGULAR, 12, white)
+        self._write(MARGIN, 14 * mm, self.t("cover_note"), REGULAR, 8.5, white)
         self._end(numbered=False)
 
     def _dots(self, x: float, y: float, width: float, height: float) -> None:
@@ -187,7 +190,7 @@ class _Brochure:
             self.canvas.circle(*center, radius, stroke=0, fill=1)
 
     def _numbers(self) -> None:
-        self._bookmark("In numeri")
+        self._bookmark(self.t("numbers"))
         content, third = self.content, WIDTH / 3
         self._box(0, 0, third, HEIGHT, YELLOW)
         self._quarter(0, 0, 62 * mm, 0, HexColor("#ffbf00"))
@@ -195,29 +198,25 @@ class _Brochure:
         self._box(third, 0, third, HEIGHT / 2, PALE)
         width = third - 2 * MARGIN
         scored = len(content.scored)
-        self._write(MARGIN, HEIGHT - 26 * mm, "In numeri", BOLD, 16)
+        self._write(MARGIN, HEIGHT - 26 * mm, self.t("numbers"), BOLD, 16)
         self._number(MARGIN, HEIGHT - 92 * mm, scored, 142, width, INK)
-        text = (
-            "offerta ha almeno una competenza del profilo"
-            if scored == 1
-            else "offerte diverse hanno almeno una competenza del profilo"
-        )
+        text = self.t("scored_one" if scored == 1 else "scored_many")
         self._paragraph(text, MARGIN, HEIGHT - 106 * mm, width, font=BOLD, size=17, leading=1.25)
 
         x = third + MARGIN
-        self._write(x, HEIGHT - 26 * mm, "Annunci esaminati", BOLD, 13, white)
+        self._write(x, HEIGHT - 26 * mm, self.t("examined"), BOLD, 13, white)
         self._number(x, HEIGHT - 62 * mm, len(content.distinct), 88, width, white)
-        repeated = f"{len(content.matches)} con i doppioni"
+        repeated = self.t("repeated", count=len(content.matches))
         self._write(x, HEIGHT - 76 * mm, repeated, REGULAR, 12, white)
-        self._write(x, HEIGHT / 2 - 20 * mm, "Punteggio migliore", BOLD, 13, BLUE)
+        self._write(x, HEIGHT / 2 - 20 * mm, self.t("best_score"), BOLD, 13, BLUE)
         best = max((match.score for match in content.distinct), default=0)
         self._number(x, HEIGHT / 2 - 56 * mm, best, 88, width, BLUE)
-        self._write(x, HEIGHT / 2 - 70 * mm, "su 100", REGULAR, 12, BLUE)
+        self._write(x, HEIGHT / 2 - 70 * mm, self.t("of_100"), REGULAR, 12, BLUE)
         self._asked_skills(2 * third + 12 * mm, third - 12 * mm - MARGIN)
         self._end()
 
     def _asked_skills(self, x: float, width: float) -> None:
-        self._write(x, HEIGHT - 26 * mm, "Cosa chiedono", BOLD, 16)
+        self._write(x, HEIGHT - 26 * mm, self.t("asked"), BOLD, 16)
         counts = Counter(name for match in self.content.scored for name in match.found)
         skills = sorted(self.content.profile.skills, key=lambda skill: -counts[skill.name])
         total = max(len(self.content.scored), 1)
@@ -232,17 +231,20 @@ class _Brochure:
 
     def _best(self, position: int, total: int, match: Match) -> None:
         posting = match.posting
-        self._bookmark(f"{position + 1}. {_title(posting)}, {_place(posting)}")
+        self._bookmark(f"{position + 1}. {_title(posting)}, {_place(posting, self.t)}")
         background, color, ring, rest = THEMES[position % len(THEMES)]
         side = 104 * mm
         self._box(0, 0, side, HEIGHT, background)
         self._ring(side, match.score, ring, rest)
-        self._write(MARGIN, HEIGHT - 24 * mm, f"Offerta {position + 1} di {total}", BOLD, 12, color)
+        label = self.t("posting_of", position=position + 1, total=total)
+        self._write(MARGIN, HEIGHT - 24 * mm, label, BOLD, 12, color)
         self._number(MARGIN, HEIGHT - 78 * mm, match.score, 140, side - 1.5 * MARGIN, color)
-        self._write(MARGIN, HEIGHT - 90 * mm, "punti su 100", BOLD, 13, color)
+        self._write(MARGIN, HEIGHT - 90 * mm, self.t("points"), BOLD, 13, color)
         place = {"font": BOLD, "size": 17, "leading": 1.2, "height": 16 * mm}
         place["color"] = color if background == YELLOW else YELLOW
-        self._paragraph(_place(posting), MARGIN, HEIGHT - 100 * mm, side - 2 * MARGIN, **place)
+        self._paragraph(
+            _place(posting, self.t), MARGIN, HEIGHT - 100 * mm, side - 2 * MARGIN, **place
+        )
 
         x = side + 14 * mm
         width = WIDTH - x - MARGIN
@@ -252,7 +254,7 @@ class _Brochure:
         y = self._facts(posting, x, y - 6 * mm, width)
         y = self._skill_labels(match, x, y - 7 * mm, width)
         self._quotes(match, x, y - 8 * mm, width)
-        self._button("Apri l'annuncio", posting.url, WIDTH - MARGIN - 38 * mm, 11.5 * mm)
+        self._button(self.t("open"), posting.url, WIDTH - MARGIN - 38 * mm, 11.5 * mm)
         self._end(signed=False)
 
     def _ring(self, side: float, score: int, color: Color, rest: Color) -> None:
@@ -271,9 +273,9 @@ class _Brochure:
 
     def _facts(self, posting: Posting, x: float, top: float, width: float) -> float:
         facts = (
-            ("Stipendio", _salary(posting.salary)),
-            ("Contratto", posting.contract or UNDECLARED),
-            ("Pubblicata", _day(posting.published)),
+            (self.t("salary"), _salary(posting.salary, self.t)),
+            (self.t("contract"), posting.contract or self.t("undeclared")),
+            (self.t("published"), _day(posting.published, self.t)),
         )
         gap = 3 * mm
         cell = (width - 2 * gap) / 3
@@ -324,13 +326,13 @@ class _Brochure:
 
     def _cards(self, matches: list[Match], *, first: bool) -> None:
         if first:
-            self._bookmark("Le altre offerte")
+            self._bookmark(self.t("others"))
         self._box(0, 0, WIDTH, HEIGHT, PALE)
-        self._write(MARGIN, HEIGHT - 24 * mm, "Le altre offerte", BLACK, 30)
-        note = "Tocca una scheda per aprire l'annuncio"
+        self._write(MARGIN, HEIGHT - 24 * mm, self.t("others"), BLACK, 30)
+        note = self.t("touch")
         left_out = len(self.content.scored) - BEST - OTHERS
         if left_out > 0:
-            note += f". Altre {left_out} non sono mostrate"
+            note += self.t("not_shown", count=left_out)
         self._write(WIDTH - MARGIN, HEIGHT - 24 * mm, note, REGULAR, 10, MUTED, "right")
         gap = 6 * mm
         width, height = (WIDTH - 2 * MARGIN - 2 * gap) / 3, 72 * mm
@@ -347,12 +349,14 @@ class _Brochure:
         color = YELLOW if match.score >= 20 else GRAY
         self._box(x, top - 22 * mm, 26 * mm, 22 * mm, color)
         self._write(x + 13 * mm, top - 15 * mm, match.score, BLACK, 28, align="center")
-        self._line(_place(posting), x + 30 * mm, top - 9 * mm, width - 33 * mm, BOLD, 11, BLUE)
-        self._write(x + 30 * mm, top - 14.5 * mm, _day(posting.published), REGULAR, 8.5, MUTED)
+        place = _place(posting, self.t)
+        self._line(place, x + 30 * mm, top - 9 * mm, width - 33 * mm, BOLD, 11, BLUE)
+        day = _day(posting.published, self.t)
+        self._write(x + 30 * mm, top - 14.5 * mm, day, REGULAR, 8.5, MUTED)
         title = {"font": BOLD, "size": 13, "leading": 1.15, "height": 11 * mm}
         bottom = self._paragraph(_title(posting), x + 5 * mm, top - 25 * mm, inner, **title)
         self._line(posting.company, x + 5 * mm, bottom - 6 * mm, inner, REGULAR, 9, MUTED)
-        salary = f"Stipendio {UNDECLARED}" if not posting.salary else _salary(posting.salary)
+        salary = _salary(posting.salary, self.t) if posting.salary else self.t("salary_undeclared")
         self._line(salary, x + 5 * mm, bottom - 11.5 * mm, inner, BOLD, 9.5)
         skills = self.content.profile.skills
         step = min(6 * mm, inner / len(skills))
@@ -364,44 +368,44 @@ class _Brochure:
         self._link(posting.url, x, y, width, height)
 
     def _market(self) -> None:
-        self._bookmark("Uno sguardo agli annunci")
+        self._bookmark(self.t("market"))
         postings = [match.posting for match in self.content.distinct]
         self._box(0, HEIGHT - 40 * mm, WIDTH, 40 * mm, BLUE)
-        self._write(MARGIN, HEIGHT - 26 * mm, "Uno sguardo agli annunci", BLACK, 30, white)
-        count = f"{len(postings)} annunci diversi"
+        self._write(MARGIN, HEIGHT - 26 * mm, self.t("market"), BLACK, 30, white)
+        count = self.t("different", count=len(postings))
         self._write(WIDTH - MARGIN, HEIGHT - 26 * mm, count, BOLD, 13, YELLOW, "right")
         right, width = WIDTH / 2 + 6 * mm, WIDTH / 2 - MARGIN - 6 * mm
 
-        currency, values = _yearly_salaries(postings)
-        title = f"Stipendi annui, in migliaia ({currency})" if currency else "Stipendi annui"
+        currency, values = _yearly_salaries(postings, self.t)
+        title = self.t("salaries_in", currency=currency) if currency else self.t("salaries")
         self._write(MARGIN, HEIGHT - 54 * mm, title, BOLD, 13)
         self._columns(MARGIN, HEIGHT - 114 * mm, width, 56 * mm, _bands(values))
-        note = f"Lo dichiarano {len(values)} annunci su {len(postings)}."
+        note = self.t("declare", count=len(values), total=len(postings))
         self._write(MARGIN, HEIGHT - 121 * mm, note, REGULAR, 8.5, MUTED)
 
-        places = Counter(_place(posting) for posting in postings)
-        unknown = places.pop(NO_PLACE, 0)
-        self._write(right, HEIGHT - 54 * mm, "Dove si lavora", BOLD, 13)
+        places = Counter(_place(posting, self.t) for posting in postings)
+        unknown = places.pop(self.t("no_place"), 0)
+        self._write(right, HEIGHT - 54 * mm, self.t("where"), BOLD, 13)
         self._bars(right, HEIGHT - 63 * mm, width, places.most_common(8))
-        note = f"{unknown} annunci non indicano la città."
+        note = self.t("no_city", count=unknown)
         self._write(right, HEIGHT - 121 * mm, note, REGULAR, 8.5, MUTED)
 
-        months = _months(postings, self.content.day)
-        self._write(MARGIN, 74 * mm, "Quando sono stati pubblicati", BOLD, 13)
+        months = _months(postings, self.content.day, self.t)
+        self._write(MARGIN, 74 * mm, self.t("when"), BOLD, 13)
         self._columns(MARGIN, 22 * mm, width, 48 * mm, months)
         older = len(postings) - sum(count for _, count in months)
-        note = f"Solo annunci ancora aperti. Altri {older} sono più vecchi di sei mesi."
+        note = self.t("older", count=older)
         self._write(MARGIN, 16 * mm, note, REGULAR, 8.5, MUTED)
 
-        self._write(right, 74 * mm, "Che contratto offrono", BOLD, 13)
-        self._shares(right, 44 * mm, width, _contracts(postings))
+        self._write(right, 74 * mm, self.t("contracts"), BOLD, 13)
+        self._shares(right, 44 * mm, width, _contracts(postings, self.t))
         self._end()
 
     def _columns(self, x: float, y: float, width: float, height: float, rows: Rows) -> None:
         """Draw vertical bars, with the highest one in yellow."""
         highest = max((count for _, count in rows), default=0)
         if not highest:
-            self._write(x, y + height / 2, "Nessun dato", REGULAR, 11, MUTED)
+            self._write(x, y + height / 2, self.t("no_data"), REGULAR, 11, MUTED)
             return
         step = width / len(rows)
         peak = next(name for name, count in rows if count == highest)
@@ -437,13 +441,13 @@ class _Brochure:
 
     def _texts(self, matches: list[Match]) -> None:
         """Write the whole texts in two columns, each one from the top of a column."""
-        self._bookmark("Le descrizioni complete")
+        self._bookmark(self.t("texts"))
         gap = 12 * mm
         width = (WIDTH - 2 * MARGIN - gap) / 2
         column = 0
         for match in matches:
             posting = match.posting
-            text = _clean(posting.text) or "Il testo non è disponibile."
+            text = _clean(posting.text) or self.t("no_text")
             blocks = _text_blocks(text, width, HEIGHT - 52 * mm)
             first = True
             while blocks:
@@ -463,10 +467,9 @@ class _Brochure:
             x = WIDTH / 2 + 6 * mm
             self._box(x, 0, WIDTH - x, HEIGHT, BLUE)
             self._quarter(WIDTH, 0, 80 * mm, 90, YELLOW)
-            text = "Il testo completo delle altre offerte è nei loro annunci."
             room = WIDTH - x - 14 * mm - MARGIN
             style = {"font": BOLD, "size": 20, "leading": 1.25, "color": white}
-            self._paragraph(text, x + 14 * mm, HEIGHT - 24 * mm, room, **style)
+            self._paragraph(self.t("other_texts"), x + 14 * mm, HEIGHT - 24 * mm, room, **style)
             self._end()
 
     def _text_heading(self, match: Match, x: float, width: float) -> None:
@@ -474,7 +477,7 @@ class _Brochure:
         inner = width - 22 * mm
         self._write(x, HEIGHT - 24 * mm, match.score, BLACK, 26, BLUE)
         self._line(_title(posting), x + 22 * mm, HEIGHT - 19 * mm, inner, BOLD, 12)
-        origin = f"{posting.company}, {_place(posting)}"
+        origin = f"{posting.company}, {_place(posting, self.t)}"
         self._line(origin, x + 22 * mm, HEIGHT - 24.5 * mm, inner, REGULAR, 9, MUTED)
         self._link(posting.url, x, HEIGHT - 28 * mm, width, 14 * mm)
 
@@ -500,15 +503,12 @@ class _Brochure:
         return blocks
 
     def _method(self) -> None:
-        self._bookmark("Come leggere il punteggio")
+        self._bookmark(self.t("method"))
         content = self.content
         self._box(0, 0, WIDTH, HEIGHT, INK)
         self._quarter(WIDTH, 0, 60 * mm, 90, YELLOW)
-        self._write(MARGIN, HEIGHT - 26 * mm, "Come leggere il punteggio", BLACK, 28, white)
-        text = (
-            "Ogni competenza ha un peso. Il punteggio, da 0 a 100, è la parte del peso totale "
-            "trovata nel titolo e nel testo dell'annuncio."
-        )
+        self._write(MARGIN, HEIGHT - 26 * mm, self.t("method"), BLACK, 28, white)
+        text = self.t("method_text")
         self._paragraph(text, MARGIN, HEIGHT - 34 * mm, 170 * mm, size=13, color=white)
 
         skills = sorted(content.profile.skills, key=lambda skill: -skill.weight)
@@ -520,11 +520,11 @@ class _Brochure:
             self._box(MARGIN + 66 * mm, y - 0.5 * mm, size, 4 * mm, YELLOW)
             y -= 9 * mm
         if len(skills) > SKILLS_SHOWN:
-            rest = f"e altre {len(skills) - SKILLS_SHOWN} con un peso minore o uguale"
+            rest = self.t("more_skills", count=len(skills) - SKILLS_SHOWN)
             self._write(MARGIN, y, rest, REGULAR, 10, white)
 
         x, y = WIDTH / 2 + 10 * mm, HEIGHT - 66 * mm
-        for name, value in _notes(content):
+        for name, value in _notes(content, self.t):
             self._write(x, y, name, BOLD, 12, YELLOW)
             style = {"size": 10, "leading": 1.4, "color": white, "height": 24 * mm}
             y = self._paragraph(value, x, y - 2 * mm, 112 * mm, **style) - 9 * mm
@@ -539,7 +539,7 @@ class _Brochure:
 
     def _end(self, *, numbered: bool = True, signed: bool = True, color: Color = MUTED) -> None:
         if numbered and signed:
-            signature = f"jobScreener, {_day(self.content.day)}"
+            signature = f"jobScreener, {_day(self.content.day, self.t)}"
             self._write(MARGIN, 8 * mm, signature, REGULAR, 8, color)
         if numbered:
             # On the last page the number is on the yellow shape.
@@ -695,8 +695,8 @@ def _fit(text: str, font: str, size: float, width: float) -> str:
     return text
 
 
-def _day(day: date) -> str:
-    return f"{day.day} {MONTHS[day.month - 1]} {day.year}"
+def _day(day: date, t: _Texts = _ITALIAN) -> str:
+    return f"{day.day} {t.months[day.month - 1]} {day.year}"
 
 
 def _title(posting: Posting) -> str:
@@ -707,7 +707,7 @@ def _title(posting: Posting) -> str:
     return title[:1].upper() + title[1:]
 
 
-def _place(posting: Posting) -> str:
+def _place(posting: Posting, t: _Texts = _ITALIAN) -> str:
     """Return the first city, which is the first part of a location."""
     cities = []
     for location in posting.locations:
@@ -715,24 +715,26 @@ def _place(posting: Posting) -> str:
         if city and city not in COUNTRIES.values():
             cities.append(city.title() if city.isupper() else city)
     if not cities:
-        return NO_PLACE
-    return f"{cities[0]} e altre {len(cities) - 1}" if len(cities) > 1 else cities[0]
+        return t("no_place")
+    if len(cities) > 1:
+        return t("and_others", city=cities[0], count=len(cities) - 1)
+    return cities[0]
 
 
-def _salary(salary: Salary | None) -> str:
+def _salary(salary: Salary | None, t: _Texts = _ITALIAN) -> str:
     if salary is None:
-        return UNDECLARED
+        return t("undeclared")
     amounts = [
-        f"{value:,.0f}".replace(",", ".")
+        f"{value:,.0f}".replace(",", t("thousands"))
         for value in (salary.minimum, salary.maximum)
         if value is not None
     ]
     amount = "-".join(dict.fromkeys(amounts))
     if salary.minimum is None:
-        amount = f"fino a {amount}"
+        amount = t("up_to", amount=amount)
     elif salary.maximum is None:
-        amount = f"da {amount}"
-    period = "l'anno" if _is_yearly(salary) else salary.period or ""
+        amount = t("from", amount=amount)
+    period = t("a_year") if _is_yearly(salary) else salary.period or ""
     return " ".join(filter(None, (amount, salary.currency, period)))
 
 
@@ -740,7 +742,9 @@ def _is_yearly(salary: Salary) -> bool:
     return "year" in (salary.period or "").lower()
 
 
-def _yearly_salaries(postings: Iterable[Posting]) -> tuple[str | None, list[float]]:
+def _yearly_salaries(
+    postings: Iterable[Posting], t: _Texts = _ITALIAN
+) -> tuple[str | None, list[float]]:
     """Return the most common currency and its yearly salaries, in the middle of their range."""
     groups: dict[str | None, list[float]] = {}
     for posting in postings:
@@ -749,7 +753,7 @@ def _yearly_salaries(postings: Iterable[Posting]) -> tuple[str | None, list[floa
             known = [value for value in (salary.minimum, salary.maximum) if value is not None]
             groups.setdefault(salary.currency, []).append(sum(known) / len(known))
     currency, values = max(groups.items(), key=lambda item: len(item[1]), default=(None, []))
-    return (currency or "valuta non dichiarata") if values else None, values
+    return (currency or t("no_currency")) if values else None, values
 
 
 def _bands(values: list[float]) -> Rows:
@@ -770,26 +774,26 @@ def _bands(values: list[float]) -> Rows:
     return rows
 
 
-def _months(postings: Iterable[Posting], day: date) -> Rows:
+def _months(postings: Iterable[Posting], day: date, t: _Texts = _ITALIAN) -> Rows:
     """Count the postings of the last six months."""
     counts = Counter((posting.published.year, posting.published.month) for posting in postings)
     rows = []
     for back in range(5, -1, -1):
         year, month = divmod(day.year * 12 + day.month - 1 - back, 12)
-        rows.append((MONTHS[month][:3], counts[year, month + 1]))
+        rows.append((t.months[month][:3], counts[year, month + 1]))
     return rows
 
 
-def _contracts(postings: Iterable[Posting]) -> Rows:
+def _contracts(postings: Iterable[Posting], t: _Texts = _ITALIAN) -> Rows:
     names: dict[str, str] = {}  # "Full-time" and "Full-Time" are the same, as first written
     counts = Counter()
     for posting in postings:
-        name = posting.contract or UNDECLARED
+        name = posting.contract or t("undeclared")
         counts[names.setdefault(name.casefold(), name)] += 1
     rows = counts.most_common()
     if len(rows) <= 4:
         return rows
-    return [*rows[:3], ("altri", sum(count for _, count in rows[3:]))]
+    return [*rows[:3], (t("other_contracts"), sum(count for _, count in rows[3:]))]
 
 
 def _quotes(match: Match, profile: Profile) -> list[tuple[str, str]]:
@@ -815,7 +819,7 @@ def _quotes(match: Match, profile: Profile) -> list[tuple[str, str]]:
     return result
 
 
-def _notes(content: _Content) -> list[tuple[str, str]]:
+def _notes(content: _Content, t: _Texts = _ITALIAN) -> list[tuple[str, str]]:
     searches = [target for target in content.targets if isinstance(target, Search)]
     companies = [target.name for target in content.targets if not isinstance(target, Search)]
     positions = ", ".join(dict.fromkeys(search.position for search in searches))
@@ -823,20 +827,13 @@ def _notes(content: _Content) -> list[tuple[str, str]]:
     without_skills = len(content.distinct) - len(content.scored)
     notes = []
     if searches:
-        limit = "Di ogni ricerca si leggono solo i risultati migliori."
-        notes.append(("Posizioni cercate", f"{positions}. Paesi: {countries}. {limit}"))
+        searched = t("positions_text", positions=positions, countries=countries)
+        notes.append((t("positions"), searched))
     if companies:
-        notes.append(("Aziende seguite", ", ".join(companies)))
-    left_out = (
-        f"Annunci senza nessuna competenza del profilo: {without_skills}. "
-        f"Annunci scartati dai filtri: {content.rejected}."
-    )
-    notes.append(("Cosa resta fuori", left_out))
-    limits = (
-        "Il report descrive solo le ricerche e le aziende scelte, non tutto il mercato. "
-        "Trova solo le parole scritte nel profilo."
-    )
-    notes.append(("Limiti", limits))
+        notes.append((t("companies"), ", ".join(companies)))
+    left_out = t("left_out_text", without=without_skills, rejected=content.rejected)
+    notes.append((t("left_out"), left_out))
+    notes.append((t("limits"), t("limits_text")))
     if searches:
-        notes.append(("Fonte delle ricerche", "EURES, European Labour Authority"))
+        notes.append((t("source"), "EURES, European Labour Authority"))
     return notes
