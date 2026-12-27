@@ -178,7 +178,7 @@ avoided on the development machine.
 ### Desktop app
 
 A desktop app is being written, to use jobScreener without notebooks. For now it asks the
-language and the folder of the data, and has five pages:
+language and the folder of the data, and has six pages:
 
 - the profiles: it creates them, chooses the active one and writes its content, with the check
   of the words, as `notebooks/profile.ipynb` does;
@@ -189,7 +189,9 @@ language and the folder of the data, and has five pages:
 - the postings: it shows the best ones for the active profile, as `notebooks/selection.ipynb`
   does, with the skills found and missing, the link, the text and the reasons of the rejections;
 - the statistics: it shows those of `notebooks/analytics.ipynb`, with the same charts, from a
-  minimum score that can be changed.
+  minimum score that can be changed;
+- the brochure: it writes the PDF of `notebooks/report.ipynb`, in Italian or in English, as
+  `reports/<date>-<language>.pdf`, opens it and saves a copy of it.
 
 The app and the notebooks can use the same folder. After the installation above, start it with:
 

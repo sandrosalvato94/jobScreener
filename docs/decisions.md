@@ -98,6 +98,8 @@ searches that are chosen, not the whole job market. The results must say so.
 | D-051 | 2026-12-26 | The address of a posting comes from the downloaded files: the app makes a link only of a web address, and opens it outside its window. |
 | D-052 | 2026-12-26 | The app keeps in memory the postings of the last profile read, compared with it, until its profile, its companies or one of its downloads changes: reading thousands of postings takes many seconds. Nothing is saved on the disk. To compare a posting with many words, a word whose letters are not in it is left out before its pattern is tried: the result does not change. |
 | D-053 | 2026-12-26 | The charts take their texts from a function, which gives them in English unless the app gives its own: the notebooks do not change. The app shows the statistics of D-021 and D-023 with the charts of D-024, and says that they describe only the searches and the companies chosen. The postings opened and closed are compared only on command, because the comparison reads two downloads of every company. |
+| D-054 | 2026-12-27 | The report is written in Italian or in English: its texts are in a file of the package, with both languages. Italian stays the language of `write_report()` when none is given, so the notebook does not change. The names of the countries and the texts of the postings are not translated. Puts D-041 into practice for the report. |
+| D-055 | 2026-12-27 | The app writes the brochure of the last download as `reports/<date>-<language>.pdf`, in the language chosen for it, which at first is the one of the app. The notebook keeps writing `reports/<date>.pdf`. The app opens a brochure with the program that the system uses for PDF files, and saves a copy where the user chooses. |
 
 ## Deferred
 
