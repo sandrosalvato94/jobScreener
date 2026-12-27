@@ -115,3 +115,19 @@ def test_salaries():
 def test_without_postings(figure):
     assert not figure.data
     assert figure.layout.annotations[0].text == "nothing to show"
+
+
+def test_the_texts_can_be_given_in_another_language():
+    def text(key, /, **values):
+        return f"<{key}>" + "".join(f" {name}={value}" for name, value in values.items())
+
+    items = [{"title": f"Firmware {number}"} for number in range(10)]
+    figure = charts.companies(matches(*items), text)
+    assert figure.layout.title.text == "<companies> count=10"
+    (trace,) = figure.data
+    assert trace.name == "<postings>"
+    assert "&lt;postings&gt;" in trace.hovertemplate
+    assert trace.customdata[0][1].endswith("<br>&lt;more&gt; count=2")
+    assert charts.ages(matches(*items), DAY, text).data[0].x[0] == "<age_month>"
+    assert charts.skills([], PROFILE, text).layout.annotations[0].text == "<nothing>"
+    assert charts.salaries([], text).layout.title.text == "<salaries> number=0 count=0"
