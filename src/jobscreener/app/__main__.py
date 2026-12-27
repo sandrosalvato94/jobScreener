@@ -19,7 +19,7 @@ def main(*, native: bool = True, port: int | None = None) -> None:
         port=port,
         title="jobScreener",
         native=native,
-        window_size=(1100, 760) if native else None,
+        window_size=(1100, 700) if native else None,  # it fits a laptop screen
         reload=False,
         show=False,
         show_welcome_message=False,
