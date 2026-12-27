@@ -1,0 +1,173 @@
+"""Texts of the brochure, in each of its languages."""
+
+MONTHS = {
+    "it": (
+        "gennaio",
+        "febbraio",
+        "marzo",
+        "aprile",
+        "maggio",
+        "giugno",
+        "luglio",
+        "agosto",
+        "settembre",
+        "ottobre",
+        "novembre",
+        "dicembre",
+    ),
+    "en": (
+        "January",
+        "February",
+        "March",
+        "April",
+        "May",
+        "June",
+        "July",
+        "August",
+        "September",
+        "October",
+        "November",
+        "December",
+    ),
+}
+TEXTS = {
+    "it": {
+        "title": "Report delle offerte",
+        "cover": "Copertina",
+        # The three lines of the cover, which are very large: each one must be short.
+        "cover_title": "Le|offerte|per te",
+        "cover_note": "Ogni punto è un annuncio, dal più recente. In giallo quelli con punteggio.",
+        "numbers": "In numeri",
+        "scored_one": "offerta ha almeno una competenza del profilo",
+        "scored_many": "offerte diverse hanno almeno una competenza del profilo",
+        "examined": "Annunci esaminati",
+        "repeated": "{count} con i doppioni",
+        "best_score": "Punteggio migliore",
+        "of_100": "su 100",
+        "asked": "Cosa chiedono",
+        "posting_of": "Offerta {position} di {total}",
+        "points": "punti su 100",
+        "open": "Apri l'annuncio",
+        "salary": "Stipendio",
+        "contract": "Contratto",
+        "published": "Pubblicata",
+        "others": "Le altre offerte",
+        "touch": "Tocca una scheda per aprire l'annuncio",
+        "not_shown": ". Altre {count} non sono mostrate",
+        "salary_undeclared": "Stipendio non dichiarato",
+        "market": "Uno sguardo agli annunci",
+        "different": "{count} annunci diversi",
+        "salaries_in": "Stipendi annui, in migliaia ({currency})",
+        "salaries": "Stipendi annui",
+        "declare": "Lo dichiarano {count} annunci su {total}.",
+        "where": "Dove si lavora",
+        "no_city": "{count} annunci non indicano la città.",
+        "when": "Quando sono stati pubblicati",
+        "older": "Solo annunci ancora aperti. Altri {count} sono più vecchi di sei mesi.",
+        "contracts": "Che contratto offrono",
+        "no_data": "Nessun dato",
+        "texts": "Le descrizioni complete",
+        "no_text": "Il testo non è disponibile.",
+        "other_texts": "Il testo completo delle altre offerte è nei loro annunci.",
+        "method": "Come leggere il punteggio",
+        "method_text": (
+            "Ogni competenza ha un peso. Il punteggio, da 0 a 100, è la parte del peso totale "
+            "trovata nel titolo e nel testo dell'annuncio."
+        ),
+        "more_skills": "e altre {count} con un peso minore o uguale",
+        "undeclared": "non dichiarato",
+        "no_place": "Sede non indicata",
+        "and_others": "{city} e altre {count}",
+        "up_to": "fino a {amount}",
+        "from": "da {amount}",
+        "a_year": "l'anno",
+        "thousands": ".",
+        "no_currency": "valuta non dichiarata",
+        "other_contracts": "altri",
+        "positions": "Posizioni cercate",
+        "positions_text": (
+            "{positions}. Paesi: {countries}. Di ogni ricerca si leggono solo i risultati migliori."
+        ),
+        "companies": "Aziende seguite",
+        "left_out": "Cosa resta fuori",
+        "left_out_text": (
+            "Annunci senza nessuna competenza del profilo: {without}. "
+            "Annunci scartati dai filtri: {rejected}."
+        ),
+        "limits": "Limiti",
+        "limits_text": (
+            "Il report descrive solo le ricerche e le aziende scelte, non tutto il mercato. "
+            "Trova solo le parole scritte nel profilo."
+        ),
+        "source": "Fonte delle ricerche",
+    },
+    "en": {
+        "title": "Report of the postings",
+        "cover": "Cover",
+        "cover_title": "The|jobs|for you",
+        "cover_note": "Each dot is a posting, from the newest. In yellow those with a score.",
+        "numbers": "In numbers",
+        "scored_one": "posting has at least one skill of the profile",
+        "scored_many": "different postings have at least one skill of the profile",
+        "examined": "Postings examined",
+        "repeated": "{count} with the repetitions",
+        "best_score": "Best score",
+        "of_100": "out of 100",
+        "asked": "What they ask for",
+        "posting_of": "Posting {position} of {total}",
+        "points": "points out of 100",
+        "open": "Open the posting",
+        "salary": "Salary",
+        "contract": "Contract",
+        "published": "Published",
+        "others": "The other postings",
+        "touch": "Touch a card to open the posting",
+        "not_shown": ". {count} more are not shown",
+        "salary_undeclared": "Salary not declared",
+        "market": "A look at the postings",
+        "different": "{count} different postings",
+        "salaries_in": "Yearly salaries, in thousands ({currency})",
+        "salaries": "Yearly salaries",
+        "declare": "{count} postings of {total} declare it.",
+        "where": "Where the work is",
+        "no_city": "{count} postings do not tell the city.",
+        "when": "When they were published",
+        "older": "Only postings still open. {count} more are older than six months.",
+        "contracts": "Which contract they offer",
+        "no_data": "No data",
+        "texts": "The whole descriptions",
+        "no_text": "The text is not available.",
+        "other_texts": "The whole text of the other postings is in the postings themselves.",
+        "method": "How to read the score",
+        "method_text": (
+            "Each skill has a weight. The score, from 0 to 100, is the part of the total weight "
+            "found in the title and in the text of the posting."
+        ),
+        "more_skills": "and {count} more with a lower or equal weight",
+        "undeclared": "not declared",
+        "no_place": "Place not told",
+        "and_others": "{city} and {count} more",
+        "up_to": "up to {amount}",
+        "from": "from {amount}",
+        "a_year": "a year",
+        "thousands": ",",
+        "no_currency": "currency not declared",
+        "other_contracts": "others",
+        "positions": "Positions searched",
+        "positions_text": (
+            "{positions}. Countries: {countries}. Of each search only the best results are read."
+        ),
+        "companies": "Companies followed",
+        "left_out": "What is left out",
+        "left_out_text": (
+            "Postings without any skill of the profile: {without}. "
+            "Postings rejected by the filters: {rejected}."
+        ),
+        "limits": "Limits",
+        "limits_text": (
+            "The report describes only the searches and the companies chosen, not the whole "
+            "market. It finds only the words written in the profile."
+        ),
+        "source": "Source of the searches",
+    },
+}

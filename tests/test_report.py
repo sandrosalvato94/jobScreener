@@ -1,8 +1,9 @@
+import string
 from datetime import date, timedelta
 
 import pytest
 
-from jobscreener import report
+from jobscreener import report, report_texts
 from jobscreener.companies import Company
 from jobscreener.matching import select_postings
 from jobscreener.model import Posting, Salary
@@ -259,3 +260,38 @@ def test_a_paragraph_in_a_space_too_low_ends(tmp_path):
     canvas = report.Canvas(str(tmp_path / "test.pdf"))
     brochure = report._Brochure(canvas, None)
     assert brochure._paragraph("Some words", 0, 100, 50, height=1) < 100
+
+
+def test_the_report_in_english(tmp_path, written):
+    path = tmp_path / "report.pdf"
+    found = matches(*numbered(12, salary=Salary(30000, None, "EUR", "year")))
+    targets = [Search("editor", "IT")]
+    assert report.write_report(path, found, 0, PROFILE, targets, DAY, language="en") == 14
+    assert "Posting 5 of 5" in written
+    assert "26 December 2026" in written
+    assert "from 30,000 EUR a year" in written
+    assert any(text.startswith("editor. Countries: Italy.") for text in written)
+    assert not {"Offerta 5 di 5", "In numeri", "26 dicembre 2026"} & set(written)
+
+
+def test_an_unknown_language_writes_nothing(tmp_path):
+    path = tmp_path / "reports" / "report.pdf"
+    with pytest.raises(KeyError):
+        report.write_report(path, [], 0, PROFILE, [], DAY, language="fr")
+    assert not path.parent.exists()
+
+
+def _names(value):
+    return {name for _, name, _, _ in string.Formatter().parse(value) if name}
+
+
+def test_every_language_of_the_report_has_the_same_texts():
+    italian = report_texts.TEXTS["it"]
+    for language, texts in report_texts.TEXTS.items():
+        assert texts.keys() == italian.keys(), language
+        for key, text in texts.items():
+            assert text.strip(), key
+            assert _names(text) == _names(italian[key]), key
+        assert len(texts["cover_title"].split("|")) == 3
+        assert len(report_texts.MONTHS[language]) == 12
+    assert report_texts.MONTHS.keys() == report_texts.TEXTS.keys()
