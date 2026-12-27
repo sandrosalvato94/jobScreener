@@ -101,6 +101,15 @@ searches that are chosen, not the whole job market. The results must say so.
 | D-054 | 2026-12-27 | The report is written in Italian or in English: its texts are in a file of the package, with both languages. Italian stays the language of `write_report()` when none is given, so the notebook does not change. The names of the countries and the texts of the postings are not translated. Puts D-041 into practice for the report. |
 | D-055 | 2026-12-27 | The app writes the brochure of the last download as `reports/<date>-<language>.pdf`, in the language chosen for it, which at first is the one of the app. The notebook keeps writing `reports/<date>.pdf`. The app opens a brochure with the program that the system uses for PDF files, and saves a copy where the user chooses. |
 
+## Installer
+
+| ID    | Date       | Decision |
+|-------|------------|----------|
+| D-056 | 2026-12-27 | The folder of the app for Windows is made with PyInstaller, through the command of NiceGUI. Nuitka and a plain copy of Python were compared and left out. A program with a window has no console: the executable writes what it prints in `%LOCALAPPDATA%\jobScreener\app.log`. |
+| D-057 | 2026-12-27 | The installer of D-038 is made with Inno Setup, in Italian and in English. It installs in the folder of the programs of the user, `%LOCALAPPDATA%\Programs\jobScreener`. Removing the app leaves the data and the settings where they are. NSIS and WiX were compared and left out. |
+| D-058 | 2026-12-27 | The installer is built only on command, by its own workflow of GitHub Actions on Windows, and stays among the files of that run. It is not published with a release for now: it is not signed, and must first be tried on a computer. The workflow also checks the executable, before and after it is installed. |
+| D-059 | 2026-12-27 | To make the installer work, its files are committed, merged into `develop` and pushed without asking each time, and each attempt is reported: a build runs only on code that is on GitHub. This holds only for this work and for the workflow of the installer, the files of `packaging/`, `scripts/build_app.py` and `requirements-installer.txt`. |
+
 ## Deferred
 
 - Comparison of the postings month after month, with a chart of the trend and an automatic
